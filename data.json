@@ -1,0 +1,946 @@
+{
+  "updatedAt": "2026-12-16T13:08:38Z",
+  "ticker": [
+    {
+      "tag": "EPIC",
+      "tone": "free",
+      "text": "Skull and Bones Deluxe Edition is free on Epic · Thu, Dec 17 · 11 AM ET"
+    },
+    {
+      "tag": "STEAM",
+      "tone": "steam",
+      "text": "007 First Light is 50% off on Steam · $39.99 · was $79.99"
+    },
+    {
+      "tag": "STREAMING",
+      "tone": "stream",
+      "text": "Ted: The Animated Series · Season 1 · Streams tomorrow on Peacock"
+    },
+    {
+      "tag": "PATCH DAY",
+      "tone": "patch",
+      "text": "Apex Legends: Latest Update 12/15/2026"
+    },
+    {
+      "tag": "EPIC",
+      "tone": "free",
+      "text": "Mystery Game 2 — Holiday Sale 2026 unlocks free on Epic · Thu, Dec 17 · 11 AM ET"
+    },
+    {
+      "tag": "STEAM",
+      "tone": "steam",
+      "text": "ARMORED CORE VI FIRES OF RUBICON is 50% off on Steam · $29.99 · was $59.99"
+    },
+    {
+      "tag": "STREAMING",
+      "tone": "stream",
+      "text": "Spidey and His Amazing Friends · Season 5 · Streams Fri, Dec 18 on Disney+"
+    },
+    {
+      "tag": "PATCH DAY",
+      "tone": "patch",
+      "text": "Dota 2: NEW HERO: BEX & BOGG"
+    }
+  ],
+  "signals": [
+    {
+      "id": "epic-641526672f1141f68b0c0d2ae293e523",
+      "category": "free",
+      "title": "Skull and Bones Deluxe Edition",
+      "source": "Epic Games Store",
+      "eyebrow": "Free now · keep forever",
+      "deadline": "Ends tomorrow · 11 AM ET",
+      "badge": "FREE NOW",
+      "badgeTone": "lime",
+      "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+      "imageAlt": "Key art for Skull and Bones Deluxe Edition",
+      "why": "Epic Games Store is giving away Skull and Bones Deluxe Edition free until Thu, Dec 17 · 11 AM ET. Claim it once and it is yours to keep.",
+      "facts": [
+        [
+          "Price",
+          "$0 · keep forever"
+        ],
+        [
+          "Claim by",
+          "Thu, Dec 17 · 11 AM ET"
+        ],
+        [
+          "Where",
+          "Epic Games Store · PC"
+        ]
+      ],
+      "link": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+      "linkLabel": "Claim on Epic",
+      "score": 94,
+      "date": "2026-12-10T16:00:00Z",
+      "expires": "2026-12-17T16:00:00Z",
+      "tags": "skull and bones deluxe edition epic free giveaway keep forever ",
+      "pitch": {
+        "hook": "Skull and Bones Deluxe Edition is free on the Epic Games Store right now, and it is yours to keep.",
+        "context": "The current Epic giveaway is Skull and Bones Deluxe Edition. The claim deadline is Thu, Dec 17 · 11 AM ET.",
+        "payoff": "That is zero dollars with no catch beyond the clock. Claim it once and it stays in your library for good.",
+        "cta": "Open Epic, claim it, and send this to a friend who loves free games.",
+        "altHooks": [
+          "Free game alert: Skull and Bones Deluxe Edition costs nothing right now.",
+          "You can add Skull and Bones Deluxe Edition to your library for zero dollars today."
+        ],
+        "altCtas": [
+          "Set a reminder, claim it when it drops, and check the link for details.",
+          "Share this with a friend who never misses a free game."
+        ]
+      }
+    },
+    {
+      "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
+      "category": "free",
+      "title": "Mystery Game 2 — Holiday Sale 2026",
+      "source": "Epic Games Store",
+      "eyebrow": "Next up · mystery drop",
+      "deadline": "Starts tomorrow · 11 AM ET",
+      "badge": "NEXT UP",
+      "badgeTone": "amber",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
+      "imageAlt": "Epic Games Store mystery giveaway teaser art",
+      "why": "Epic's next mystery giveaway unlocks Thu, Dec 17 · 11 AM ET and stays free for 24 hours only. Nobody knows the title yet.",
+      "facts": [
+        [
+          "Price",
+          "$0 · mystery title"
+        ],
+        [
+          "Unlocks",
+          "Thu, Dec 17 · 11 AM ET"
+        ],
+        [
+          "Window",
+          "24 hours only"
+        ]
+      ],
+      "link": "https://store.epicgames.com/en-US/free-games",
+      "linkLabel": "Open Epic free games",
+      "score": 88,
+      "date": "2026-12-17T16:00:00Z",
+      "expires": "2026-12-17T16:00:00Z",
+      "tags": "mystery game 2 — holiday sale 2026 epic free giveaway next up ",
+      "pitch": {
+        "hook": "Epic's next giveaway is Mystery Game 2 — Holiday Sale 2026, and the clock is already ticking.",
+        "context": "Mystery Game 2 — Holiday Sale 2026 unlocks on Epic soon. The unlock time is Thu, Dec 17 · 11 AM ET.",
+        "payoff": "The listing says 24 hours only, so there is not much time to claim it. Set a reminder now.",
+        "cta": "Open Epic, claim it, and send this to a friend who loves free games.",
+        "altHooks": [
+          "A new Epic giveaway called Mystery Game 2 — Holiday Sale 2026 lands soon, and the window is short.",
+          "Mark your calendar: Mystery Game 2 — Holiday Sale 2026 is about to go free on Epic."
+        ],
+        "altCtas": [
+          "Set a reminder, claim it when it drops, and check the link for details.",
+          "Share this with a friend who never misses a free game."
+        ]
+      }
+    },
+    {
+      "id": "steam-3768760",
+      "category": "steam",
+      "title": "007 First Light",
+      "source": "Steam",
+      "eyebrow": "Flash deal · ends soon",
+      "deadline": "Ends today · 1 PM ET",
+      "badge": "−50%",
+      "badgeTone": "pink",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+      "imageAlt": "007 First Light Steam header art",
+      "why": "007 First Light is 50% off on Steam: $39.99 instead of $79.99. Earn the Number. 007 First Light is a thrilling espionage action-adventure game from IO Interactive. Follow James Bond as a young, resourceful and sometimes reckless recruit in MI6's training programme, and discover an origin story of the world’s most famous… Ends today · 1 PM ET.",
+      "facts": [
+        [
+          "Price",
+          "$39.99 · was $79.99"
+        ],
+        [
+          "Discount",
+          "50% off"
+        ],
+        [
+          "Ends",
+          "today · 1 PM ET"
+        ]
+      ],
+      "link": "https://store.steampowered.com/app/3768760/",
+      "linkLabel": "Open on Steam",
+      "score": 97,
+      "date": "2026-12-16T13:08:38Z",
+      "expires": "2026-12-16T18:00:00Z",
+      "tags": "007 first light steam deal discount action adventure earn the number. 007 first light is a thrilling espionage action-adventure game from io interactive. follow james bond as a young, resourceful and sometimes reckless recruit in mi6's training programme, and discover an origin story of the world’s most famous…",
+      "pitch": {
+        "hook": "007 First Light is down to $39.99 on Steam with 50% off off.",
+        "context": "007 First Light is on sale on Steam at $39.99 · was $79.99. Earn the Number. 007 First Light is a thrilling espionage.",
+        "payoff": "50% off off lasts until today · 1 PM ET. That is the current Steam price, and it can reset when the timer runs out.",
+        "cta": "Open Steam, check the deal, and grab it before the price resets.",
+        "altHooks": [
+          "50% off off 007 First Light on Steam, but the clock is running.",
+          "If 007 First Light was on your wishlist, this discount is worth a look."
+        ],
+        "altCtas": [
+          "Tap the link, check the specs, and buy it before the discount ends.",
+          "Send this to your co-op partner and split the savings."
+        ]
+      }
+    },
+    {
+      "id": "steam-1888160",
+      "category": "steam",
+      "title": "ARMORED CORE VI FIRES OF RUBICON",
+      "source": "Steam",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends tomorrow · 1 PM ET",
+      "badge": "−50%",
+      "badgeTone": "pink",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+      "imageAlt": "ARMORED CORE VI FIRES OF RUBICON Steam header art",
+      "why": "ARMORED CORE VI FIRES OF RUBICON is 50% off on Steam: $29.99 instead of $59.99. A new action game based on the concept of the ARMORED CORE series that uses the knowledge gained from FromSoftware's recent action game development. Ends tomorrow · 1 PM ET.",
+      "facts": [
+        [
+          "Price",
+          "$29.99 · was $59.99"
+        ],
+        [
+          "Discount",
+          "50% off"
+        ],
+        [
+          "Ends",
+          "tomorrow · 1 PM ET"
+        ]
+      ],
+      "link": "https://store.steampowered.com/app/1888160/",
+      "linkLabel": "Open on Steam",
+      "score": 97,
+      "date": "2026-12-16T13:08:38Z",
+      "expires": "2026-12-17T18:00:00Z",
+      "tags": "armored core vi fires of rubicon steam deal discount action a new action game based on the concept of the armored core series that uses the knowledge gained from fromsoftware's recent action game development.",
+      "pitch": {
+        "hook": "ARMORED CORE VI FIRES OF RUBICON is down to $29.99 on Steam with 50% off off.",
+        "context": "ARMORED CORE VI FIRES OF RUBICON is on sale on Steam at $29.99 · was $59.99. A new action game based on the concept of.",
+        "payoff": "50% off off lasts until tomorrow · 1 PM ET. That is the current Steam price, and it can reset when the timer runs out.",
+        "cta": "Open Steam, check the deal, and grab it before the price resets.",
+        "altHooks": [
+          "50% off off ARMORED CORE VI FIRES OF RUBICON on Steam, but the clock is running.",
+          "If ARMORED CORE VI FIRES OF RUBICON was on your wishlist, this discount is worth a look."
+        ],
+        "altCtas": [
+          "Tap the link, check the specs, and buy it before the discount ends.",
+          "Send this to your co-op partner and split the savings."
+        ]
+      }
+    },
+    {
+      "id": "steam-3065800",
+      "category": "steam",
+      "title": "Marathon",
+      "source": "Steam",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends tomorrow · 1 PM ET",
+      "badge": "−50%",
+      "badgeTone": "pink",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
+      "imageAlt": "Marathon Steam header art",
+      "why": "Marathon is 50% off on Steam: $19.99 instead of $39.99. A world beyond life and self. Download your consciousness into a bio-cybernetic shell in Bungie’s multiplayer sci-fi shooter. Fight, explore and face the horrors of Tau Ceti IV, with a crew or solo. Every run is a chance to go further than your last body did. Ends tomorrow · 1 PM ET.",
+      "facts": [
+        [
+          "Price",
+          "$19.99 · was $39.99"
+        ],
+        [
+          "Discount",
+          "50% off"
+        ],
+        [
+          "Ends",
+          "tomorrow · 1 PM ET"
+        ]
+      ],
+      "link": "https://store.steampowered.com/app/3065800/",
+      "linkLabel": "Open on Steam",
+      "score": 97,
+      "date": "2026-12-16T13:08:38Z",
+      "expires": "2026-12-17T18:00:00Z",
+      "tags": "marathon steam deal discount action a world beyond life and self. download your consciousness into a bio-cybernetic shell in bungie’s multiplayer sci-fi shooter. fight, explore and face the horrors of tau ceti iv, with a crew or solo. every run is a chance to go further than your last body did.",
+      "pitch": {
+        "hook": "Marathon is down to $19.99 on Steam with 50% off off.",
+        "context": "Marathon is on sale on Steam at $19.99 · was $39.99. A world beyond life and self. Download your consciousness into.",
+        "payoff": "50% off off lasts until tomorrow · 1 PM ET. That is the current Steam price, and it can reset when the timer runs out.",
+        "cta": "Open Steam, check the deal, and grab it before the price resets.",
+        "altHooks": [
+          "50% off off Marathon on Steam, but the clock is running.",
+          "If Marathon was on your wishlist, this discount is worth a look."
+        ],
+        "altCtas": [
+          "Tap the link, check the specs, and buy it before the discount ends.",
+          "Send this to your co-op partner and split the savings."
+        ]
+      }
+    },
+    {
+      "id": "steam-3764200",
+      "category": "steam",
+      "title": "Resident Evil Requiem",
+      "source": "Steam",
+      "eyebrow": "Steam deal · limited time",
+      "deadline": "Ends tomorrow · 1 PM ET",
+      "badge": "−43%",
+      "badgeTone": "amber",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+      "imageAlt": "Resident Evil Requiem Steam header art",
+      "why": "Resident Evil Requiem is 43% off on Steam: $39.89 instead of $69.99. Requiem for the dead. Nightmare for the living. Prepare to escape death in a heart-stopping experience that will chill you to your core. Ends tomorrow · 1 PM ET.",
+      "facts": [
+        [
+          "Price",
+          "$39.89 · was $69.99"
+        ],
+        [
+          "Discount",
+          "43% off"
+        ],
+        [
+          "Ends",
+          "tomorrow · 1 PM ET"
+        ]
+      ],
+      "link": "https://store.steampowered.com/app/3764200/",
+      "linkLabel": "Open on Steam",
+      "score": 94,
+      "date": "2026-12-16T13:08:38Z",
+      "expires": "2026-12-17T18:00:00Z",
+      "tags": "resident evil requiem steam deal discount action adventure requiem for the dead. nightmare for the living. prepare to escape death in a heart-stopping experience that will chill you to your core.",
+      "pitch": {
+        "hook": "Resident Evil Requiem is down to $39.89 on Steam with 43% off off.",
+        "context": "Resident Evil Requiem is on sale on Steam at $39.89 · was $69.99. Requiem for the dead. Nightmare for the living. Prepare.",
+        "payoff": "43% off off lasts until tomorrow · 1 PM ET. That is the current Steam price, and it can reset when the timer runs out.",
+        "cta": "Open Steam, check the deal, and grab it before the price resets.",
+        "altHooks": [
+          "43% off off Resident Evil Requiem on Steam, but the clock is running.",
+          "If Resident Evil Requiem was on your wishlist, this discount is worth a look."
+        ],
+        "altCtas": [
+          "Tap the link, check the specs, and buy it before the discount ends.",
+          "Send this to your co-op partner and split the savings."
+        ]
+      }
+    },
+    {
+      "id": "steam-3156770",
+      "category": "steam",
+      "title": "Witchfire",
+      "source": "Steam",
+      "eyebrow": "Flash deal · ends soon",
+      "deadline": "Ends today · 8 PM ET",
+      "badge": "−30%",
+      "badgeTone": "pink",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
+      "imageAlt": "Witchfire Steam header art",
+      "why": "Witchfire is 30% off on Steam: $27.99 instead of $39.99. Witchfire is a first-person dark fantasy RPG shooter in which you play as a wicked sinner turned witch hunter on his final mission to reach salvation. Ends today · 8 PM ET.",
+      "facts": [
+        [
+          "Price",
+          "$27.99 · was $39.99"
+        ],
+        [
+          "Discount",
+          "30% off"
+        ],
+        [
+          "Ends",
+          "today · 8 PM ET"
+        ]
+      ],
+      "link": "https://store.steampowered.com/app/3156770/",
+      "linkLabel": "Open on Steam",
+      "score": 88,
+      "date": "2026-12-16T13:08:38Z",
+      "expires": "2026-12-17T01:00:00Z",
+      "tags": "witchfire steam deal discount action early access witchfire is a first-person dark fantasy rpg shooter in which you play as a wicked sinner turned witch hunter on his final mission to reach salvation.",
+      "pitch": {
+        "hook": "Witchfire is down to $27.99 on Steam with 30% off off.",
+        "context": "Witchfire is on sale on Steam at $27.99 · was $39.99. Witchfire is a first-person dark fantasy RPG shooter in which.",
+        "payoff": "30% off off lasts until today · 8 PM ET. That is the current Steam price, and it can reset when the timer runs out.",
+        "cta": "Open Steam, check the deal, and grab it before the price resets.",
+        "altHooks": [
+          "30% off off Witchfire on Steam, but the clock is running.",
+          "If Witchfire was on your wishlist, this discount is worth a look."
+        ],
+        "altCtas": [
+          "Tap the link, check the specs, and buy it before the discount ends.",
+          "Send this to your co-op partner and split the savings."
+        ]
+      }
+    },
+    {
+      "id": "steam-2288340",
+      "category": "steam",
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "source": "Steam",
+      "eyebrow": "Steam deal · limited time",
+      "deadline": "Ends tomorrow · 1 PM ET",
+      "badge": "−30%",
+      "badgeTone": "amber",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
+      "imageAlt": "ACE COMBAT 8: WINGS OF THEVE Steam header art",
+      "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam: $48.99 instead of $69.99. Soar through the skies and rise above every challenge to earn your place among the elite. Engage in intense aerial combat to dominate the battlefield with powerful weapons. Experience a breathtaking campaign filled with high-stakes missions, hard choices, and… Ends tomorrow · 1 PM ET.",
+      "facts": [
+        [
+          "Price",
+          "$48.99 · was $69.99"
+        ],
+        [
+          "Discount",
+          "30% off"
+        ],
+        [
+          "Ends",
+          "tomorrow · 1 PM ET"
+        ]
+      ],
+      "link": "https://store.steampowered.com/app/2288340/",
+      "linkLabel": "Open on Steam",
+      "score": 88,
+      "date": "2026-12-16T13:08:38Z",
+      "expires": "2026-12-17T18:00:00Z",
+      "tags": "ace combat 8: wings of theve steam deal discount action soar through the skies and rise above every challenge to earn your place among the elite. engage in intense aerial combat to dominate the battlefield with powerful weapons. experience a breathtaking campaign filled with high-stakes missions, hard choices, and…",
+      "pitch": {
+        "hook": "ACE COMBAT 8: WINGS OF THEVE is down to $48.99 on Steam with 30% off off.",
+        "context": "ACE COMBAT 8: WINGS OF THEVE is on sale on Steam at $48.99 · was $69.99. Soar through the skies and rise above every challenge.",
+        "payoff": "30% off off lasts until tomorrow · 1 PM ET. That is the current Steam price, and it can reset when the timer runs out.",
+        "cta": "Open Steam, check the deal, and grab it before the price resets.",
+        "altHooks": [
+          "30% off off ACE COMBAT 8: WINGS OF THEVE on Steam, but the clock is running.",
+          "If ACE COMBAT 8: WINGS OF THEVE was on your wishlist, this discount is worth a look."
+        ],
+        "altCtas": [
+          "Tap the link, check the specs, and buy it before the discount ends.",
+          "Send this to your co-op partner and split the savings."
+        ]
+      }
+    },
+    {
+      "id": "tv-63237-2026-12-16",
+      "category": "streaming",
+      "title": "Reincarnated as a Sword · S2E12",
+      "source": "Hulu",
+      "eyebrow": "Upcoming · Hulu",
+      "deadline": "Streams today",
+      "badge": "TODAY",
+      "badgeTone": "pink",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/416/1042156.jpg",
+      "imageLayout": "poster",
+      "imageAlt": "Reincarnated as a Sword poster",
+      "why": "Reincarnated as a Sword arrives on Hulu today. The new episode is S2E12. Reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a…",
+      "facts": [
+        [
+          "Date",
+          "Today"
+        ],
+        [
+          "Platform",
+          "Hulu"
+        ],
+        [
+          "Episode",
+          "S2E12"
+        ]
+      ],
+      "link": "https://www.tvmaze.com/shows/63237/reincarnated-as-a-sword",
+      "linkLabel": "View show details",
+      "score": 90,
+      "date": "2026-12-16T12:00:00Z",
+      "expires": null,
+      "tags": "reincarnated as a sword hulu streaming upcoming new episode action anime fantasy reincarnated as a sentient weapon with memories of his past life, but not his name, a magical sword saves a young beastgirl from a life of slavery. fran, the cat-eared girl, becomes his wielder, and wants only to grow stronger, while the sword wants to know why he is here. together, the strange duo'",
+      "pitch": {
+        "hook": "Reincarnated as a Sword · S2E12 is one of the streaming picks worth your attention right now.",
+        "context": "Reincarnated as a Sword · S2E12 is featured on Hulu. Reincarnated as a sentient weapon with memories of his past life, but not his name.",
+        "payoff": "Reincarnated as a Sword streams today on Hulu. Add it to your watchlist before the group chat moves on.",
+        "cta": "Open the link, add it to your watchlist, and send this to your watch buddy.",
+        "altHooks": [
+          "Your next watch might be Reincarnated as a Sword · S2E12, and it is already getting attention.",
+          "Reincarnated as a Sword · S2E12 is trending on Hulu, so here is the quick version."
+        ],
+        "altCtas": [
+          "Tap the link, add it to your list, and tell me what you think.",
+          "Share this with the friend who always asks what to watch."
+        ]
+      }
+    },
+    {
+      "id": "tv-84576-2026-12-17",
+      "category": "streaming",
+      "title": "Ted: The Animated Series · Season 1",
+      "source": "Peacock",
+      "eyebrow": "Upcoming · Peacock",
+      "deadline": "Streams tomorrow",
+      "badge": "TOMORROW",
+      "badgeTone": "pink",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609333.jpg",
+      "imageLayout": "poster",
+      "imageAlt": "Ted: The Animated Series poster",
+      "why": "Ted: The Animated Series arrives on Peacock tomorrow. The first 8 episodes of Season 1 drop at once. Ted: The Animated Series is a sequel to the Ted and Ted 2 films. Picking up twelve years after the conclusion of the last movie, John…",
+      "facts": [
+        [
+          "Date",
+          "Tomorrow"
+        ],
+        [
+          "Platform",
+          "Peacock"
+        ],
+        [
+          "Episode",
+          "Season 1 premiere · 8 episodes"
+        ]
+      ],
+      "link": "https://www.tvmaze.com/shows/84576/ted-the-animated-series",
+      "linkLabel": "View show details",
+      "score": 96,
+      "date": "2026-12-17T12:00:00Z",
+      "expires": null,
+      "tags": "ted: the animated series peacock streaming upcoming premiere comedy fantasy ted: the animated series is a sequel to the ted and ted 2 films. picking up twelve years after the conclusion of the last movie, john and his thunder-buddy ted are neighbors, both with families of their own and dead-end jobs. the series follows these two lovable stoners as they enable each other's b",
+      "pitch": {
+        "hook": "Ted: The Animated Series · Season 1 is one of the streaming picks worth your attention right now.",
+        "context": "Ted: The Animated Series · Season 1 is featured on Peacock. Ted: The Animated Series is a sequel to the Ted and Ted 2 films. Picking.",
+        "payoff": "Ted: The Animated Series streams tomorrow on Peacock. Add it to your watchlist before the group chat moves on.",
+        "cta": "Open the link, add it to your watchlist, and send this to your watch buddy.",
+        "altHooks": [
+          "Your next watch might be Ted: The Animated Series · Season 1, and it is already getting attention.",
+          "Ted: The Animated Series · Season 1 is trending on Peacock, so here is the quick version."
+        ],
+        "altCtas": [
+          "Tap the link, add it to your list, and tell me what you think.",
+          "Share this with the friend who always asks what to watch."
+        ]
+      }
+    },
+    {
+      "id": "tv-43708-2026-12-18",
+      "category": "streaming",
+      "title": "Spidey and His Amazing Friends · Season 5",
+      "source": "Disney+",
+      "eyebrow": "Upcoming · Disney+",
+      "deadline": "Streams Fri, Dec 18",
+      "badge": "DEC 18",
+      "badgeTone": "pink",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283968.jpg",
+      "imageLayout": "poster",
+      "imageAlt": "Spidey and His Amazing Friends poster",
+      "why": "Spidey and His Amazing Friends arrives on Disney+ on Fri, Dec 18. S5E23–E24 drop together. Our favorite neighborhood web-slinger is used to working solo, but now Peter Parker must discover what it takes to become a truly…",
+      "facts": [
+        [
+          "Date",
+          "Fri, Dec 18"
+        ],
+        [
+          "Platform",
+          "Disney+"
+        ],
+        [
+          "Episode",
+          "S5E23–E24"
+        ]
+      ],
+      "link": "https://www.tvmaze.com/shows/43708/spidey-and-his-amazing-friends",
+      "linkLabel": "View show details",
+      "score": 92,
+      "date": "2026-12-18T12:00:00Z",
+      "expires": null,
+      "tags": "spidey and his amazing friends disney+ streaming upcoming new episode action adventure children our favorite neighborhood web-slinger is used to working solo, but now peter parker must discover what it takes to become a truly amazing super hero: being a spider friend who works well with others. together with his friends miles morales and gwen aka ghost-spider, they will team up with heroes suc",
+      "pitch": {
+        "hook": "Spidey and His Amazing Friends · Season 5 is one of the streaming picks worth your attention right now.",
+        "context": "Spidey and His Amazing Friends · Season 5 is featured on Disney+. Our favorite neighborhood web-slinger is used to working solo, but now Peter Parker must discover.",
+        "payoff": "Spidey and His Amazing Friends streams Fri, Dec 18 on Disney+. Add it to your watchlist before the group chat moves on.",
+        "cta": "Open the link, add it to your watchlist, and send this to your watch buddy.",
+        "altHooks": [
+          "Your next watch might be Spidey and His Amazing Friends · Season 5, and it is already getting attention.",
+          "Spidey and His Amazing Friends · Season 5 is trending on Disney+, so here is the quick version."
+        ],
+        "altCtas": [
+          "Tap the link, add it to your list, and tell me what you think.",
+          "Share this with the friend who always asks what to watch."
+        ]
+      }
+    },
+    {
+      "id": "tv-48830-2026-12-22",
+      "category": "streaming",
+      "title": "Only Murders in the Building · S6E5",
+      "source": "Hulu",
+      "eyebrow": "Upcoming · Hulu",
+      "deadline": "Streams Tue, Dec 22",
+      "badge": "DEC 22",
+      "badgeTone": "pink",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
+      "imageLayout": "poster",
+      "imageAlt": "Only Murders in the Building poster",
+      "why": "Only Murders in the Building arrives on Hulu on Tue, Dec 22. The new episode is S6E5. Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their…",
+      "facts": [
+        [
+          "Date",
+          "Tue, Dec 22"
+        ],
+        [
+          "Platform",
+          "Hulu"
+        ],
+        [
+          "Episode",
+          "S6E5"
+        ]
+      ],
+      "link": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building",
+      "linkLabel": "View show details",
+      "score": 91,
+      "date": "2026-12-22T12:00:00Z",
+      "expires": null,
+      "tags": "only murders in the building hulu streaming upcoming new episode comedy crime mystery only murders in the building follows three new yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
+      "pitch": {
+        "hook": "Only Murders in the Building · S6E5 is one of the streaming picks worth your attention right now.",
+        "context": "Only Murders in the Building · S6E5 is featured on Hulu. Only Murders in the Building follows three New Yorkers who find they have a mutual.",
+        "payoff": "Only Murders in the Building streams Tue, Dec 22 on Hulu. Add it to your watchlist before the group chat moves on.",
+        "cta": "Open the link, add it to your watchlist, and send this to your watch buddy.",
+        "altHooks": [
+          "Your next watch might be Only Murders in the Building · S6E5, and it is already getting attention.",
+          "Only Murders in the Building · S6E5 is trending on Hulu, so here is the quick version."
+        ],
+        "altCtas": [
+          "Tap the link, add it to your list, and tell me what you think.",
+          "Share this with the friend who always asks what to watch."
+        ]
+      }
+    },
+    {
+      "id": "movie-apple-1-i-play-rocky",
+      "category": "streaming",
+      "title": "I Play Rocky",
+      "source": "Apple TV",
+      "eyebrow": "Trending movie · #1 on Apple TV",
+      "deadline": "Top chart · #1 movie",
+      "badge": "#1 MOVIE",
+      "badgeTone": "red",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/600x900bb.jpg",
+      "imageLayout": "poster",
+      "imageAlt": "I Play Rocky movie poster",
+      "why": "I Play Rocky sits at No. 1 on the Apple TV top-movie chart. The electrifying true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds. It is available to rent or buy digitally.",
+      "facts": [
+        [
+          "Chart",
+          "#1 · Apple TV top movies"
+        ],
+        [
+          "Price",
+          "$24.99 · rent or buy"
+        ],
+        [
+          "Format",
+          "Movie · Digital"
+        ]
+      ],
+      "link": "https://itunes.apple.com/us/movie/i-play-rocky/id6828031084?uo=2",
+      "linkLabel": "Open on Apple TV",
+      "score": 92,
+      "date": "2026-11-06T07:00:00Z",
+      "expires": null,
+      "tags": "i play rocky apple tv movie streaming trending top chart the electrifying true story of how sylvester stallone bet everything on himself to play the lead role in rocky against seemingly impossible odds.",
+      "pitch": {
+        "hook": "I Play Rocky is one of the streaming picks worth your attention right now.",
+        "context": "I Play Rocky is featured on Apple TV. The electrifying true story of how Sylvester Stallone bet everything on himself to play.",
+        "payoff": "I Play Rocky holds the #1 spot on Apple TV. It is listed at $24.99 · rent or buy, so add it before the group chat moves on.",
+        "cta": "Open the link, add it to your watchlist, and send this to your watch buddy.",
+        "altHooks": [
+          "Your next watch might be I Play Rocky, and it is already getting attention.",
+          "I Play Rocky is trending on Apple TV, so here is the quick version."
+        ],
+        "altCtas": [
+          "Tap the link, add it to your list, and tell me what you think.",
+          "Share this with the friend who always asks what to watch."
+        ]
+      }
+    },
+    {
+      "id": "movie-apple-2-spider-man-brand-new-day",
+      "category": "streaming",
+      "title": "Spider-Man: Brand New Day",
+      "source": "Apple TV",
+      "eyebrow": "Trending movie · #2 on Apple TV",
+      "deadline": "Top chart · #2 movie",
+      "badge": "#2 MOVIE",
+      "badgeTone": "amber",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.jpg",
+      "imageLayout": "poster",
+      "imageAlt": "Spider-Man: Brand New Day movie poster",
+      "why": "Spider-Man: Brand New Day sits at No. 2 on the Apple TV top-movie chart. It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old… It is available to rent or buy digitally.",
+      "facts": [
+        [
+          "Chart",
+          "#2 · Apple TV top movies"
+        ],
+        [
+          "Price",
+          "$19.99 · rent or buy"
+        ],
+        [
+          "Format",
+          "Movie · Digital"
+        ]
+      ],
+      "link": "https://itunes.apple.com/us/movie/spider-man-brand-new-day/id6793590242?uo=2",
+      "linkLabel": "Open on Apple TV",
+      "score": 90,
+      "date": "2026-07-31T07:00:00Z",
+      "expires": null,
+      "tags": "spider-man: brand new day apple tv movie streaming trending top chart it's a brand new day for peter parker. fighting crime full-time as spider-man in a world that doesn't remember him—and the pressure of seeing his old…",
+      "pitch": {
+        "hook": "Spider-Man: Brand New Day is one of the streaming picks worth your attention right now.",
+        "context": "Spider-Man: Brand New Day is featured on Apple TV. It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in.",
+        "payoff": "Spider-Man: Brand New Day holds the #2 spot on Apple TV. It is listed at $19.99 · rent or buy, so add it before the group chat moves on.",
+        "cta": "Open the link, add it to your watchlist, and send this to your watch buddy.",
+        "altHooks": [
+          "Your next watch might be Spider-Man: Brand New Day, and it is already getting attention.",
+          "Spider-Man: Brand New Day is trending on Apple TV, so here is the quick version."
+        ],
+        "altCtas": [
+          "Tap the link, add it to your list, and tell me what you think.",
+          "Share this with the friend who always asks what to watch."
+        ]
+      }
+    },
+    {
+      "id": "patch-1172470-1852363463723110",
+      "category": "patches",
+      "title": "Apex Legends",
+      "source": "Steam News",
+      "eyebrow": "Apex Legends: Latest Update 12/15/2026",
+      "deadline": "Patched Dec 15",
+      "badge": "UPDATE",
+      "badgeTone": "cyan",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
+      "imageAlt": "Apex Legends Steam header art",
+      "why": "Apex Legends shipped a new update on Dec 15, 2026: ✅FIXED: - Fixed an issue that caused Ranked matchmaking to be temporarily unavailable. - Fixed an issue that blocked players in the New User flow from entering matches…",
+      "facts": [
+        [
+          "Released",
+          "Dec 15, 2026"
+        ],
+        [
+          "Game",
+          "Apex Legends"
+        ],
+        [
+          "Focus",
+          "Apex Legends: Latest Update 12/15/2026"
+        ]
+      ],
+      "link": "https://store.steampowered.com/news/app/1172470/view/1852363463723110",
+      "linkLabel": "Read full patch notes",
+      "score": 94,
+      "date": "2026-12-16T04:42:46Z",
+      "expires": null,
+      "tags": "apex legends patch notes update update apex legends: latest update 12/15/2026 ✅fixed: - fixed an issue that caused ranked matchmaking to be temporarily unavailable. - fixed an issue that blocked players in the new user flow from entering matches. - resolved ",
+      "pitch": {
+        "hook": "Apex Legends just shipped a fresh update, and here is what changed.",
+        "context": "The new Apex Legends patch is live on Steam, focused on Apex Legends: Latest Update 12/15/2026. ✅FIXED: - Fixed an issue that caused Ranked matchmaking to be temporarily.",
+        "payoff": "The update arrived on Dec 15, 2026. Read the notes before you jump back in, then update the game and play.",
+        "cta": "Open the patch notes, update the game, and tell me what changed.",
+        "altHooks": [
+          "New patch alert for Apex Legends.",
+          "Apex Legends players, take note: a fresh update is live."
+        ],
+        "altCtas": [
+          "Check the full notes at the link, then update and jump in.",
+          "Update the game and see what changed for yourself."
+        ]
+      }
+    },
+    {
+      "id": "patch-570-1851729137112094",
+      "category": "patches",
+      "title": "Dota 2",
+      "source": "Steam News",
+      "eyebrow": "NEW HERO: BEX & BOGG",
+      "deadline": "Patched Dec 9",
+      "badge": "MAJOR UPDATE",
+      "badgeTone": "cyan",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
+      "imageAlt": "Dota 2 Steam header art",
+      "why": "Dota 2 shipped a new update on Dec 9, 2026: {STEAM_CLAN_LOC_IMAGE}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png Her whole life, everyone's told Bex (junior witch second class) not to summon Bogg Shuggoth (the…",
+      "facts": [
+        [
+          "Released",
+          "Dec 9, 2026"
+        ],
+        [
+          "Game",
+          "Dota 2"
+        ],
+        [
+          "Focus",
+          "NEW HERO: BEX & BOGG"
+        ]
+      ],
+      "link": "https://store.steampowered.com/news/app/570/view/1851729137112094",
+      "linkLabel": "Read full patch notes",
+      "score": 93,
+      "date": "2026-12-09T22:08:52Z",
+      "expires": null,
+      "tags": "dota 2 patch notes update major update new hero: bex & bogg {steam_clan_loc_image}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png her whole life, everyone's told bex (junior witch second class) not to summon bogg shuggoth (the world d",
+      "pitch": {
+        "hook": "Dota 2 just shipped a fresh update, and here is what changed.",
+        "context": "The new Dota 2 patch is live on Steam, focused on NEW HERO: BEX & BOGG. {STEAM_CLAN_LOC_IMAGE}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png Her whole life, everyone's told Bex (junior witch second class) not.",
+        "payoff": "The update arrived on Dec 9, 2026. Read the notes before you jump back in, then update the game and play.",
+        "cta": "Open the patch notes, update the game, and tell me what changed.",
+        "altHooks": [
+          "New patch alert for Dota 2.",
+          "Dota 2 players, take note: a fresh update is live."
+        ],
+        "altCtas": [
+          "Check the full notes at the link, then update and jump in.",
+          "Update the game and see what changed for yourself."
+        ]
+      }
+    },
+    {
+      "id": "patch-440-1852363463722683",
+      "category": "patches",
+      "title": "Team Fortress 2",
+      "source": "Steam News",
+      "eyebrow": "Team Fortress 2 Update Released",
+      "deadline": "Patched Dec 15",
+      "badge": "UPDATE",
+      "badgeTone": "cyan",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
+      "imageAlt": "Team Fortress 2 Steam header art",
+      "why": "Team Fortress 2 shipped a new update on Dec 15, 2026: Security and stability improvements Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding) Fixed missing BLU team normal map for Mr…",
+      "facts": [
+        [
+          "Released",
+          "Dec 15, 2026"
+        ],
+        [
+          "Game",
+          "Team Fortress 2"
+        ],
+        [
+          "Focus",
+          "Team Fortress 2 Update Released"
+        ]
+      ],
+      "link": "https://store.steampowered.com/news/app/440/view/1852363463722683",
+      "linkLabel": "Read full patch notes",
+      "score": 93,
+      "date": "2026-12-16T01:40:15Z",
+      "expires": null,
+      "tags": "team fortress 2 patch notes update update team fortress 2 update released security and stability improvements fixed explosive headshot working on invulnerable target (community fix from hyperioncoding) fixed missing blu team normal map for mr. juice (com",
+      "pitch": {
+        "hook": "Team Fortress 2 just shipped a fresh update, and here is what changed.",
+        "context": "The new Team Fortress 2 patch is live on Steam, focused on Team Fortress 2 Update Released. Security and stability improvements Fixed Explosive Headshot working on invulnerable target (community.",
+        "payoff": "The update arrived on Dec 15, 2026. Read the notes before you jump back in, then update the game and play.",
+        "cta": "Open the patch notes, update the game, and tell me what changed.",
+        "altHooks": [
+          "New patch alert for Team Fortress 2.",
+          "Team Fortress 2 players, take note: a fresh update is live."
+        ],
+        "altCtas": [
+          "Check the full notes at the link, then update and jump in.",
+          "Update the game and see what changed for yourself."
+        ]
+      }
+    },
+    {
+      "id": "patch-553850-1851729137114402",
+      "category": "patches",
+      "title": "Helldivers 2",
+      "source": "Steam News",
+      "eyebrow": "Wings of Annihilation: 8.0.1",
+      "deadline": "Patched Dec 10",
+      "badge": "UPDATE",
+      "badgeTone": "cyan",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+      "imageAlt": "Helldivers 2 Steam header art",
+      "why": "Helldivers 2 shipped a new update on Dec 10, 2026: Release Captain Morris here to report that Managed Democracy is tenuously restored on Marfark but our megacities on Vernen Wells and Bekvam III still burn! Citizens under…",
+      "facts": [
+        [
+          "Released",
+          "Dec 10, 2026"
+        ],
+        [
+          "Game",
+          "Helldivers 2"
+        ],
+        [
+          "Focus",
+          "Wings of Annihilation: 8.0.1"
+        ]
+      ],
+      "link": "https://store.steampowered.com/news/app/553850/view/1851729137114402",
+      "linkLabel": "Read full patch notes",
+      "score": 89,
+      "date": "2026-12-10T13:00:43Z",
+      "expires": null,
+      "tags": "helldivers 2 patch notes update update wings of annihilation: 8.0.1 release captain morris here to report that managed democracy is tenuously restored on marfark but our megacities on vernen wells and bekvam iii still burn! citizens under siege by ",
+      "pitch": {
+        "hook": "Helldivers 2 just shipped a fresh update, and here is what changed.",
+        "context": "The new Helldivers 2 patch is live on Steam, focused on Wings of Annihilation: 8.0.1. Release Captain Morris here to report that Managed Democracy is tenuously restored.",
+        "payoff": "The update arrived on Dec 10, 2026. Read the notes before you jump back in, then update the game and play.",
+        "cta": "Open the patch notes, update the game, and tell me what changed.",
+        "altHooks": [
+          "New patch alert for Helldivers 2.",
+          "Helldivers 2 players, take note: a fresh update is live."
+        ],
+        "altCtas": [
+          "Check the full notes at the link, then update and jump in.",
+          "Update the game and see what changed for yourself."
+        ]
+      }
+    },
+    {
+      "id": "patch-230410-1851729137111087",
+      "category": "patches",
+      "title": "Warframe",
+      "source": "Steam News",
+      "eyebrow": "Warframe: Tau - Free Update Available Now",
+      "deadline": "Patched Dec 9",
+      "badge": "UPDATE",
+      "badgeTone": "cyan",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
+      "imageAlt": "Warframe Steam header art",
+      "why": "Warframe shipped a new update on Dec 9, 2026: Join us for the start of a brand-new, evolving star system with our most ambitious update yet. Warframe: Tau is your introduction to the next era of Warframe. AWAKEN TO A NEW…",
+      "facts": [
+        [
+          "Released",
+          "Dec 9, 2026"
+        ],
+        [
+          "Game",
+          "Warframe"
+        ],
+        [
+          "Focus",
+          "Warframe: Tau - Free Update Available Now"
+        ]
+      ],
+      "link": "https://store.steampowered.com/news/app/230410/view/1851729137111087",
+      "linkLabel": "Read full patch notes",
+      "score": 88,
+      "date": "2026-12-09T16:36:48Z",
+      "expires": null,
+      "tags": "warframe patch notes update update warframe: tau - free update available now join us for the start of a brand-new, evolving star system with our most ambitious update yet. warframe: tau is your introduction to the next era of warframe. awaken to a new syste",
+      "pitch": {
+        "hook": "Warframe just shipped a fresh update, and here is what changed.",
+        "context": "The new Warframe patch is live on Steam, focused on Warframe: Tau - Free Update Available. Join us for the start of a brand-new, evolving star system.",
+        "payoff": "The update arrived on Dec 9, 2026. Read the notes before you jump back in, then update the game and play.",
+        "cta": "Open the patch notes, update the game, and tell me what changed.",
+        "altHooks": [
+          "New patch alert for Warframe.",
+          "Warframe players, take note: a fresh update is live."
+        ],
+        "altCtas": [
+          "Check the full notes at the link, then update and jump in.",
+          "Update the game and see what changed for yourself."
+        ]
+      }
+    }
+  ]
+}

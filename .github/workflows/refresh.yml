@@ -1,0 +1,47 @@
+name: Refresh Entertainment Hub data
+
+on:
+  schedule:
+    # Every 6 hours (00:00, 06:00, 12:00, 18:00 UTC).
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: entertainment-hub-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live sources and rewrite data.json
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: deepseek-flash
+          DEEPSEEK_BASE_URL: https://api.deepseek.com
+          DEEPSEEK_THINKING: disabled
+        run: python update_data.py
+
+      - name: Commit updated data.json
+        run: |
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "data.json is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh entertainment data"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
