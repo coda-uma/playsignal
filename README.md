@@ -13,6 +13,9 @@ entertainment-hub-auto/
 ├── .env.example                # Local configuration template
 ├── .gitignore
 ├── .nojekyll                   # Serve files as-is on GitHub Pages
+├── robots.txt                  # Allow search engines + point to sitemap
+├── sitemap.xml                 # Homepage sitemap
+├── og-image.png                # 1200x630 social share card
 └── README.md
 ```
 
@@ -85,6 +88,61 @@ You can also copy `.env.example` to `.env` and fill in `DEEPSEEK_API_KEY`; the s
 | `MAX_STREAMING` | `6` | Maximum TV/movie cards (keeps up to 3 movies). |
 | `MAX_PATCHES` | `5` | Maximum patch-note cards. |
 | `STREAMING_DAYS` | `7` | TVmaze look-ahead window in days. |
+| `AFFILIATE_AMAZON_TAG` | _(none)_ | Optional public Amazon Associates tag. Tags amazon links and adds a "Check on Amazon" offer to game/streaming cards. |
+| `AFFILIATE_LINKS_JSON` | _(none)_ | Optional JSON list of extra affiliate offer templates (see below). |
+
+## Monetization, analytics, and disclosure
+
+The site is ready for affiliate links, click tracking, and sharing without a backend.
+
+### Affiliate offers (public repo Variables, never secrets)
+Add these under **Settings → Secrets and variables → Actions → Variables** (public IDs are fine here):
+- `AFFILIATE_AMAZON_TAG` — your Amazon Associates tag, e.g. `yourtag-20`.
+- `AFFILIATE_LINKS_JSON` — a JSON list of extra offer buttons. Placeholders: `{query}` (URL-encoded card title), `{title}`, `{category}`, `{id}`, `{url}`.
+
+```json
+[
+  {
+    "label": "Check this deal",
+    "url": "https://example.com/search?q={query}&ref=YOUR_AFFILIATE_ID",
+    "categories": ["steam", "free", "streaming"]
+  }
+]
+```
+
+- Each card can carry up to 3 extra offers. Offer links render with `rel="sponsored noopener noreferrer"` and an **Affiliate** tag.
+- If an existing card link is an Amazon URL, `AFFILIATE_AMAZON_TAG` appends `tag=...` and marks the primary link as sponsored.
+- The footer always displays an affiliate disclosure. Update `AFFILIATE_DISCLOSURE` in `update_data.py` if you need different wording.
+- Affiliate offers are refreshed by the workflow every 6 hours; no code changes are needed after setting the variables.
+
+### Click tracking (optional analytics provider)
+`index.html` emits events: `page_view`, `outbound_click`, `affiliate_click`, and `share_click`.
+- **Plausible:** add your Plausible script tag; events call `window.plausible(name, { props })` automatically.
+- **Google Analytics / GTM:** add your gtag or GTM snippet; events call `window.gtag('event', name, props)` or push to `window.dataLayer`.
+- **Custom endpoint:** set `<meta name="eh-analytics-endpoint" content="https://your-collector.example/events">` in `index.html`; events are sent with `navigator.sendBeacon`.
+- Without a provider, the last 100 events are kept only in the visitor's browser (`localStorage` key `eh_clicks_v1`).
+
+### Sharing
+- Every card has a share button; the Quick Pitch modal has one too, wired to the current pitch variation.
+- Uses the native share sheet when available, otherwise copies `title — hook + deep link` to the clipboard.
+- Deep links look like `#signal-<card-id>` and scroll/highlight the matching card on load.
+
+### SEO and social cards
+- `index.html` includes canonical, meta description, Open Graph, Twitter Card, and JSON-LD (`WebSite`) tags.
+- `robots.txt`, `sitemap.xml`, and `og-image.png` live at the repo root.
+- When you switch to a custom domain, update the absolute URLs in `index.html`, `robots.txt`, and `sitemap.xml`.
+
+## Custom domain setup (GitHub Pages)
+
+1. Buy a domain (or use a subdomain you control).
+2. In **Settings → Pages → Custom domain**, enter `your-domain.com` and save. GitHub creates a `CNAME` file in the repo.
+3. At your DNS provider add:
+   - **Apex/root** `A` records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - **`www`** `CNAME` record: `coda-uma.github.io`
+   - Optional `AAAA` records: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+4. Wait for DNS to verify in **Settings → Pages**, then enable **Enforce HTTPS**.
+5. Replace `https://coda-uma.github.io/entertainment-hub-auto/` in `index.html` (canonical/OG/Twitter/JSON-LD), `robots.txt`, and `sitemap.xml` with your custom domain.
+6. Re-run the refresh workflow so the deploy picks up the change; no CNAME file is needed for the default `github.io` URL.
 
 ## data.json shape
 

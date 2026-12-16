@@ -19,10 +19,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -32,6 +32,9 @@ jobs:
           DEEPSEEK_MODEL: deepseek-flash
           DEEPSEEK_BASE_URL: https://api.deepseek.com
           DEEPSEEK_THINKING: disabled
+          # Public affiliate IDs are repo Variables (Settings > Secrets and variables > Actions > Variables), not secrets.
+          AFFILIATE_AMAZON_TAG: ${{ vars.AFFILIATE_AMAZON_TAG }}
+          AFFILIATE_LINKS_JSON: ${{ vars.AFFILIATE_LINKS_JSON }}
         run: python update_data.py
 
       - name: Commit updated data.json

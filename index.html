@@ -7,6 +7,26 @@
 <meta name="theme-color" content="#04070d">
 <title>Entertainment Hub — Your Week in Play</title>
 <meta name="description" content="A live sci-fi HUD for the week's free games, hottest Steam deals, trending streaming titles, and freshest patch notes — with a 30-second pitch for every card.">
+<link rel="canonical" href="https://coda-uma.github.io/entertainment-hub-auto/">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Entertainment Hub">
+<meta name="eh-analytics-endpoint" content="">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Entertainment Hub">
+<meta property="og:title" content="Entertainment Hub — Your Week in Play">
+<meta property="og:description" content="Live free games, Steam deals, streaming picks, and patch notes — refreshed every 6 hours with a 30-second pitch for every card.">
+<meta property="og:url" content="https://coda-uma.github.io/entertainment-hub-auto/">
+<meta property="og:image" content="https://coda-uma.github.io/entertainment-hub-auto/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Entertainment Hub — live deals, free games, streaming picks and patch notes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Entertainment Hub — Your Week in Play">
+<meta name="twitter:description" content="Live free games, Steam deals, streaming picks, and patch notes — refreshed every 6 hours with a 30-second pitch for every card.">
+<meta name="twitter:image" content="https://coda-uma.github.io/entertainment-hub-auto/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Entertainment Hub","url":"https://coda-uma.github.io/entertainment-hub-auto/","description":"A live HUD for the week's free games, hottest Steam deals, trending streaming titles, and freshest patch notes, with a 30-second pitch for every card.","inLanguage":"en"}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23060b14'/%3E%3Cpath d='M20 5 33 12.5v15L20 35 7 27.5v-15z' fill='none' stroke='%235cf2ff' stroke-width='2'/%3E%3Cpath d='M17 14.5 26 20l-9 5.5z' fill='%235cf2ff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -501,13 +521,25 @@ body.no-glow .radar-blip{box-shadow:none}
 .btn-pitch .pitch-pill{padding:3px 5px;border-radius:6px;background:rgba(3,12,20,.16);font-family:var(--font-mono);font-size:.56rem;font-weight:700;letter-spacing:.02em;line-height:1}
 .btn-pitch:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 18px 34px -12px rgba(var(--accent-rgb),.75)}
 .btn-pitch:active{transform:translateY(0)}
-.btn-open{
+.btn-open,.btn-share{
   flex:0 0 42px;min-height:42px;display:grid;place-items:center;border-radius:12px;border:1px solid var(--line-2);
-  background:rgba(255,255,255,.03);color:var(--ink);text-decoration:none;
+  background:rgba(255,255,255,.03);color:var(--ink);text-decoration:none;cursor:pointer;
   transition:border-color .2s,color .2s,box-shadow .2s,transform .2s,background .2s;
 }
-.btn-open .ic{width:17px;height:17px}
-.btn-open:hover{border-color:var(--cat);color:var(--cat);background:rgba(var(--cat-rgb),.07);box-shadow:0 0 24px -8px rgba(var(--cat-rgb),.6);transform:translateY(-2px)}
+.btn-open .ic,.btn-share .ic{width:17px;height:17px}
+.btn-open:hover,.btn-share:hover{border-color:var(--cat);color:var(--cat);background:rgba(var(--cat-rgb),.07);box-shadow:0 0 24px -8px rgba(var(--cat-rgb),.6);transform:translateY(-2px)}
+.card{scroll-margin-top:92px}
+.card.hash-target{border-color:var(--accent);box-shadow:var(--glow)}
+.card-actions + .card-offers{margin-top:-8px}
+.card-offers{display:flex;flex-wrap:wrap;gap:7px;padding:0 18px 16px}
+.btn-offer{
+  display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border-radius:9px;border:1px dashed var(--line-2);
+  background:rgba(var(--accent-rgb),.05);color:var(--ink-soft);text-decoration:none;
+  font-family:var(--font-mono);font-size:.58rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  transition:border-color .2s,color .2s,background .2s,transform .2s;
+}
+.btn-offer:hover{border-color:var(--accent);color:var(--accent);background:rgba(var(--accent-rgb),.1);transform:translateY(-1px)}
+.btn-offer .tag{padding:2px 4px;border-radius:4px;background:rgba(var(--accent-rgb),.16);color:var(--accent);font-size:.48rem;letter-spacing:.08em}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .65s var(--ease);transition-delay:calc(var(--i,0) * 42ms)}
 .reveal.in{opacity:1;transform:none}
 .empty-state{
@@ -541,6 +573,8 @@ body.no-glow .radar-blip{box-shadow:none}
 .footer-brand i{width:8px;height:8px;border-radius:2px;background:var(--accent);transform:rotate(45deg);box-shadow:0 0 12px var(--accent)}
 .footer-copy{max-width:790px;font-size:.74rem;line-height:1.65;color:var(--dim)}
 .footer-copy b{color:var(--muted);font-weight:600}
+.affiliate-disclosure{max-width:790px;margin:8px 0 0;font-size:.7rem;line-height:1.55;color:var(--muted)}
+.affiliate-disclosure b{color:var(--ink-soft);font-weight:600}
 .footer-meta{display:flex;flex-direction:column;gap:5px;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);text-align:right}
 .footer-meta b{color:var(--muted);font-weight:600}
 
@@ -1118,7 +1152,7 @@ body.reduce-motion .card[data-cat="streaming"]:hover .poster-fg{transform:transl
         <article class="insight reveal" style="--i:2">
           <span class="num">03 / YOUR VIBE</span>
           <h3>Custom, and completely on-device.</h3>
-          <p>Themes, particles, and image-based palette analysis all happen in this file. No uploads, no accounts, no tracking. Bookmark picks and export them as a clean markdown script whenever you’re ready.</p>
+          <p>Themes, particles, and image-based palette analysis all happen in this file. No uploads, no accounts. Optional anonymous click analytics only sends data if you configure an analytics provider. Bookmark picks and export them as a clean markdown script whenever you’re ready.</p>
         </article>
       </div>
     </section>
@@ -1130,11 +1164,12 @@ body.reduce-motion .card[data-cat="streaming"]:hover .poster-fg{transform:transl
     <div>
       <div class="footer-brand"><i></i> ENTERTAINMENT HUB</div>
       <p class="footer-copy"><b>Snapshot:</b> <span id="footer-snapshot">Loading snapshot…</span>. Prices are USD; deadlines are shown in Eastern Time. Deals and giveaways move fast — the retailer’s page is always the final word. Images are served from the original storefronts and networks. <b>Sources:</b> <span id="footer-sources">Steam, Epic Games Store, TVmaze, Apple TV, Steam News, and the linked publisher pages.</span></p>
+      <p class="affiliate-disclosure" id="affiliate-disclosure"><b>Affiliate disclosure:</b> Some outbound links on this page may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>
     </div>
     <div class="footer-meta">
       <span><b>Build</b> STATIC / DATA-DRIVEN</span>
       <span><b>Data</b> <span id="footer-data">LOADING SIGNAL DATA</span></span>
-      <span><b>Privacy</b> LOCAL-ONLY CUSTOMIZER</span>
+      <span><b>Privacy</b> LOCAL-ONLY CUSTOMIZER · OPTIONAL ANALYTICS</span>
     </div>
   </div>
 </footer>
@@ -1320,6 +1355,10 @@ body.reduce-motion .card[data-cat="streaming"]:hover .poster-fg{transform:transl
             <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="12" rx="2"/><path d="M15.5 8.5V5.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2"/></svg>
             Copy script
           </button>
+          <button class="btn-outline" type="button" id="share-pitch">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.5M8.2 13.2l7.6 4.5"/></svg>
+            Share
+          </button>
           <button class="btn-outline" type="button" id="regen-pitch">
             <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 8V4.5l-2 2A8 8 0 1 0 20 12"/><path d="M19 4.5h-4"/></svg>
             Regenerate
@@ -1391,7 +1430,7 @@ let SIGNALS = [];
     lime: { name: 'Toxic Lime', accent: [200, 255, 77], accent2: [61, 255, 192], accent3: [255, 209, 102] },
     solar: { name: 'Solar Flare', accent: [255, 179, 71], accent2: [255, 94, 91], accent3: [255, 230, 109] }
   };
-  const STORAGE = { settings: 'eh_settings_v1', saved: 'eh_saved_v1', custom: 'eh_custom_theme_v1' };
+  const STORAGE = { settings: 'eh_settings_v1', saved: 'eh_saved_v1', custom: 'eh_custom_theme_v1', clicks: 'eh_clicks_v1' };
   const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const REDUCED_AT_INIT = Boolean(prefersReduced);
 
@@ -1404,7 +1443,8 @@ let SIGNALS = [];
     download: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7.5 11 12 15.5 16.5 11M5 19.5h14"/></svg>',
     refresh: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 8V4.5l-2 2A8 8 0 1 0 20 12"/><path d="M19 4.5h-4"/></svg>',
     trash: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.8h5V7M7 7l.8 12h8.4L17 7M10 10.8v4.8M14 10.8v4.8"/></svg>',
-    spark: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.8 9l5.5 1.8-5.5 1.8L12 18.1l-1.8-5.5L4.7 10.8 10.2 9z"/><path d="M18.5 16.2v3.2M17 17.8h3"/></svg>'
+    spark: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 13.8 9l5.5 1.8-5.5 1.8L12 18.1l-1.8-5.5L4.7 10.8 10.2 9z"/><path d="M18.5 16.2v3.2M17 17.8h3"/></svg>',
+    share: '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.5M8.2 13.2l7.6 4.5"/></svg>'
   };
 
   function loadJSON(key, fallback) {
@@ -1417,6 +1457,35 @@ let SIGNALS = [];
   }
   function saveJSON(key, value) {
     try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* private mode / file restrictions */ }
+  }
+
+  /* Lightweight, privacy-friendly event tracking. Uses Plausible, gtag, or
+     dataLayer when present, keeps the last 100 events locally, and optionally
+     beacons to <meta name="eh-analytics-endpoint" content="...">. */
+  function trackEvent(name, props = {}) {
+    const safeProps = {};
+    Object.keys(props || {}).forEach(key => {
+      const value = props[key];
+      if (value !== undefined && value !== null) safeProps[key] = String(value).slice(0, 200);
+    });
+    const payload = { event: name, ...safeProps, page: location.pathname, ts: new Date().toISOString() };
+    try {
+      if (typeof window.plausible === 'function') window.plausible(name, { props: safeProps });
+      if (typeof window.gtag === 'function') window.gtag('event', name, safeProps);
+      if (Array.isArray(window.dataLayer)) window.dataLayer.push({ event: name, ...safeProps });
+      if (name !== 'page_view') {
+        const log = loadJSON(STORAGE.clicks, []);
+        if (Array.isArray(log)) {
+          log.push(payload);
+          saveJSON(STORAGE.clicks, log.slice(-100));
+        }
+      }
+      const meta = document.querySelector('meta[name="eh-analytics-endpoint"]');
+      const endpoint = meta && meta.content ? meta.content.trim() : '';
+      if (endpoint && navigator.sendBeacon) {
+        navigator.sendBeacon(endpoint, new Blob([JSON.stringify(payload)], { type: 'application/json' }));
+      }
+    } catch { /* analytics must never break the page */ }
   }
 
   /* ------------------------------------------------------------------------
@@ -1866,10 +1935,23 @@ let SIGNALS = [];
     return `<div class="card-media">${src ? `<img class="cover" src="${esc(src)}" alt="${alt}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">` : ''}${badges}</div>`;
   }
 
+  function offersHTML(card) {
+    const offers = Array.isArray(card.offers) ? card.offers.filter(offer => offer && typeof offer.url === 'string') : [];
+    if (!offers.length) return '';
+    return `<div class="card-offers">${offers.map(offer => {
+      const url = safeUrl(offer.url);
+      if (url === '#') return '';
+      const tag = offer.affiliate ? ' <span class="tag">Affiliate</span>' : '';
+      return `<a class="btn-offer" href="${esc(url)}" target="_blank" rel="sponsored noopener noreferrer" data-track-link="affiliate" aria-label="${esc(offer.label || 'View offer')} — opens in a new tab">${esc(offer.label || 'View offer')}${tag}</a>`;
+    }).join('')}</div>`;
+  }
+
   function cardHTML(card, index) {
     const facts = card.facts.map(([k, v]) => `<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
     const titleId = `card-title-${card.id}`;
-    return `<article class="card reveal" data-cat="${esc(card.category)}" data-id="${esc(card.id)}" aria-labelledby="${esc(titleId)}" style="--i:${index}">
+    const primaryRel = card.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer';
+    const primaryType = card.affiliate ? 'affiliate' : 'primary';
+    return `<article class="card reveal" id="signal-${esc(card.id)}" data-cat="${esc(card.category)}" data-id="${esc(card.id)}" aria-labelledby="${esc(titleId)}" style="--i:${index}">
       ${mediaHTML(card)}
       <div class="card-body">
         <div class="card-meta">
@@ -1882,8 +1964,10 @@ let SIGNALS = [];
       </div>
       <div class="card-actions">
         <button class="btn-pitch" type="button" data-pitch="${esc(card.id)}" aria-label="Quick Pitch 30s for ${esc(card.title)}">${IC.play} Quick Pitch <span class="pitch-pill">30s</span></button>
-        <a class="btn-open" href="${safeUrl(card.link)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(card.linkLabel)} — opens in a new tab" title="${esc(card.linkLabel)}">${IC.arrow}</a>
+        <button class="btn-share" type="button" data-share="${esc(card.id)}" aria-label="Share ${esc(card.title)}" title="Share this pick">${IC.share}</button>
+        <a class="btn-open" href="${safeUrl(card.link)}" target="_blank" rel="${primaryRel}" data-track-link="${primaryType}" aria-label="${esc(card.linkLabel)} — opens in a new tab" title="${esc(card.linkLabel)}">${IC.arrow}</a>
       </div>
+      ${offersHTML(card)}
     </article>`;
   }
 
@@ -2146,6 +2230,44 @@ let SIGNALS = [];
       } catch { ok = false; }
     }
     toast(ok ? successMessage : 'Copy was blocked by the browser — select the text and copy it manually.');
+  }
+
+  function cardShareUrl(card) {
+    const base = `${location.origin}${location.pathname}`;
+    return `${base}#signal-${encodeURIComponent(card.id)}`;
+  }
+
+  async function shareCard(id, variation = 0) {
+    const card = SIGNALS.find(c => c.id === id);
+    if (!card) return;
+    const parts = getPitchParts(card, variation);
+    const url = cardShareUrl(card);
+    const text = `${card.title} — ${parts.HOOK}`;
+    const method = typeof navigator.share === 'function' ? 'native' : 'copy';
+    trackEvent('share_click', { card_id: card.id, category: card.category, title: card.title, method });
+    if (method === 'native') {
+      try {
+        await navigator.share({ title: `${card.title} · Entertainment Hub`, text, url });
+        toast('Share sheet opened.');
+        return;
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+    }
+    await copyText(`${text}\n${url}`, 'Share text + link copied to clipboard.');
+  }
+
+  function revealHashCard() {
+    if (!location.hash.startsWith('#signal-')) return;
+    const id = location.hash.slice('#signal-'.length);
+    let cardId = id;
+    try { cardId = decodeURIComponent(id); } catch { /* keep raw */ }
+    const el = document.getElementById(`signal-${cardId}`);
+    if (!el) return;
+    setTimeout(() => {
+      el.classList.add('in', 'hash-target');
+      el.scrollIntoView({ behavior: settings.reduceMotion ? 'auto' : 'smooth', block: 'center' });
+    }, 140);
   }
 
   /* ------------------------------------------------------------------------
@@ -2569,6 +2691,24 @@ let SIGNALS = [];
 
     // Card/hero actions (delegated)
     document.addEventListener('click', (e) => {
+      const outbound = e.target.closest('a[data-track-link]');
+      if (outbound) {
+        const cardEl = outbound.closest('.card');
+        const card = cardEl ? SIGNALS.find(c => c.id === cardEl.dataset.id) : null;
+        let destination = '';
+        try { destination = new URL(outbound.href).hostname; } catch { /* ignore */ }
+        const linkType = outbound.dataset.trackLink || 'primary';
+        trackEvent(linkType === 'affiliate' ? 'affiliate_click' : 'outbound_click', {
+          link_type: linkType,
+          card_id: card ? card.id : '',
+          category: card ? card.category : '',
+          title: card ? card.title : '',
+          destination
+        });
+        return;
+      }
+      const shareBtn = e.target.closest('[data-share]');
+      if (shareBtn) { shareCard(shareBtn.dataset.share, 0); return; }
       const pitchBtn = e.target.closest('[data-pitch]');
       if (pitchBtn) { openPitch(pitchBtn.dataset.pitch); return; }
       const saveBtn = e.target.closest('[data-save]');
@@ -2725,6 +2865,9 @@ let SIGNALS = [];
     $('#copy-pitch')?.addEventListener('click', () => {
       if (pitchPlain) copyText(pitchPlain, 'Script copied — go make it vertical.');
     });
+    $('#share-pitch')?.addEventListener('click', () => {
+      if (activePitch.id) shareCard(activePitch.id, activePitch.variation);
+    });
     $('#save-pitch')?.addEventListener('click', () => {
       if (activePitch.id) toggleSaved(activePitch.id);
     });
@@ -2786,7 +2929,10 @@ let SIGNALS = [];
     renderGrid();
     updateSaveUI();
     updateTabsFade();
+    revealHashCard();
+    trackEvent('page_view', { updated_at: UPDATED_AT });
     window.addEventListener('load', updateTabsFade);
+    window.addEventListener('hashchange', revealHashCard);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateTabsFade).catch(() => {});
     if (loadError) toast('Could not load data.json — showing an empty feed.');
   }
@@ -2797,7 +2943,7 @@ let SIGNALS = [];
   // Small debug/test surface — handy for tinkering in the console.
   window.__EH__ = {
     openPitch, closeOverlays, openCustomizer, openSaved, setFilter, toggleSaved,
-    buildMarkdown, analyzeImage, makeDemoFile,
+    buildMarkdown, analyzeImage, makeDemoFile, shareCard, trackEvent, revealHashCard,
     getSaved: () => Array.from(savedIds),
     getState: () => ({ settings: Object.assign({}, settings), customTheme: customTheme ? Object.assign({}, customTheme) : null, filter, query, sortBy, saved: Array.from(savedIds), activePitch: Object.assign({}, activePitch) }),
     getSignals: () => SIGNALS.map(s => ({ id: s.id, category: s.category, title: s.title, score: s.score }))

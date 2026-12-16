@@ -1069,6 +1069,18 @@ def public_card(card: dict) -> dict:
 
 def validate_payload(payload: dict) -> None:
     errors: list[str] = []
+    for card in payload.get("signals") or []:
+        offers = card.get("offers") if isinstance(card, dict) else None
+        if offers is None:
+            continue
+        if not isinstance(offers, list):
+            errors.append(f"{card.get('id') or 'card'}: offers must be a list")
+            continue
+        for offer in offers:
+            if not isinstance(offer, dict) or not isinstance(offer.get("label"), str) or not offer["label"].strip():
+                errors.append(f"{card.get('id') or 'card'}: offer is missing a label")
+            elif not re.match(r"^https?://", str(offer.get("url") or "")):
+                errors.append(f"{card.get('id') or 'card'}: offer has an invalid url")
     ticker = payload.get("ticker")
     signals = payload.get("signals")
     if not isinstance(ticker, list) or not ticker:
@@ -1126,6 +1138,116 @@ def atomic_write_json(path: Path, payload: dict) -> None:
     temp = path.with_name(f".{path.name}.{os.getpid()}.tmp")
     temp.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     os.replace(temp, path)
+
+
+# --------------------------------------------------------------------------
+# Optional affiliate links (public IDs come from repo Variables, never secrets)
+# --------------------------------------------------------------------------
+AFFILIATE_DISCLOSURE = (
+    "Some outbound links on this page are affiliate links. If you buy through them, "
+    "we may earn a commission at no extra cost to you."
+)
+AMAZON_SEARCH_URL = "https://www.amazon.com/s?k={query}&tag={tag}"
+AFFILIATE_DEFAULT_CATEGORIES = ("steam", "free", "streaming")
+
+
+def parse_affiliate_templates() -> list[dict]:
+    raw = os.environ.get("AFFILIATE_LINKS_JSON", "").strip()
+    if not raw:
+        return []
+    try:
+        items = json.loads(raw)
+    except ValueError:
+        log("WARN AFFILIATE_LINKS_JSON is not valid JSON; ignoring affiliate offers.")
+        return []
+    if isinstance(items, dict):
+        items = [items]
+    if not isinstance(items, list):
+        log("WARN AFFILIATE_LINKS_JSON must be a JSON list; ignoring affiliate offers.")
+        return []
+    templates: list[dict] = []
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        label = str(item.get("label") or "").strip()[:48]
+        url = str(item.get("url") or item.get("urlTemplate") or "").strip()
+        if not label or not url:
+            continue
+        parsed = urllib.parse.urlsplit(url)
+        if parsed.scheme not in ("http", "https") or not parsed.netloc:
+            log("WARN Ignoring affiliate offer with a non-http(s) URL template.")
+            continue
+        raw_cats = item.get("categories")
+        if isinstance(raw_cats, list):
+            cats = [str(c).strip().lower() for c in raw_cats if str(c).strip().lower() in CATEGORIES]
+        else:
+            cats = list(AFFILIATE_DEFAULT_CATEGORIES)
+        if cats:
+            templates.append({"label": label, "url": url, "categories": cats})
+    return templates
+
+
+def with_amazon_tag(url: str, tag: str) -> str:
+    try:
+        parts = urllib.parse.urlsplit(str(url or ""))
+        host = (parts.hostname or "").lower()
+        if not re.match(r"^(?:[a-z0-9-]+\.)*amazon\.[a-z.]+$", host):
+            return url
+        query = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True) if k != "tag"]
+        query.append(("tag", tag))
+        return urllib.parse.urlunsplit((parts.scheme, parts.netloc, parts.path, urllib.parse.urlencode(query), parts.fragment))
+    except Exception:
+        return url
+
+
+def build_affiliate_offers(card: dict, templates: list[dict], amazon_tag: str) -> list[dict]:
+    offers: list[dict] = []
+    existing = {str(card.get("link") or "")}
+    query = urllib.parse.quote_plus(str(card.get("title") or "").strip())
+    if not query:
+        return offers
+    for template in templates:
+        if card["category"] not in template["categories"]:
+            continue
+        url = (template["url"]
+               .replace("{query}", query)
+               .replace("{title}", query)
+               .replace("{category}", card["category"])
+               .replace("{id}", urllib.parse.quote(str(card.get("id") or ""), safe=""))
+               .replace("{url}", urllib.parse.quote(str(card.get("link") or ""), safe="")))
+        parsed = urllib.parse.urlsplit(url)
+        if parsed.scheme not in ("http", "https") or not parsed.netloc or url in existing:
+            continue
+        offers.append({"label": template["label"], "url": url, "affiliate": True})
+        existing.add(url)
+    if amazon_tag and card["category"] in AFFILIATE_DEFAULT_CATEGORIES:
+        url = AMAZON_SEARCH_URL.format(query=query, tag=urllib.parse.quote(amazon_tag, safe=""))
+        if url not in existing:
+            offers.append({"label": "Check on Amazon", "url": url, "affiliate": True})
+    return offers[:3]
+
+
+def apply_affiliate_links(cards: list[dict]) -> bool:
+    """Attach optional affiliate offers from public env/repo variables."""
+    amazon_tag = os.environ.get("AFFILIATE_AMAZON_TAG", "").strip()
+    templates = parse_affiliate_templates()
+    if not amazon_tag and not templates:
+        return False
+    active = False
+    for card in cards:
+        if amazon_tag:
+            tagged = with_amazon_tag(card.get("link", ""), amazon_tag)
+            if tagged != card.get("link"):
+                card["link"] = tagged
+                card["affiliate"] = True
+                active = True
+        offers = build_affiliate_offers(card, templates, amazon_tag)
+        if offers:
+            card["offers"] = offers
+            active = True
+    if active:
+        log(f"Affiliate offers attached to {sum(1 for c in cards if c.get('offers') or c.get('affiliate'))} card(s).")
+    return active
 
 
 # --------------------------------------------------------------------------
@@ -1213,9 +1335,11 @@ def refresh(output: Path, use_ai: bool = True, now: dt.datetime | None = None) -
         card["why"] = copy["why"]
         card["pitch"] = copy["pitch"]
 
+    affiliate_active = apply_affiliate_links(cards)
     payload = {
         "updatedAt": iso_utc(now),
         "ticker": merge_ticker(ai_lines, fallback_lines),
+        "affiliateDisclosure": AFFILIATE_DISCLOSURE if affiliate_active else "",
         "signals": [public_card(card) for card in cards],
     }
     validate_payload(payload)
