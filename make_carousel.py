@@ -214,6 +214,21 @@ def deadline_display(card: dict) -> str:
     return dl or "soon"
 
 
+def short_title(title: str, max_words: int = 4) -> str:
+    """Compact a game title for a punchy hook (drop subtitles, keep roman numeral)."""
+    head = re.split(r"\s*[:—]\s*|\s+-\s+", str(title or "").strip())[0]
+    head = re.sub(r"\bGrand Theft Auto\s+(V|VI|IV)\b", r"GTA \1", head, flags=re.I)
+    words = head.split()
+    roman = re.compile(r"^(II|III|IV|V|VI|VII|VIII|IX|X)$", re.I)
+    for i in range(len(words) - 1, 0, -1):
+        if roman.match(words[i].rstrip(",.")):
+            words = words[: i + 1]
+            break
+    else:
+        words = words[:max_words]
+    return " ".join(words).upper()
+
+
 def build_hook(card: dict) -> str:
     cat = str(card.get("category") or "").lower()
     if cat == "free":
@@ -221,6 +236,9 @@ def build_hook(card: dict) -> str:
     badge = str(card.get("badge") or "")
     if cat == "steam":
         m = re.search(r"(\d+)\s*%", badge.replace("−", "-"))
+        name = short_title(card.get("title") or "")
+        if m and name:
+            return f"{name} {m.group(1)}% OFF NOW"
         if m:
             return f"{m.group(1)}% OFF RIGHT NOW"
     return badge.strip().upper() or "WORTH A LOOK"
