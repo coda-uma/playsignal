@@ -24,18 +24,31 @@ CATEGORY_LABEL = {
 DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
 
-def load_signals(path: Path) -> tuple[list[dict], str]:
+def load_signals(path: Path) -> tuple[list[dict], str, dict]:
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError) as exc:
         print(f"[calendar] WARN could not read data.json: {type(exc).__name__}")
-        return [], ""
+        return [], "", {}
     signals = data.get("signals") if isinstance(data, dict) else []
     updated = str(data.get("updatedAt") or "") if isinstance(data, dict) else ""
+    support = data.get("support") if isinstance(data, dict) and isinstance(data.get("support"), dict) else {}
+    if not isinstance(support.get("url"), str) or not support.get("url", "").startswith(("http://", "https://")):
+        support = {}
     if not isinstance(signals, list):
-        return [], updated
+        return [], updated, support
     valid = [s for s in signals if isinstance(s, dict) and s.get("id") and s.get("title") and isinstance(s.get("pitch"), dict)]
-    return valid, updated
+    return valid, updated, support
+
+
+def offer_lines(card: dict) -> list[str]:
+    offers = card.get("offers") if isinstance(card.get("offers"), list) else []
+    lines = []
+    for offer in offers[:3]:
+        if isinstance(offer, dict) and isinstance(offer.get("url"), str) and offer["url"].startswith(("http://", "https://")):
+            label = str(offer.get("label") or "View offer").replace("[", "").replace("]", "")
+            lines.append(f"- **Offer:** [{label}]({offer['url']})")
+    return lines
 
 
 def pick_week(signals: list[dict]) -> list[list[dict]]:
@@ -79,7 +92,7 @@ def pitch_of(card: dict) -> dict:
     }
 
 
-def build_markdown(signals: list[dict], updated: str) -> str:
+def build_markdown(signals: list[dict], updated: str, support: dict | None = None) -> str:
     week = pick_week(signals)
     today = dt.datetime.now(dt.timezone.utc).date()
     lines = [
@@ -110,9 +123,11 @@ def build_markdown(signals: list[dict], updated: str) -> str:
                 f"- **CTA:** {parts['cta']}",
                 f"- **Deep link:** {deep_link}",
                 f"- **Source:** {card.get('link', '')}",
+                *offer_lines(card),
                 "- [ ] Script copied",
                 "- [ ] Clip filmed / edited",
                 "- [ ] Posted (TikTok / Shorts / Reels)",
+                "- [ ] Pinned comment: deep link + support link",
                 "",
             ])
     lines.extend([
@@ -121,15 +136,21 @@ def build_markdown(signals: list[dict], updated: str) -> str:
         "**Tip:** use your own bio link with `?utm_source=tiktok`, `?utm_source=youtube`, or `?utm_source=instagram` so analytics separates channels.",
         "",
     ])
+    if isinstance(support, dict) and support.get("url"):
+        label = str(support.get("label") or "Support PlaySignal")
+        lines.extend([
+            f"**Support link (pin in comments):** [{label}]({support['url']})",
+            "",
+        ])
     return "\n".join(lines)
 
 
 def main() -> int:
-    signals, updated = load_signals(DATA_FILE)
+    signals, updated, support = load_signals(DATA_FILE)
     if not signals:
         print("[calendar] No usable signals in data.json; leaving existing CONTENT_CALENDAR.md untouched.")
         return 0
-    markdown = build_markdown(signals, updated)
+    markdown = build_markdown(signals, updated, support)
     if len(markdown) < 100:
         print("[calendar] Refusing to write an empty-looking calendar.")
         return 1

@@ -92,6 +92,8 @@ You can also copy `.env.example` to `.env` and fill in `DEEPSEEK_API_KEY`; the s
 | `STREAMING_DAYS` | `7` | TVmaze look-ahead window in days. |
 | `AFFILIATE_AMAZON_TAG` | _(none)_ | Optional public Amazon Associates tag. Tags amazon links and adds a "Check on Amazon" offer to game/streaming cards. |
 | `AFFILIATE_LINKS_JSON` | _(none)_ | Optional JSON list of extra affiliate offer templates (see below). |
+| `SUPPORT_URL` | _(none)_ | Optional public tip-jar link (e.g. Ko-fi). Shows a support button in the site footer and is included in the posting calendar. |
+| `SUPPORT_LABEL` | `Support PlaySignal on Ko-fi` | Button text for `SUPPORT_URL`. |
 
 ## Monetization, analytics, and disclosure
 
@@ -117,8 +119,15 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 - The footer always displays an affiliate disclosure. Update `AFFILIATE_DISCLOSURE` in `update_data.py` if you need different wording.
 - Affiliate offers are refreshed by the workflow every 6 hours; no code changes are needed after setting the variables.
 
+### Support / tip link (Ko-fi)
+Add these under **Settings → Secrets and variables → Actions → Variables**:
+- `SUPPORT_URL` — e.g. `https://ko-fi.com/yourhandle`.
+- `SUPPORT_LABEL` — optional button text, defaults to `Support PlaySignal on Ko-fi`.
+
+The link is stored in `data.json` under `support`, rendered as a footer button (hidden until configured), tracked as a `support_click` event, and listed at the bottom of `CONTENT_CALENDAR.md` with a reminder to pin it in comments.
+
 ### Click tracking (optional analytics provider)
-`index.html` emits events: `page_view`, `outbound_click`, `affiliate_click`, and `share_click`.
+`index.html` emits events: `page_view`, `outbound_click`, `affiliate_click`, `support_click`, and `share_click`.
 - **Plausible:** add your Plausible script tag; events call `window.plausible(name, { props })` automatically.
 - **Google Analytics / GTM:** add your gtag or GTM snippet; events call `window.gtag('event', name, props)` or push to `window.dataLayer`.
 - **Custom endpoint:** set `<meta name="eh-analytics-endpoint" content="https://your-collector.example/events">` in `index.html`; events are sent with `navigator.sendBeacon`.

@@ -35,6 +35,9 @@ jobs:
           # Public affiliate IDs are repo Variables (Settings > Secrets and variables > Actions > Variables), not secrets.
           AFFILIATE_AMAZON_TAG: ${{ vars.AFFILIATE_AMAZON_TAG }}
           AFFILIATE_LINKS_JSON: ${{ vars.AFFILIATE_LINKS_JSON }}
+          # Optional tip jar link (e.g. https://ko-fi.com/yourhandle), public repo Variable.
+          SUPPORT_URL: ${{ vars.SUPPORT_URL }}
+          SUPPORT_LABEL: ${{ vars.SUPPORT_LABEL }}
         run: |
           python update_data.py
           python make_calendar.py

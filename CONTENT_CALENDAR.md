@@ -18,6 +18,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ### Steam Deals: 007 First Light
 - **Status:** −50% — Ends today · 1 PM ET
@@ -31,6 +32,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ## Day 2 — Thursday, Dec 17
 
@@ -46,6 +48,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ### Patch Notes: Apex Legends
 - **Status:** UPDATE — Patched Dec 15
@@ -59,6 +62,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ## Day 3 — Friday, Dec 18
 
@@ -74,6 +78,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ### Steam Deals: ARMORED CORE VI FIRES OF RUBICON
 - **Status:** −50% — Ends tomorrow · 1 PM ET
@@ -87,6 +92,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ## Day 4 — Saturday, Dec 19
 
@@ -102,6 +108,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ### Patch Notes: Dota 2
 - **Status:** MAJOR UPDATE — Patched Dec 9
@@ -115,6 +122,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ## Day 5 — Sunday, Dec 20
 
@@ -130,6 +138,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ### Streaming Picks: I Play Rocky
 - **Status:** #1 MOVIE — Top chart · #1 movie
@@ -143,6 +152,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ## Day 6 — Monday, Dec 21
 
@@ -158,6 +168,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ### Steam Deals: Resident Evil Requiem
 - **Status:** −43% — Ends tomorrow · 1 PM ET
@@ -171,6 +182,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ## Day 7 — Tuesday, Dec 22
 
@@ -186,6 +198,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ### Patch Notes: Helldivers 2
 - **Status:** UPDATE — Patched Dec 10
@@ -199,6 +212,7 @@ _Generated from `data.json` (snapshot 2026-12-16T13:52:08Z). Refresh data every 
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: deep link + support link
 
 ---
 

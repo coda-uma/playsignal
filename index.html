@@ -575,6 +575,9 @@ body.no-glow .radar-blip{box-shadow:none}
 .footer-copy b{color:var(--muted);font-weight:600}
 .affiliate-disclosure{max-width:790px;margin:8px 0 0;font-size:.7rem;line-height:1.55;color:var(--muted)}
 .affiliate-disclosure b{color:var(--ink-soft);font-weight:600}
+.footer-support{display:inline-flex;align-items:center;gap:8px;margin:12px 0 0;padding:8px 15px;border:1px solid rgba(var(--accent-rgb),.45);border-radius:999px;font-family:var(--font-mono);font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-decoration:none;background:rgba(var(--accent-rgb),.08);transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.footer-support:hover,.footer-support:focus-visible{background:rgba(var(--accent-rgb),.18);border-color:var(--accent);transform:translateY(-1px)}
+.footer-support[hidden]{display:none}
 .footer-meta{display:flex;flex-direction:column;gap:5px;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);text-align:right}
 .footer-meta b{color:var(--muted);font-weight:600}
 
@@ -1165,6 +1168,7 @@ body.reduce-motion .card[data-cat="streaming"]:hover .poster-fg{transform:transl
       <div class="footer-brand"><i></i> PLAYSIGNAL</div>
       <p class="footer-copy"><b>Snapshot:</b> <span id="footer-snapshot">Loading snapshot…</span>. Prices are USD; deadlines are shown in Eastern Time. Deals and giveaways move fast — the retailer’s page is always the final word. Images are served from the original storefronts and networks. <b>Sources:</b> <span id="footer-sources">Steam, Epic Games Store, TVmaze, Apple TV, Steam News, and the linked publisher pages.</span></p>
       <p class="affiliate-disclosure" id="affiliate-disclosure"><b>Affiliate disclosure:</b> Some outbound links on this page may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you.</p>
+      <a class="footer-support" id="footer-support" href="#" target="_blank" rel="noopener noreferrer" data-track-link="support" hidden>☕ <span id="footer-support-label">Support PlaySignal</span></a>
     </div>
     <div class="footer-meta">
       <span><b>Build</b> STATIC / DATA-DRIVEN</span>
@@ -1388,6 +1392,7 @@ body.reduce-motion .card[data-cat="streaming"]:hover .poster-fg{transform:transl
 let UPDATED_AT = "";
 let TICKER = [];
 let SIGNALS = [];
+let SUPPORT = null;
 /* DATA:END */
 
 /* ============================================================================
@@ -2703,7 +2708,8 @@ let SIGNALS = [];
         let destination = '';
         try { destination = new URL(outbound.href).hostname; } catch { /* ignore */ }
         const linkType = outbound.dataset.trackLink || 'primary';
-        trackEvent(linkType === 'affiliate' ? 'affiliate_click' : 'outbound_click', {
+        const eventName = linkType === 'affiliate' ? 'affiliate_click' : linkType === 'support' ? 'support_click' : 'outbound_click';
+        trackEvent(eventName, {
           link_type: linkType,
           card_id: card ? card.id : '',
           category: card ? card.category : '',
@@ -2912,14 +2918,28 @@ let SIGNALS = [];
       UPDATED_AT = typeof data.updatedAt === 'string' ? data.updatedAt : '';
       TICKER = data.ticker;
       SIGNALS = data.signals;
+      const sup = data.support;
+      SUPPORT = (sup && typeof sup.url === 'string' && /^https?:\/\//i.test(sup.url) && typeof sup.label === 'string' && sup.label.trim())
+        ? { url: sup.url, label: sup.label.trim() }
+        : null;
       loadError = '';
     } catch (err) {
       UPDATED_AT = '';
       TICKER = [];
       SIGNALS = [];
+      SUPPORT = null;
       loadError = err && err.message ? err.message : 'unknown error';
     }
     syncSavedFromStorage();
+  }
+
+  function renderSupport() {
+    const link = $('#footer-support');
+    const label = $('#footer-support-label');
+    if (!link || !SUPPORT) return;
+    link.href = SUPPORT.url;
+    if (label) label.textContent = SUPPORT.label;
+    link.hidden = false;
   }
 
   async function init() {
@@ -2930,6 +2950,7 @@ let SIGNALS = [];
     await loadHubData();
     initDates();
     fillStaticStats();
+    renderSupport();
     renderTicker();
     renderGrid();
     updateSaveUI();

@@ -1081,6 +1081,15 @@ def validate_payload(payload: dict) -> None:
                 errors.append(f"{card.get('id') or 'card'}: offer is missing a label")
             elif not re.match(r"^https?://", str(offer.get("url") or "")):
                 errors.append(f"{card.get('id') or 'card'}: offer has an invalid url")
+    support = payload.get("support")
+    if support is not None:
+        if not isinstance(support, dict):
+            errors.append("support must be an object")
+        elif support:
+            if not isinstance(support.get("label"), str) or not support["label"].strip():
+                errors.append("support is missing a label")
+            if not re.match(r"^https?://", str(support.get("url") or "")):
+                errors.append("support has an invalid url")
     ticker = payload.get("ticker")
     signals = payload.get("signals")
     if not isinstance(ticker, list) or not ticker:
@@ -1251,6 +1260,26 @@ def apply_affiliate_links(cards: list[dict]) -> bool:
 
 
 # --------------------------------------------------------------------------
+# Optional support / tip link (public URL from a repo Variable, never a secret)
+# --------------------------------------------------------------------------
+SUPPORT_DEFAULT_LABEL = "Support PlaySignal on Ko-fi"
+
+
+def build_support() -> dict:
+    """Return {"url", "label"} when SUPPORT_URL is set and valid, else {}."""
+    url = os.environ.get("SUPPORT_URL", "").strip()
+    if not url:
+        return {}
+    parsed = urllib.parse.urlsplit(url)
+    if parsed.scheme not in ("http", "https") or not parsed.netloc:
+        log("WARN SUPPORT_URL is not a valid http(s) URL; ignoring support link.")
+        return {}
+    label = os.environ.get("SUPPORT_LABEL", "").strip()[:40] or SUPPORT_DEFAULT_LABEL
+    log("Support link attached: " + label)
+    return {"url": url, "label": label}
+
+
+# --------------------------------------------------------------------------
 # Orchestration
 # --------------------------------------------------------------------------
 def collect_sources(now: dt.datetime) -> dict[str, list[dict]]:
@@ -1336,10 +1365,12 @@ def refresh(output: Path, use_ai: bool = True, now: dt.datetime | None = None) -
         card["pitch"] = copy["pitch"]
 
     affiliate_active = apply_affiliate_links(cards)
+    support = build_support()
     payload = {
         "updatedAt": iso_utc(now),
         "ticker": merge_ticker(ai_lines, fallback_lines),
         "affiliateDisclosure": AFFILIATE_DISCLOSURE if affiliate_active else "",
+        "support": support,
         "signals": [public_card(card) for card in cards],
     }
     validate_payload(payload)
