@@ -196,11 +196,15 @@ body.no-scanlines .scanlines{display:none}
 .btn-hot.ghost:hover{background:rgba(102,192,244,.22);color:#fff}
 .signal-strip{position:relative;z-index:2;background:rgba(11,17,24,.82);border-bottom:1px solid var(--line)}
 .signal-strip-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;padding:9px 0}
-.signal-total{display:inline-flex;align-items:baseline;gap:8px}
+.signal-total{display:inline-flex;align-items:baseline;gap:8px;padding:4px 9px;border-radius:3px;border:1px solid transparent;text-decoration:none;touch-action:manipulation;transition:background .15s,border-color .15s,transform .15s}
+.signal-total:hover{background:rgba(102,192,244,.12);border-color:rgba(102,192,244,.35)}
+.signal-total:active{transform:scale(.98)}
 .signal-total b{font-size:1.15rem;font-weight:800;color:#fff;line-height:1}
 .signal-total span{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9fd8ff}
 .hero-stats{display:flex;flex-wrap:wrap;gap:8px}
-.hero-stats .stat{display:flex;align-items:baseline;gap:7px;padding:5px 11px;border-radius:3px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.hero-stats .stat{display:flex;align-items:baseline;gap:7px;padding:5px 11px;border-radius:3px;background:rgba(255,255,255,.04);border:1px solid var(--line);text-decoration:none;touch-action:manipulation;transition:background .15s,border-color .15s,transform .15s}
+.hero-stats .stat:hover{background:rgba(102,192,244,.14);border-color:rgba(102,192,244,.38);transform:translateY(-1px)}
+.hero-stats .stat:active{transform:none}
 .hero-stats b{font-size:.98rem;font-weight:800;color:#fff;line-height:1}
 .hero-stats span{font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#a9b6c2}
 @media (max-width:980px){.hero-inner{padding:40px 0 36px}.hero-collage{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid{grid-template-columns:1fr;gap:26px}.hero-hot{max-width:560px}}
@@ -370,6 +374,10 @@ main{display:block}
    ========================================================================== */
 .deal-spotlight{padding:26px 0 6px;position:relative;z-index:2}
 .deal-wrap{width:min(1180px,calc(100% - 32px));margin:0 auto}
+.deal-nav{margin-bottom:10px}
+.deal-back{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:8px 14px;border-radius:3px;border:1px solid rgba(102,192,244,.32);background:rgba(102,192,244,.12);color:var(--link);font-size:.84rem;font-weight:700;cursor:pointer;touch-action:manipulation}
+.deal-back:hover{background:rgba(102,192,244,.22);color:#fff}
+.deal-back .ic{width:15px;height:15px}
 .deal-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:12px;font-size:.75rem;color:var(--muted)}
 .deal-verified{display:inline-flex;align-items:center;gap:7px;color:var(--green-text);font-weight:700;letter-spacing:.02em}
 .deal-verified .ic{width:15px;height:15px}
@@ -403,6 +411,9 @@ main{display:block}
 .deal-browse:hover{background:rgba(102,192,244,.2);color:#fff}
 .deal-disclaimer{margin:14px 0 0;font-size:.75rem;line-height:1.55;color:var(--dim);text-align:center}
 @media (max-width:860px){
+  .deal-spotlight{padding-bottom:88px}
+  .deal-back{position:fixed;left:14px;bottom:max(14px, env(safe-area-inset-bottom));z-index:105;min-height:48px;padding:11px 18px;border-color:transparent;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#1a0d00;box-shadow:0 10px 26px -10px rgba(var(--accent-rgb),.75)}
+  .deal-back:hover{color:#1a0d00;filter:brightness(1.08)}
   .deal-card{grid-template-columns:1fr}
   .deal-media{min-height:0;aspect-ratio:16/9}
   .deal-media.is-poster{aspect-ratio:auto;min-height:320px;max-height:440px}
@@ -641,6 +652,12 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
   <!-- ============================== DEAL SPOTLIGHT (deep-link landing) ============================== -->
   <section class="deal-spotlight" id="deal-spotlight" hidden aria-labelledby="deal-title">
     <div class="deal-wrap">
+      <div class="deal-nav">
+        <button class="deal-back" id="deal-back" type="button" aria-label="Back to deals">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span>Back to deals</span>
+        </button>
+      </div>
       <div class="deal-top">
         <span class="deal-verified" id="deal-verified"></span>
         <span id="deal-updated"></span>
@@ -697,12 +714,12 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
     <!-- ============================== SIGNAL STRIP ============================== -->
     <section class="signal-strip" id="signal-strip" aria-label="Signals tracked this refresh" hidden>
       <div class="container signal-strip-inner">
-        <div class="signal-total"><b data-stat="total">0</b><span>Signals tracked</span></div>
+        <a class="signal-total" href="#top-picks"><b data-stat="total">0</b><span>Signals tracked</span></a>
         <div class="hero-stats" aria-label="Live counts">
-          <div class="stat"><b data-stat="steam">0</b><span>Steam deals</span></div>
-          <div class="stat"><b data-stat="free">0</b><span>Epic freebies</span></div>
-          <div class="stat"><b data-stat="streaming">0</b><span>Movies &amp; shows</span></div>
-          <div class="stat"><b data-stat="patches">0</b><span>Fresh patches</span></div>
+          <a class="stat" href="#steam-deals"><b data-stat="steam">0</b><span>Steam deals</span></a>
+          <a class="stat" href="#epic-deals"><b data-stat="free">0</b><span>Epic freebies</span></a>
+          <a class="stat" href="#movies"><b data-stat="streaming">0</b><span>Movies &amp; shows</span></a>
+          <a class="stat" href="#patch-notes"><b data-stat="patches">0</b><span>Fresh patches</span></a>
         </div>
       </div>
     </section>
@@ -1043,6 +1060,9 @@ let SUPPORT = null;
   let tvFilter = 'all';
   let loadError = '';
   let hubTitle = '';
+  let savedHubScrollY = null;
+  let focusOpenedFromHub = false;
+  let lastHandledHash = null;
 
   /* ------------------------------------------------------------------------
      Data normalisation
@@ -1701,9 +1721,14 @@ let SUPPORT = null;
     if (trustEl) trustEl.innerHTML = trust.map(([b, t]) => `<div>${IC.check}<span><b>${esc(b)}</b> — ${esc(t)}</span></div>`).join('');
   }
 
-  function showDealFocus(card) {
-    renderDealSpotlight(card);
+  function showDealFocus(card, fromHub = false) {
     const box = $('#deal-spotlight');
+    const wasHidden = !box || box.hidden;
+    if (wasHidden) {
+      savedHubScrollY = window.scrollY;
+      focusOpenedFromHub = Boolean(fromHub);
+    }
+    renderDealSpotlight(card);
     const hub = $('#hub-content');
     if (box) box.hidden = false;
     if (hub) hub.hidden = true;
@@ -1713,30 +1738,75 @@ let SUPPORT = null;
     window.scrollTo({ top: 0, behavior: 'auto' });
   }
 
-  function hideDealFocus() {
-    document.body.classList.remove('deal-focus');
+  function hideDealFocus(restoreScroll = true) {
     const box = $('#deal-spotlight');
+    const wasOpen = Boolean(box && !box.hidden);
+    document.body.classList.remove('deal-focus');
     const hub = $('#hub-content');
     if (box) box.hidden = true;
     if (hub) hub.hidden = false;
     if (hubTitle) { document.title = hubTitle; hubTitle = ''; }
+    const y = savedHubScrollY;
+    savedHubScrollY = null;
+    focusOpenedFromHub = false;
+    if (wasOpen && restoreScroll && typeof y === 'number') {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => window.scrollTo({ top: y, behavior: 'auto' }));
+      });
+    }
   }
 
-  function handleHashView() {
-    const card = parseHashCard();
-    if (card && !loadError && SIGNALS.length) {
-      showDealFocus(card);
+  function goBackToHub() {
+    const box = $('#deal-spotlight');
+    if (!box || box.hidden) return;
+    if (focusOpenedFromHub && history.length > 1) {
+      history.back();
       return;
     }
-    hideDealFocus();
+    try { history.replaceState(null, '', location.pathname + location.search); } catch { /* keep url */ }
+    hideDealFocus(true);
+  }
+
+  function handleHashView(fromHashChange = false) {
+    const card = parseHashCard();
+    if (card && !loadError && SIGNALS.length) {
+      showDealFocus(card, fromHashChange);
+      return;
+    }
     const raw = location.hash.slice(1);
-    if (!raw || raw.startsWith('signal-')) return;
+    if (!raw || raw.startsWith('signal-')) {
+      hideDealFocus(true);
+      return;
+    }
     let targetId = raw;
     try { targetId = decodeURIComponent(raw); } catch { /* keep raw */ }
     const el = document.getElementById(targetId);
-    if (!el || !SIGNALS.length) return;
+    if (!el || !SIGNALS.length) {
+      hideDealFocus(true);
+      return;
+    }
+    hideDealFocus(false);
     if (targetId === 'top') { window.scrollTo({ top: 0, behavior: 'auto' }); return; }
     requestAnimationFrame(() => { el.scrollIntoView({ behavior: 'auto', block: 'start' }); });
+  }
+
+  function handlePopState(e) {
+    lastHandledHash = location.hash;
+    if (location.hash.startsWith('#signal-')) {
+      handleHashView(true);
+      return;
+    }
+    const state = e.state || {};
+    const wasOpen = document.body.classList.contains('deal-focus');
+    hideDealFocus(false);
+    if (wasOpen && typeof state.hubScroll === 'number') {
+      const y = state.hubScroll;
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => window.scrollTo({ top: y, behavior: 'auto' }));
+      });
+      return;
+    }
+    handleHashView(false);
   }
 
   /* ------------------------------------------------------------------------
@@ -2523,10 +2593,25 @@ let SUPPORT = null;
       applyView();
     });
 
-    $('#deal-browse')?.addEventListener('click', () => {
-      try { history.replaceState(null, '', location.pathname + location.search); } catch { /* keep url */ }
-      hideDealFocus();
-      window.scrollTo({ top: 0, behavior: 'auto' });
+    $('#deal-back')?.addEventListener('click', goBackToHub);
+    $('#deal-browse')?.addEventListener('click', goBackToHub);
+
+    document.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href^="#signal-"]');
+      if (!link) return;
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      if (loadError || !SIGNALS.length) return;
+      const href = link.getAttribute('href');
+      let id = href.slice('#signal-'.length);
+      try { id = decodeURIComponent(id); } catch { /* keep raw */ }
+      const card = SIGNALS.find(c => c.id === id);
+      if (!card) return;
+      e.preventDefault();
+      if (!document.body.classList.contains('deal-focus')) {
+        try { history.replaceState(Object.assign({}, history.state || {}, { hubScroll: window.scrollY, hubHash: location.hash }), '', location.href); } catch { /* noop */ }
+      }
+      try { history.pushState({ signalId: card.id }, '', href); } catch { location.hash = href; return; }
+      showDealFocus(card, true);
     });
 
     $('#retry-load')?.addEventListener('click', async () => {
@@ -2535,7 +2620,15 @@ let SUPPORT = null;
       try { await reload(); } finally { if (btn) btn.disabled = false; }
     });
 
-    window.addEventListener('hashchange', handleHashView);
+    window.addEventListener('hashchange', () => {
+      if (lastHandledHash !== null && location.hash === lastHandledHash) {
+        lastHandledHash = null;
+        return;
+      }
+      lastHandledHash = null;
+      handleHashView(true);
+    });
+    window.addEventListener('popstate', handlePopState);
   }
 
   async function init() {
