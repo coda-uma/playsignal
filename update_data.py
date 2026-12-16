@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh data.json for Entertainment Hub.
+"""Refresh data.json for PlaySignal.
 
 Pulls live Steam specials + patch notes, Epic Games Store freebies, and
 trending/upcoming TV + movie data (TVmaze + Apple TV charts), then asks
@@ -42,7 +42,7 @@ APPLE_TOP_MOVIES = "https://itunes.apple.com/us/rss/topmovies/limit=12/json"
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36 EntertainmentHubAuto/1.0"
+    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36 PlaySignal/1.0"
 )
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
@@ -858,7 +858,7 @@ def local_copy(card: dict) -> dict:
 # --------------------------------------------------------------------------
 # DeepSeek (deepseek-flash)
 # --------------------------------------------------------------------------
-SYSTEM_PROMPT = """You are the editor of Entertainment Hub, a concise plain-English briefing about game deals, free games, streaming picks, and patches. Write like a sharp friend texting the group chat: concrete, useful, short sentences, no hype.
+SYSTEM_PROMPT = """You are the editor of PlaySignal, a concise plain-English briefing about game deals, free games, streaming picks, and patches. Write like a sharp friend texting the group chat: concrete, useful, short sentences, no hype.
 
 Return ONLY a valid JSON object with this exact shape:
 {
@@ -1284,7 +1284,7 @@ def collect_sources(now: dt.datetime) -> dict[str, list[dict]]:
 def refresh(output: Path, use_ai: bool = True, now: dt.datetime | None = None) -> dict:
     load_dotenv()
     now = now or utc_now()
-    log(f"Refreshing Entertainment Hub for {iso_utc(now)}")
+    log(f"Refreshing PlaySignal for {iso_utc(now)}")
     groups = collect_sources(now)
     cards = [card for category in CATEGORIES for card in groups.get(category, [])]
     if not cards:
@@ -1351,7 +1351,7 @@ def refresh(output: Path, use_ai: bool = True, now: dt.datetime | None = None) -
 
 
 def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="Refresh Entertainment Hub data.json from live sources.")
+    parser = argparse.ArgumentParser(description="Refresh PlaySignal data.json from live sources.")
     parser.add_argument("--no-ai", action="store_true", help="skip DeepSeek and use local fallback copy")
     parser.add_argument("--output", type=Path, default=DATA_FILE, help="output JSON path (default: data.json)")
     args = parser.parse_args(argv)

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://coda-uma.github.io/entertainment-hub-auto/sitemap.xml
+Sitemap: https://coda-uma.github.io/playsignal/sitemap.xml

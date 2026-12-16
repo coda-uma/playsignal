@@ -1,4 +1,4 @@
-name: Refresh Entertainment Hub data
+name: Refresh PlaySignal data
 
 on:
   schedule:
@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: entertainment-hub-refresh
+  group: playsignal-refresh
   cancel-in-progress: false
 
 jobs:
@@ -48,5 +48,5 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh entertainment data"
+          git commit -m "chore: refresh playsignal data"
           git push origin "HEAD:${GITHUB_REF_NAME}"

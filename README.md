@@ -1,11 +1,11 @@
-# Entertainment Hub — Auto-Refreshing GitHub Pages Edition
+# PlaySignal — Auto-Refreshing GitHub Pages Edition
 
-A static, self-updating version of **Entertainment Hub**. The original visual design, 3D starfield / constellation HUD, radar, ticker, cards, customizer, saved picks, and 30-second pitch modal are preserved in `index.html`. All content now comes from `data.json`, which a GitHub Actions workflow refreshes every 6 hours.
+A static, self-updating version of **PlaySignal**. The original visual design, 3D starfield / constellation HUD, radar, ticker, cards, customizer, saved picks, and 30-second pitch modal are preserved in `index.html`. All content now comes from `data.json`, which a GitHub Actions workflow refreshes every 6 hours.
 
 ## How it works
 
 ```
-entertainment-hub-auto/
+playsignal/
 ├── index.html                  # Exact HUD + cards; fetches ./data.json at runtime
 ├── data.json                   # Content snapshot rendered by index.html
 ├── update_data.py              # Stdlib-only Python refresh script
@@ -35,11 +35,11 @@ entertainment-hub-auto/
 1. Create a repository with the contents of this folder at its root (or push this folder as the repo root):
 
    ```bash
-   cd entertainment-hub-auto
+   cd playsignal
    git init -b main
    git add .
-   git commit -m "Initial Entertainment Hub auto project"
-   git remote add origin https://github.com/YOUR_USER/entertainment-hub-auto.git
+   git commit -m "Initial PlaySignal project"
+   git remote add origin https://github.com/YOUR_USER/playsignal.git
    git push -u origin main
    ```
 
@@ -48,7 +48,7 @@ entertainment-hub-auto/
    - Value: your DeepSeek API key
 3. Make sure Actions can write to the repo: **Settings → Actions → General → Workflow permissions → Read and write permissions** (the workflow also declares `contents: write`).
 4. Enable Pages: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`**.
-5. Optionally run **Actions → Refresh Entertainment Hub data → Run workflow** once instead of waiting for the next `0 */6 * * *` UTC schedule.
+5. Optionally run **Actions → Refresh PlaySignal data → Run workflow** once instead of waiting for the next `0 */6 * * *` UTC schedule.
 
 The Pages site loads `index.html` and fetches `data.json` from the same origin. Each workflow commit to `data.json` automatically triggers a new Pages build.
 
@@ -150,7 +150,7 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
    - **`www`** `CNAME` record: `coda-uma.github.io`
    - Optional `AAAA` records: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
 4. Wait for DNS to verify in **Settings → Pages**, then enable **Enforce HTTPS**.
-5. Replace `https://coda-uma.github.io/entertainment-hub-auto/` in `index.html` (canonical/OG/Twitter/JSON-LD), `robots.txt`, and `sitemap.xml` with your custom domain.
+5. Replace `https://coda-uma.github.io/playsignal/` in `index.html` (canonical/OG/Twitter/JSON-LD), `robots.txt`, and `sitemap.xml` with your custom domain.
 6. Re-run the refresh workflow so the deploy picks up the change; no CNAME file is needed for the default `github.io` URL.
 
 ## data.json shape
@@ -193,4 +193,4 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 }
 ```
 
-Categories are `free`, `steam`, `streaming`, and `patches`; badge tones are `lime`, `pink`, `amber`, `cyan`, `violet`, and `red`. Streaming TV/movie cards add `imageLayout: "poster"` so the existing poster treatment is used. `data.json` ships with the original snapshot from `entertainment_hub.html`; the first workflow run replaces it with live data. `index.html` falls back to an explanatory empty state if `data.json` cannot be loaded.
+Categories are `free`, `steam`, `streaming`, and `patches`; badge tones are `lime`, `pink`, `amber`, `cyan`, `violet`, and `red`. Streaming TV/movie cards add `imageLayout: "poster"` so the existing poster treatment is used. `data.json` ships with the original snapshot; the first workflow run replaces it with live data. `index.html` falls back to an explanatory empty state if `data.json` cannot be loaded.

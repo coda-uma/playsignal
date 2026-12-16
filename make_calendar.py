@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DATA_FILE = ROOT / "data.json"
 CALENDAR_FILE = ROOT / "CONTENT_CALENDAR.md"
-SITE_URL = "https://coda-uma.github.io/entertainment-hub-auto/"
+SITE_URL = "https://coda-uma.github.io/playsignal/"
 CATEGORY_LABEL = {
     "free": "Free Games",
     "steam": "Steam Deals",
@@ -83,7 +83,7 @@ def build_markdown(signals: list[dict], updated: str) -> str:
     week = pick_week(signals)
     today = dt.datetime.now(dt.timezone.utc).date()
     lines = [
-        "# Entertainment Hub — 7-Day Posting Calendar",
+        "# PlaySignal — 7-Day Posting Calendar",
         "",
         f"_Generated from `data.json` (snapshot {updated or 'unknown'}). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._",
         "",
