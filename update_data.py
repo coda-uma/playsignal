@@ -42,6 +42,7 @@ STEAM_HEADER = "https://shared.akamai.steamstatic.com/store_item_assets/steam/ap
 EPIC_FREEBIES = "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US"
 TVMAZE_SCHEDULE = "https://api.tvmaze.com/schedule/web?date={date}&country=US"
 APPLE_TOP_MOVIES = "https://itunes.apple.com/us/rss/topmovies/limit=12/json"
+OMDB_API_URL = "https://www.omdbapi.com/"
 NEWS_FEEDS = [
     ("PC Gamer", "https://www.pcgamer.com/rss/"),
     ("IGN", "https://feeds.ign.com/ign/games-all"),
@@ -700,6 +701,90 @@ def fetch_top_movies(now: dt.datetime, limit: int) -> list[dict]:
     return cards
 
 
+def imdb_votes_label(votes: int) -> str:
+    if votes >= 1_000_000:
+        return f"{votes / 1_000_000:.1f}".removesuffix(".0") + "M"
+    if votes >= 1_000:
+        return f"{votes / 1_000:.0f}K"
+    return str(votes) if votes > 0 else ""
+
+
+def parse_omdb_result(payload, expected_type: str) -> dict | None:
+    """Validate an OMDb response and return normalized IMDb rating info."""
+    if not isinstance(payload, dict) or str(payload.get("Response")) != "True":
+        return None
+    returned_type = str(payload.get("Type") or "").strip().lower()
+    if returned_type and returned_type != expected_type:
+        return None
+    try:
+        rating = float(str(payload.get("imdbRating") or "").strip())
+    except ValueError:
+        return None
+    if not 0 < rating <= 10:
+        return None
+    imdb_id = str(payload.get("imdbID") or "").strip()
+    if not re.match(r"^tt\d{5,10}$", imdb_id):
+        return None
+    digits = re.sub(r"[^\d]", "", str(payload.get("imdbVotes") or ""))
+    votes = int(digits) if digits else 0
+    return {"id": imdb_id, "rating": rating, "votes": votes, "url": f"https://www.imdb.com/title/{imdb_id}/"}
+
+
+def omdb_lookup(title: str, kind: str) -> dict | None:
+    api_key = os.environ.get("OMDB_API_KEY", "").strip()
+    if not api_key or not title:
+        return None
+    query = urllib.parse.urlencode({"apikey": api_key, "t": title, "type": kind})
+    try:
+        payload = get_json(f"{OMDB_API_URL}?{query}", timeout=15, retries=0)
+    except Exception as exc:
+        # Log only the error type: the request URL carries the API key.
+        log(f"WARN OMDb lookup ({kind}) failed: {type(exc).__name__}")
+        return None
+    return parse_omdb_result(payload, kind)
+
+
+def enrich_with_imdb(cards: list[dict]) -> list[dict]:
+    """Attach IMDb rating facts to movie/TV cards via OMDb when OMDB_API_KEY is set.
+
+    Without a key, or on any lookup failure, the cards are returned unchanged.
+    """
+    if not cards or not os.environ.get("OMDB_API_KEY", "").strip():
+        return cards
+    lookups = []
+    for card in cards:
+        kind = "series" if str(card.get("id", "")).startswith("tv-") else "movie"
+        base_title = str(card.get("title", "")).split(" · ")[0].strip()
+        if base_title and not any(str(label).lower() == "imdb" for label, _ in card.get("facts", [])):
+            lookups.append((card, kind, base_title))
+    unique = {(kind, title.lower()): (title, kind) for _, kind, title in lookups}
+    if not unique:
+        return cards
+    results: dict[tuple[str, str], dict | None] = {}
+    try:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=min(4, len(unique))) as pool:
+            futures = {pool.submit(omdb_lookup, title, kind): key for key, (title, kind) in unique.items()}
+            for future in concurrent.futures.as_completed(futures):
+                try:
+                    results[futures[future]] = future.result()
+                except Exception:
+                    results[futures[future]] = None
+    except Exception as exc:
+        log(f"WARN IMDb enrichment skipped: {type(exc).__name__}")
+        return cards
+    for card, kind, base_title in lookups:
+        info = results.get((kind, base_title.lower()))
+        if not info:
+            continue
+        votes = imdb_votes_label(info["votes"])
+        value = f"{info['rating']:.1f}/10" + (f" · {votes} votes" if votes else "")
+        card.setdefault("facts", []).append(["IMDb", value])
+        card["tags"] = f"{card.get('tags', '')} imdb imdb rating {info['rating']:.1f}".strip()
+        if card.get("_rawDescription") is not None:
+            card["_rawDescription"] = f"{card['_rawDescription']} IMDb rating: {info['rating']:.1f}/10.".strip()
+    return cards
+
+
 def fetch_streaming(now: dt.datetime, limit: int, days: int) -> list[dict]:
     if limit <= 0:
         return []
@@ -716,7 +801,12 @@ def fetch_streaming(now: dt.datetime, limit: int, days: int) -> list[dict]:
             movie_cards = fetch_top_movies(now, movie_slots)
         except Exception as exc:
             log(f"WARN Apple TV movie chart failed: {exc}")
-    return (tv_cards + movie_cards)[:limit]
+    cards = (tv_cards + movie_cards)[:limit]
+    try:
+        enrich_with_imdb(cards)
+    except Exception as exc:
+        log(f"WARN IMDb enrichment failed: {type(exc).__name__}")
+    return cards
 
 
 # --------------------------------------------------------------------------

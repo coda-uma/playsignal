@@ -25,7 +25,7 @@ playsignal/
 
 1. **Steam specials** — `store.steampowered.com/api/featuredcategories` + `appdetails` for descriptions and genres.
 2. **Epic Games freebies** — Epic's `freeGamesPromotions` feed, including current giveaways and upcoming drops.
-3. **Trending TV & movies** — TVmaze's streaming schedule for upcoming TV episodes plus Apple TV's top-movie chart RSS for trending movies.
+3. **Trending TV & movies** — TVmaze's streaming schedule for upcoming TV episodes plus Apple TV's top-movie chart RSS for trending movies. If `OMDB_API_KEY` is set, each movie/TV card is enriched with its IMDb rating and vote count from OMDb (a free API key from omdbapi.com); without a key or on lookup failure, the cards stay as-is.
 4. **Patch notes** — Steam News for a short list of live-service games, so the Fresh Patch Notes tab stays populated.
 5. **DeepSeek (`deepseek-flash`)** — one JSON-mode call writes each card's `eyebrow`, punchy `why` summary, and a four-beat 30-second Short/TikTok script (`hook`, `context`, `payoff`, `cta`) plus two alternative hooks and CTAs, with a word budget of 68–84 words per take. It also writes the 8-line ticker.
 6. **Writes `data.json`** atomically. If DeepSeek is unavailable or `DEEPSEEK_API_KEY` is missing, the script still refreshes using a built-in local fallback writer. If every live source fails, the old `data.json` is left untouched.
@@ -46,6 +46,7 @@ playsignal/
 2. Add the DeepSeek secret: **Settings → Secrets and variables → Actions → New repository secret**
    - Name: `DEEPSEEK_API_KEY`
    - Value: your DeepSeek API key
+   - Optional: add a repository secret named `OMDB_API_KEY` with a free OMDb API key so movie/TV cards show IMDb ratings.
 3. Make sure Actions can write to the repo: **Settings → Actions → General → Workflow permissions → Read and write permissions** (the workflow also declares `contents: write`).
 4. Enable Pages: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`**.
 5. Optionally run **Actions → Refresh PlaySignal data → Run workflow** once instead of waiting for the next `0 */6 * * *` UTC schedule.
@@ -90,6 +91,7 @@ You can also copy `.env.example` to `.env` and fill in `DEEPSEEK_API_KEY`; the s
 | `MAX_STREAMING` | `6` | Maximum TV/movie cards (keeps up to 3 movies). |
 | `MAX_PATCHES` | `5` | Maximum patch-note cards. |
 | `STREAMING_DAYS` | `7` | TVmaze look-ahead window in days. |
+| `OMDB_API_KEY` | _(none)_ | Optional OMDb API key; enriches movie/TV cards with IMDb ratings. Without it, IMDb enrichment is skipped. |
 | `AFFILIATE_AMAZON_TAG` | _(none)_ | Optional public Amazon Associates tag. Tags amazon links and adds a "Check on Amazon" offer to game/streaming cards. |
 | `AFFILIATE_LINKS_JSON` | _(none)_ | Optional JSON list of extra affiliate offer templates (see below). |
 | `SUPPORT_URL` | _(none)_ | Optional public tip-jar link (e.g. Ko-fi). Shows a support button in the site footer and is included in the posting calendar. |

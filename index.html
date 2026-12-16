@@ -97,6 +97,12 @@ main,.site-footer{position:relative;z-index:2}
 .bg-grid{position:fixed;left:-10vw;right:-10vw;bottom:-10vh;height:52vh;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(var(--accent-rgb),.13) 1px,transparent 1px),linear-gradient(90deg,rgba(var(--accent-rgb),.13) 1px,transparent 1px);background-size:64px 48px;transform:perspective(520px) rotateX(64deg);transform-origin:50% 100%;mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.32) 38%,rgba(0,0,0,.82) 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.32) 38%,rgba(0,0,0,.82) 100%);opacity:.65;animation:gridPulse 9s ease-in-out infinite alternate}
 .scanlines{position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.055;background:repeating-linear-gradient(to bottom,#fff 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
 body.no-scanlines .scanlines{display:none}
+/* Retro CRT mode: warm sepia grade + chromatic fringe + bold scanlines + vignette */
+.retro-lines{position:fixed;inset:0;z-index:70;pointer-events:none;display:none}
+.retro-lines::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(24,12,0,.45) 100%)}
+.retro-lines::after{content:'';position:absolute;inset:0;opacity:.22;background:repeating-linear-gradient(to bottom,rgba(0,0,0,.55) 0px,rgba(0,0,0,.55) 1px,rgba(255,255,255,.04) 1px,rgba(255,255,255,.04) 3px);mix-blend-mode:multiply}
+body.retro-crt .retro-lines{display:block}
+body.retro-crt #hub-content,body.retro-crt .deal-spotlight,body.retro-crt .site-header,body.retro-crt .site-footer{filter:sepia(.18) saturate(.9) contrast(1.05);text-shadow:.4px 0 rgba(255,0,80,.25),-.4px 0 rgba(0,220,255,.2)}
 @keyframes driftA{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-5vw,4vh,0) scale(1.12)}}
 @keyframes driftB{from{transform:translate3d(0,0,0) scale(1.06)}to{transform:translate3d(4vw,-5vh,0) scale(.94)}}
 @keyframes gridPulse{from{opacity:.45}to{opacity:.8}}
@@ -174,6 +180,17 @@ body.no-scanlines .scanlines{display:none}
 .btn-hero.ghost{background:rgba(27,40,56,.72);color:#c6d4e0;border:1px solid rgba(102,192,244,.35)}
 .btn-hero.ghost:hover{background:rgba(102,192,244,.16);color:#fff}
 .btn-hero .ic{width:15px;height:15px}
+/* 3D tactile Subscribed / Not subscribed pill */
+.pill-sub{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:10px 20px 10px 17px;border-radius:999px;border:1px solid #9aa3ad;background:linear-gradient(180deg,#ffffff 0%,#e8ecf0 46%,#c8d0d8 100%);color:#2a3138;font-weight:800;font-size:.88rem;letter-spacing:.01em;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;text-shadow:0 1px 0 rgba(255,255,255,.75);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -3px 5px rgba(0,0,0,.16),0 5px 0 #7f8994,0 10px 18px rgba(0,0,0,.45);transition:transform .12s,box-shadow .12s,background .2s,border-color .2s,color .2s}
+.pill-sub:hover{background:linear-gradient(180deg,#ffffff 0%,#f1f4f7 46%,#d2d9e0 100%)}
+.pill-sub:active{transform:translateY(4px);box-shadow:inset 0 2px 5px rgba(0,0,0,.22),inset 0 -1px 0 rgba(255,255,255,.55),0 1px 0 #7f8994,0 4px 8px rgba(0,0,0,.4)}
+.pill-sub .ic{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:fill .2s,transform .2s}
+.pill-sub[aria-pressed="true"]{border-color:#c9932f;color:#3a2600;background:linear-gradient(180deg,#fff6dd 0%,#ffd98a 46%,#f0b64a 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 -3px 5px rgba(120,70,0,.22),0 5px 0 #9a6c1c,0 10px 20px rgba(0,0,0,.45),0 0 22px -4px rgba(var(--accent-rgb),.6)}
+.pill-sub[aria-pressed="true"] .ic{fill:currentColor}
+.pill-sub.ring .ic{transform-origin:50% 15%;animation:bellRing .45s ease}
+.pill-sub:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+@keyframes bellRing{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}55%{transform:rotate(11deg)}80%{transform:rotate(-5deg)}}
+body.reduce-motion .pill-sub,body.reduce-motion .pill-sub .ic{transition:none;animation:none}
 .hero-hot{position:relative;min-width:0;padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(30,49,72,.95) 0%,rgba(14,20,27,.97) 100%);border:1px solid rgba(102,192,244,.32);box-shadow:0 26px 54px -24px rgba(0,0,0,.92),inset 0 1px 0 rgba(255,255,255,.05);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .hero-hot::before{content:'';position:absolute;inset:-1px;z-index:0;border-radius:inherit;pointer-events:none;background:radial-gradient(480px 180px at 88% 0%,rgba(var(--accent-rgb),.2),transparent 70%)}
 .hero-hot > *{position:relative;z-index:1}
@@ -602,7 +619,7 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
   .ticker-track,.live-dot,.bg-aurora::before,.bg-aurora::after,.bg-grid{animation:none !important}
   .ticker{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
   .ticker-group[aria-hidden="true"]{display:none}
-  .card,.pick,.patch-card,.btn-hero,.btn-store,.deal-cta,.theme-card,.switch,.drawer{transition:none !important}
+  .card,.pick,.patch-card,.btn-hero,.btn-store,.deal-cta,.theme-card,.switch,.drawer,.pill-sub,.pill-sub .ic{transition:none !important;animation:none !important}
   .card:hover,.pick:hover,.patch-card:hover{transform:none}
   .card:hover .media img.cover,.pick:hover .media img.cover,.card:hover .media img.poster-img{transform:none}
 }
@@ -613,6 +630,7 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
 <div class="bg-aurora" aria-hidden="true"></div>
 <div class="bg-grid" aria-hidden="true"></div>
 <div class="scanlines" aria-hidden="true"></div>
+<div class="retro-lines" aria-hidden="true"></div>
 <a class="skip-link" href="#hub-content">Skip to deals</a>
 
 <!-- ============================== HEADER ============================== -->
@@ -704,6 +722,10 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
                 <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
               </a>
               <a class="btn-hero ghost" href="#epic-deals">See Epic free games</a>
+              <button class="pill-sub" id="signal-sub" type="button" aria-pressed="false">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5a5.5 5.5 0 0 0-5.5 5.5v3.6L5 15.5h14l-1.5-2.9V9A5.5 5.5 0 0 0 12 3.5Z"/><path d="M9.8 18.2a2.4 2.4 0 0 0 4.4 0"/></svg>
+                <span id="signal-sub-label">Not subscribed</span>
+              </button>
             </div>
           </div>
           <aside class="hero-hot" id="hero-hot" aria-label="Hottest game deal" hidden></aside>
@@ -943,6 +965,10 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
         <div class="setting-row">
           <div><span class="setting-title">Scanlines</span><span class="setting-desc">A subtle CRT texture over the HUD.</span></div>
           <button class="switch" type="button" role="switch" aria-checked="true" aria-label="Scanlines" data-setting="scanlines"></button>
+        </div>
+        <div class="setting-row">
+          <div><span class="setting-title">Retro CRT</span><span class="setting-desc">Warm sepia grade, red/cyan fringe, bold scanlines, and a soft vignette.</span></div>
+          <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Retro CRT" data-setting="retro"></button>
         </div>
         <div class="setting-row">
           <div><span class="setting-title">Neon glow</span><span class="setting-desc">Halo effects on cards, buttons, and the hero panel.</span></div>
@@ -1827,6 +1853,7 @@ let SUPPORT = null;
     density: 150,
     speed: 1,
     scanlines: true,
+    retro: false,
     glow: true,
     reduceMotion: REDUCED_AT_INIT
   };
@@ -1848,7 +1875,7 @@ let SUPPORT = null;
   if (!THEMES[settings.theme]) settings.theme = 'solar';
   settings.density = Math.round(clamp(Number(settings.density) || 150, 40, 220));
   settings.speed = clamp(Number(settings.speed) || 1, 0.2, 2);
-  ['particles', 'scanlines', 'glow', 'reduceMotion'].forEach(key => { settings[key] = Boolean(settings[key]); });
+  ['particles', 'scanlines', 'retro', 'glow', 'reduceMotion'].forEach(key => { settings[key] = Boolean(settings[key]); });
 
   const validRgb = (arr) => Array.isArray(arr) && arr.length === 3 && arr.every(n => Number.isFinite(Number(n)) && n >= 0 && n <= 255);
   let customTheme = loadJSON(STORAGE.custom, null);
@@ -1935,6 +1962,7 @@ let SUPPORT = null;
     root.style.setProperty('--accent-3', rgbCss(palette.accent3));
     root.style.setProperty('--accent-3-rgb', rgbTriplet(palette.accent3));
     document.body.classList.toggle('no-scanlines', !settings.scanlines);
+    document.body.classList.toggle('retro-crt', settings.retro);
     document.body.classList.toggle('no-glow', !settings.glow);
     document.body.classList.toggle('reduce-motion', settings.reduceMotion);
     syncCustomizerUI();
@@ -2398,6 +2426,32 @@ let SUPPORT = null;
   }
   function openCustomizer() { openDrawer($('#customizer')); }
 
+  /* Subscribed / Not subscribed pill — local preference stored on this device */
+  const SUB_STORAGE = 'playsignal_subscribed_v1';
+  function initSubscribePill() {
+    const btn = $('#signal-sub');
+    if (!btn) return;
+    const label = $('#signal-sub-label');
+    let subscribed = false;
+    try { subscribed = localStorage.getItem(SUB_STORAGE) === '1'; } catch { /* storage blocked */ }
+    function render(animate) {
+      btn.setAttribute('aria-pressed', String(subscribed));
+      btn.setAttribute('aria-label', subscribed
+        ? 'Subscribed to PlaySignal updates on this device. Activate to unsubscribe.'
+        : 'Not subscribed to PlaySignal updates on this device. Activate to subscribe.');
+      if (label) label.textContent = subscribed ? 'Subscribed' : 'Not subscribed';
+      btn.classList.remove('ring');
+      if (animate && subscribed) { void btn.offsetWidth; btn.classList.add('ring'); }
+    }
+    btn.addEventListener('click', () => {
+      subscribed = !subscribed;
+      try { localStorage.setItem(SUB_STORAGE, subscribed ? '1' : '0'); } catch { /* storage blocked */ }
+      render(true);
+      toast(subscribed ? 'Subscribed — preference saved on this device.' : 'Unsubscribed — preference cleared.');
+    });
+    render(false);
+  }
+
   function bindCustomizerEvents() {
     $('#open-customizer')?.addEventListener('click', openCustomizer);
     $('#scrim')?.addEventListener('click', () => closeOverlays());
@@ -2632,6 +2686,7 @@ let SUPPORT = null;
   }
 
   async function init() {
+    initSubscribePill();
     bindEvents();
     await loadHubData();
     renderAll();

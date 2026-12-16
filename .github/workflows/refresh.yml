@@ -32,6 +32,8 @@ jobs:
           DEEPSEEK_MODEL: deepseek-flash
           DEEPSEEK_BASE_URL: https://api.deepseek.com
           DEEPSEEK_THINKING: disabled
+          # Optional: enriches movie/TV cards with IMDb ratings via OMDb.
+          OMDB_API_KEY: ${{ secrets.OMDB_API_KEY }}
           # Public affiliate IDs are repo Variables (Settings > Secrets and variables > Actions > Variables), not secrets.
           AFFILIATE_AMAZON_TAG: ${{ vars.AFFILIATE_AMAZON_TAG }}
           AFFILIATE_LINKS_JSON: ${{ vars.AFFILIATE_LINKS_JSON }}
