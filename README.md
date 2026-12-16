@@ -17,7 +17,8 @@ playsignal/
 ├── .nojekyll                   # Serve files as-is on GitHub Pages
 ├── robots.txt                  # Allow search engines + point to sitemap
 ├── sitemap.xml                 # Homepage sitemap
-├── og-image.png                # 1200x630 social share card
+├── og-image-v2.png             # 1200x630 social share card (current og:image)
+├── og-image.png                # previous share card, kept for old links
 └── README.md
 ```
 
@@ -147,7 +148,7 @@ The link is stored in `data.json` under `support`, rendered as a footer button (
 
 ### SEO and social cards
 - `index.html` includes canonical, meta description, Open Graph, Twitter Card, and JSON-LD (`WebSite`) tags.
-- `robots.txt`, `sitemap.xml`, and `og-image.png` live at the repo root.
+- `robots.txt`, `sitemap.xml`, and `og-image-v2.png` (the current share card; `og-image.png` is kept so old fallback links keep working) live at the repo root.
 - When you switch to a custom domain, update the absolute URLs in `index.html`, `robots.txt`, and `sitemap.xml`.
 
 ## Custom domain setup (GitHub Pages)
