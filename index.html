@@ -177,7 +177,7 @@ body.no-scanlines .scanlines{display:none}
 .hero-hot{position:relative;min-width:0;padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(30,49,72,.95) 0%,rgba(14,20,27,.97) 100%);border:1px solid rgba(102,192,244,.32);box-shadow:0 26px 54px -24px rgba(0,0,0,.92),inset 0 1px 0 rgba(255,255,255,.05);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .hero-hot::before{content:'';position:absolute;inset:-1px;z-index:0;border-radius:inherit;pointer-events:none;background:radial-gradient(480px 180px at 88% 0%,rgba(var(--accent-rgb),.2),transparent 70%)}
 .hero-hot > *{position:relative;z-index:1}
-.hot-media{position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:5px;background:radial-gradient(circle at 50% 35%,#24374d,#0d1620 78%)}
+.hot-media{position:relative;display:block;overflow:hidden;aspect-ratio:16/9;border-radius:5px;background:radial-gradient(circle at 50% 35%,#24374d,#0d1620 78%);text-decoration:none}
 .hot-media img{width:100%;height:100%;object-fit:cover;display:block}
 .hot-badge{position:absolute;left:10px;top:10px;display:inline-flex;align-items:center;padding:6px 9px;border-radius:2px;background:var(--green-bg);color:var(--green-text);font-size:.9rem;font-weight:800;line-height:1;box-shadow:0 4px 12px rgba(0,0,0,.5)}
 .hot-body{padding:13px 4px 2px}
@@ -251,13 +251,18 @@ main{display:block}
 .cal-day-head{display:flex;align-items:baseline;justify-content:space-between;gap:4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .cal-dow{font-family:var(--font-mono);font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--link)}
 .cal-date{font-size:.68rem;color:var(--muted)}
-.cal-event{display:block;padding:5px 6px;border-radius:3px;background:rgba(255,255,255,.04);border-left:2px solid var(--ev,var(--link));color:#e6eef5;text-decoration:none;font-size:.7rem;line-height:1.35;transition:background .15s}
+.cal-event{display:block;padding:5px 6px;min-height:36px;border-radius:3px;background:rgba(255,255,255,.04);border-left:2px solid var(--ev,var(--link));color:#e6eef5;text-decoration:none;font-size:.7rem;line-height:1.35;transition:background .15s;touch-action:manipulation}
 .cal-event:hover{background:rgba(102,192,244,.15);color:#fff}
 .cal-event b{display:block;margin-bottom:1px;font-size:.55rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ev,var(--link))}
 .cal-event span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .cal-empty{font-size:.68rem;color:var(--dim);padding:4px 2px}
 @media (max-width:1100px){.calendar-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media (max-width:640px){.calendar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){
+  .calendar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cal-event{min-height:44px;padding:8px 8px;font-size:.76rem}
+  .btn-details,.patch-link,.deal-browse{min-height:42px}
+  .btn-store{min-height:42px}
+}
 
 /* ==========================================================================
    8. CARDS (Steam store capsule style)
@@ -296,6 +301,8 @@ main{display:block}
 .tone-blue{background:#1f5f86 !important;color:#d9f1ff !important}
 .tone-violet{background:#5b3a8f !important;color:#eadcff !important}
 .tone-slate{background:#3d4b5c !important;color:#e6eef5 !important}
+.media-link,.title-link{display:block;color:inherit;text-decoration:none}
+.title-link:hover{color:var(--link)}
 .card-body{display:flex;flex-direction:column;gap:7px;flex:1;padding:13px 14px 12px}
 .pick-body{display:flex;flex-direction:column;gap:7px;flex:1;padding:14px 16px 12px}
 .pick-kicker{display:block;font-family:var(--font-mono);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9fd8ff}
@@ -367,10 +374,11 @@ main{display:block}
 .deal-verified{display:inline-flex;align-items:center;gap:7px;color:var(--green-text);font-weight:700;letter-spacing:.02em}
 .deal-verified .ic{width:15px;height:15px}
 .deal-card{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);overflow:hidden;border-radius:6px;border:1px solid rgba(102,192,244,.22);background:linear-gradient(180deg,var(--panel) 0%,var(--panel-3) 100%);box-shadow:0 24px 60px -28px rgba(0,0,0,.9)}
-.deal-media{position:relative;min-width:0;min-height:340px;background:radial-gradient(circle at 50% 35%,#24374d,#0b1219 78%);overflow:hidden}
-.deal-media img{display:block;width:100%;height:100%;object-fit:cover}
-.deal-media.is-poster img{object-fit:contain;padding:18px 18px 10px}
-.deal-tags{position:absolute;left:14px;top:14px;right:14px;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.deal-media{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;min-height:340px;background:radial-gradient(circle at 50% 35%,#24374d,#0b1219 78%);overflow:hidden}
+.deal-media .deal-bg{position:absolute;inset:-8%;width:116%;height:116%;object-fit:cover;filter:blur(26px) saturate(1.25) brightness(.42);z-index:0;pointer-events:none}
+.deal-media #deal-image{position:relative;z-index:1;display:block;width:100%;height:100%;max-height:100%;object-fit:contain;padding:18px 18px 14px}
+.deal-media.is-poster #deal-image{padding:18px 18px 10px}
+.deal-tags{position:absolute;left:14px;top:14px;right:14px;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:7px}
 .deal-info{display:flex;flex-direction:column;min-width:0;padding:26px 28px 24px}
 .deal-kicker{align-self:flex-start;padding:5px 9px;border-radius:2px;background:rgba(102,192,244,.12);border:1px solid rgba(102,192,244,.35);color:#9fd8ff;font-family:var(--font-mono);font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .deal-info h1{margin:12px 0 6px;font-size:clamp(1.6rem,3.2vw,2.5rem);line-height:1.08;font-weight:800;letter-spacing:.005em;color:#fff;text-wrap:balance}
@@ -639,6 +647,7 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
       </div>
       <div class="deal-card">
         <div class="deal-media" id="deal-media">
+          <img id="deal-bg-image" class="deal-bg" src="" alt="" aria-hidden="true" loading="eager" decoding="async" referrerpolicy="no-referrer" hidden>
           <img id="deal-image" src="" alt="" loading="eager" decoding="async" referrerpolicy="no-referrer" hidden>
           <div class="deal-tags" id="deal-tags"></div>
         </div>
@@ -1234,10 +1243,10 @@ let SUPPORT = null;
   function cardHTML(card, kind) {
     const ctaLabel = defaultLinkLabel(card, kind);
     return `<article class="card" data-id="${esc(card.id)}" aria-labelledby="title-${esc(card.id)}">
-      ${mediaHTML(card, kind)}
+      <a class="media-link" href="${esc(detailsHref(card))}" aria-label="Details for ${esc(card.title)}">${mediaHTML(card, kind)}</a>
       <div class="card-body">
         ${metaHTML(card, kind)}
-        <h3 class="card-title" id="title-${esc(card.id)}">${esc(card.title)}</h3>
+        <h3 class="card-title" id="title-${esc(card.id)}"><a class="title-link" href="${esc(detailsHref(card))}">${esc(card.title)}</a></h3>
         ${card.why ? `<p class="card-why">${esc(card.why)}</p>` : ''}
         ${kind === 'steam' ? '' : factsHTML(card)}
       </div>
@@ -1253,10 +1262,10 @@ let SUPPORT = null;
     const kind = card._kind || 'steam';
     const ctaLabel = defaultLinkLabel(card, kind);
     return `<article class="pick" data-id="${esc(card.id)}" aria-labelledby="pick-title-${esc(card.id)}">
-      ${mediaHTML(card, kind, { cropPoster: true, pickChip: true })}
+      <a class="media-link" href="${esc(detailsHref(card))}" aria-label="Details for ${esc(card.title)}">${mediaHTML(card, kind, { cropPoster: true, pickChip: true })}</a>
       <div class="pick-body">
         ${card.eyebrow ? `<span class="pick-kicker">${esc(card.eyebrow)}</span>` : ''}
-        <h3 class="card-title" id="pick-title-${esc(card.id)}">${esc(card.title)}</h3>
+        <h3 class="card-title" id="pick-title-${esc(card.id)}"><a class="title-link" href="${esc(detailsHref(card))}">${esc(card.title)}</a></h3>
         ${metaHTML(card, kind)}
         ${card.why ? `<p class="card-why">${esc(card.why)}</p>` : ''}
       </div>
@@ -1271,10 +1280,10 @@ let SUPPORT = null;
   function patchHTML(card) {
     const ctaLabel = defaultLinkLabel(card, 'patch');
     return `<article class="patch-card" data-id="${esc(card.id)}" aria-labelledby="patch-title-${esc(card.id)}">
-      ${mediaHTML(card, 'patch')}
+      <a class="media-link" href="${esc(detailsHref(card))}" aria-label="Details for ${esc(card.title)}">${mediaHTML(card, 'patch')}</a>
       <div class="patch-body">
         ${metaHTML(card, 'patch')}
-        <h3 id="patch-title-${esc(card.id)}">${esc(card.title)}</h3>
+        <h3 id="patch-title-${esc(card.id)}"><a class="title-link" href="${esc(detailsHref(card))}">${esc(card.title)}</a></h3>
         ${card.why ? `<p class="card-why">${esc(card.why)}</p>` : ''}
         <a class="patch-link" href="${esc(card.link)}" target="_blank" rel="${externalRel(card)}" aria-label="${esc(ctaLabel)} — opens in a new tab">${esc(ctaLabel)}${IC.ext}</a>
       </div>
@@ -1314,10 +1323,10 @@ let SUPPORT = null;
     const disc = discountLabel(hot) || 'HOT DEAL';
     const price = splitPrice(getFact(hot, 'price'));
     const href = detailsHref(hot);
-    box.innerHTML = `<div class="hot-media">
+    box.innerHTML = `<a class="hot-media" href="${esc(href)}" aria-label="Details for ${esc(hot.title)}">
       <img src="${esc(hot.image)}" alt="${esc(hot.imageAlt || hot.title)}" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">
       <span class="hot-badge">${esc(disc)}</span>
-    </div>
+    </a>
     <div class="hot-body">
       <span class="hot-kicker">Hottest game deal</span>
       <h2 class="hot-title"><a href="${esc(href)}">${esc(hot.title)}</a></h2>
@@ -1633,6 +1642,7 @@ let SUPPORT = null;
 
     const media = $('#deal-media');
     const img = $('#deal-image');
+    const bgImg = $('#deal-bg-image');
     if (media) media.className = card.imageLayout === 'poster' ? 'deal-media is-poster' : 'deal-media';
     if (img) {
       const src = card.image;
@@ -1640,9 +1650,15 @@ let SUPPORT = null;
         img.src = src;
         img.alt = card.imageAlt || card.title;
         img.hidden = false;
-        img.onerror = () => { img.hidden = true; };
+        img.onerror = () => { img.hidden = true; if (bgImg) bgImg.hidden = true; };
+        if (bgImg) {
+          bgImg.src = src;
+          bgImg.hidden = false;
+          bgImg.onerror = () => { bgImg.hidden = true; };
+        }
       } else {
         img.hidden = true;
+        if (bgImg) bgImg.hidden = true;
       }
     }
 
