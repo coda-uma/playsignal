@@ -1692,7 +1692,7 @@ let SUPPORT = null;
 
   function syncCustomizerUI() {
     const customActive = Boolean(customTheme && customTheme.active);
-    $('.theme-card').forEach(btn => {
+    $$('.theme-card').forEach(btn => {
       const on = !customActive && btn.dataset.theme === settings.theme;
       btn.classList.toggle('active', on);
       btn.setAttribute('aria-pressed', String(on));
@@ -1708,7 +1708,7 @@ let SUPPORT = null;
         if (name) name.textContent = `Read from your image${customTheme.label ? ' · ' + customTheme.label : ''}`;
       }
     }
-    $('.switch[data-setting]').forEach(btn => {
+    $$('.switch[data-setting]').forEach(btn => {
       btn.setAttribute('aria-checked', String(Boolean(settings[btn.dataset.setting])));
     });
     const den = $('#density-slider');
@@ -2173,7 +2173,7 @@ let SUPPORT = null;
     document.body.classList.toggle('no-scroll', anyOpen);
   }
   function closeOverlays(restoreFocus = true) {
-    const openEls = $('.drawer.open');
+    const openEls = $$('.drawer.open');
     if (!openEls.length) return;
     openEls.forEach(el => {
       el.classList.remove('open');
@@ -2209,7 +2209,7 @@ let SUPPORT = null;
   function bindCustomizerEvents() {
     $('#open-customizer')?.addEventListener('click', openCustomizer);
     $('#scrim')?.addEventListener('click', () => closeOverlays());
-    $('[data-close-drawer]').forEach(btn => btn.addEventListener('click', () => closeOverlays()));
+    $$('[data-close-drawer]').forEach(btn => btn.addEventListener('click', () => closeOverlays()));
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && $('.drawer.open')) { e.preventDefault(); closeOverlays(); }
     });
@@ -2228,7 +2228,7 @@ let SUPPORT = null;
       toast(`${THEMES[settings.theme].name} preset restored.`);
     });
 
-    $('.switch[data-setting]').forEach(btn => {
+    $$('.switch[data-setting]').forEach(btn => {
       btn.addEventListener('click', () => {
         const key = btn.dataset.setting;
         settings[key] = !settings[key];
