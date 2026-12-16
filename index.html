@@ -2232,9 +2232,14 @@ let SIGNALS = [];
     toast(ok ? successMessage : 'Copy was blocked by the browser — select the text and copy it manually.');
   }
 
-  function cardShareUrl(card) {
-    const base = `${location.origin}${location.pathname}`;
-    return `${base}#signal-${encodeURIComponent(card.id)}`;
+  function cardShareUrl(card, source = 'share', medium = 'social') {
+    const url = new URL(location.href);
+    url.hash = '';
+    url.searchParams.set('utm_source', source);
+    url.searchParams.set('utm_medium', medium);
+    url.searchParams.set('utm_campaign', `signal_${card.id}`);
+    url.hash = `signal-${card.id}`;
+    return url.toString();
   }
 
   async function shareCard(id, variation = 0) {
@@ -2930,7 +2935,13 @@ let SIGNALS = [];
     updateSaveUI();
     updateTabsFade();
     revealHashCard();
-    trackEvent('page_view', { updated_at: UPDATED_AT });
+    const params = new URLSearchParams(location.search);
+    trackEvent('page_view', {
+      updated_at: UPDATED_AT,
+      utm_source: params.get('utm_source') || '',
+      utm_medium: params.get('utm_medium') || '',
+      utm_campaign: params.get('utm_campaign') || ''
+    });
     window.addEventListener('load', updateTabsFade);
     window.addEventListener('hashchange', revealHashCard);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateTabsFade).catch(() => {});
@@ -2943,7 +2954,7 @@ let SIGNALS = [];
   // Small debug/test surface — handy for tinkering in the console.
   window.__EH__ = {
     openPitch, closeOverlays, openCustomizer, openSaved, setFilter, toggleSaved,
-    buildMarkdown, analyzeImage, makeDemoFile, shareCard, trackEvent, revealHashCard,
+    buildMarkdown, analyzeImage, makeDemoFile, shareCard, cardShareUrl, trackEvent, revealHashCard,
     getSaved: () => Array.from(savedIds),
     getState: () => ({ settings: Object.assign({}, settings), customTheme: customTheme ? Object.assign({}, customTheme) : null, filter, query, sortBy, saved: Array.from(savedIds), activePitch: Object.assign({}, activePitch) }),
     getSignals: () => SIGNALS.map(s => ({ id: s.id, category: s.category, title: s.title, score: s.score }))

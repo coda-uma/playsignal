@@ -9,7 +9,9 @@ entertainment-hub-auto/
 ├── index.html                  # Exact HUD + cards; fetches ./data.json at runtime
 ├── data.json                   # Content snapshot rendered by index.html
 ├── update_data.py              # Stdlib-only Python refresh script
-├── .github/workflows/refresh.yml  # Runs every 6h, commits data.json
+├── make_calendar.py            # Builds the 7-day posting calendar from data.json
+├── CONTENT_CALENDAR.md         # Auto-generated 7-day post plan with hooks + links
+├── .github/workflows/refresh.yml  # Runs every 6h, commits data.json + calendar
 ├── .env.example                # Local configuration template
 ├── .gitignore
 ├── .nojekyll                   # Serve files as-is on GitHub Pages
@@ -122,10 +124,17 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 - **Custom endpoint:** set `<meta name="eh-analytics-endpoint" content="https://your-collector.example/events">` in `index.html`; events are sent with `navigator.sendBeacon`.
 - Without a provider, the last 100 events are kept only in the visitor's browser (`localStorage` key `eh_clicks_v1`).
 
-### Sharing
+### Sharing and UTM attribution
 - Every card has a share button; the Quick Pitch modal has one too, wired to the current pitch variation.
 - Uses the native share sheet when available, otherwise copies `title — hook + deep link` to the clipboard.
+- Share links automatically include `utm_source=share&utm_medium=social&utm_campaign=signal_<card-id>`.
 - Deep links look like `#signal-<card-id>` and scroll/highlight the matching card on load.
+- For bio links, add `?utm_source=tiktok`, `?utm_source=youtube`, or `?utm_source=instagram`; `page_view` events include `utm_*` parameters when analytics is configured.
+
+### 7-day posting calendar
+- `make_calendar.py` builds `CONTENT_CALENDAR.md` from `data.json`: two post ideas per day, each with hook/context/payoff/CTA, source link, and a UTM-tagged deep link.
+- The refresh workflow regenerates and commits `CONTENT_CALENDAR.md` alongside `data.json` every 6 hours.
+- Run it locally anytime with `python make_calendar.py` (or `py make_calendar.py` on Windows).
 
 ### SEO and social cards
 - `index.html` includes canonical, meta description, Open Graph, Twitter Card, and JSON-LD (`WebSite`) tags.
