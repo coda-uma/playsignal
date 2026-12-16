@@ -19,7 +19,7 @@ CATEGORY_LABEL = {
     "free": "Free Games",
     "steam": "Steam Deals",
     "streaming": "Streaming Picks",
-    "patches": "Patch Notes",
+    "patches": "Patch Notes & DLC",
 }
 DAY_NAMES = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 

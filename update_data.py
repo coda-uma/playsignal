@@ -16,6 +16,8 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import datetime as dt
+import email.utils
+import hashlib
 import html
 import json
 import os
@@ -25,6 +27,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET_XML
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -39,6 +42,14 @@ STEAM_HEADER = "https://shared.akamai.steamstatic.com/store_item_assets/steam/ap
 EPIC_FREEBIES = "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=en-US&country=US&allowCountries=US"
 TVMAZE_SCHEDULE = "https://api.tvmaze.com/schedule/web?date={date}&country=US"
 APPLE_TOP_MOVIES = "https://itunes.apple.com/us/rss/topmovies/limit=12/json"
+NEWS_FEEDS = [
+    ("PC Gamer", "https://www.pcgamer.com/rss/"),
+    ("IGN", "https://feeds.ign.com/ign/games-all"),
+    ("GameSpot", "https://www.gamespot.com/feeds/news/"),
+    ("Eurogamer", "https://www.eurogamer.net/feed"),
+    ("Rock Paper Shotgun", "https://www.rockpapershotgun.com/feed"),
+]
+NEWS_FALLBACK_IMAGE = "https://coda-uma.github.io/playsignal/og-image.png"
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -88,6 +99,15 @@ PATCH_POSITIVE_RE = re.compile(
     r"\b(patch|hotfix|hotfixes|update|updated|season\s*\d+|balance|changelog|release notes|maintenance|"
     r"bug fixes?|fixed|fixes|new hero|new season|expansion|content update|major update|game update|"
     r"version\s*\d+(?:\.\d+)+)\b", re.I
+)
+NEWS_POSITIVE_RE = re.compile(
+    r"\b(dlc|expansion|expansions|expansion pass|announce[sd]?|announcement|coming soon|coming to|"
+    r"release[sd]?|out now|available now|launch(?:es|ed|ing)?|reveal(?:s|ed)?|roadmap|early access|"
+    r"season pass|sequel|new game|major update|content update|crossover|returns?)\b", re.I
+)
+NEWS_BLOCK_RE = re.compile(
+    r"^\s*(review|deals?|best deals|cheap|discount|sale|coupon|giveaway|competition|win |how to|guide|"
+    r"tips|walkthrough|speedrun|mod|tier list|benchmark|tested)\b", re.I
 )
 
 
@@ -769,6 +789,123 @@ def fetch_patches(now: dt.datetime, limit: int) -> list[dict]:
 
 
 # --------------------------------------------------------------------------
+# DLC + recent announcements from game news sites (shown in Patch Notes)
+# --------------------------------------------------------------------------
+def _xml_child_text(node, names: tuple[str, ...]) -> str:
+    for child in list(node):
+        tag = str(child.tag).split("}")[-1].lower()
+        if tag in names:
+            text = " ".join(child.itertext()).strip()
+            if text:
+                return text
+    return ""
+
+
+def _xml_link(node) -> str:
+    for child in list(node):
+        tag = str(child.tag).split("}")[-1].lower()
+        if tag != "link":
+            continue
+        href = child.attrib.get("href")
+        if href:
+            return href.strip()
+        if child.text and child.text.strip():
+            return child.text.strip()
+    return ""
+
+
+def _xml_image(node) -> str:
+    for child in list(node):
+        tag = str(child.tag).split("}")[-1].lower()
+        if tag in ("content", "thumbnail", "enclosure"):
+            url = child.attrib.get("url") or ""
+            if url and re.search(r"\.(jpe?g|png|webp)(\?|$)|image", url + " " + child.attrib.get("type", ""), re.I):
+                return url.strip()
+    desc = _xml_child_text(node, ("encoded", "description", "summary"))
+    match = re.search(r'<img[^>]+src=["\']([^"\']+)["\']', desc, re.I)
+    return match.group(1) if match else ""
+
+
+def _parse_feed_date(node, now: dt.datetime) -> dt.datetime | None:
+    raw = _xml_child_text(node, ("pubdate", "published", "updated", "date"))
+    if not raw:
+        return None
+    try:
+        parsed = email.utils.parsedate_to_datetime(raw)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+        return parsed.astimezone(dt.timezone.utc)
+    except Exception:
+        return parse_iso(raw)
+
+
+def fetch_announcements(now: dt.datetime, limit: int) -> list[dict]:
+    """Recent DLC / release / announcement headlines from gaming news RSS feeds."""
+    if limit <= 0:
+        return []
+    found: list[dict] = []
+    seen_links: set[str] = set()
+    for source_name, feed_url in NEWS_FEEDS:
+        try:
+            xml_text = http_request(
+                feed_url, timeout=15,
+                headers={"Accept": "application/rss+xml,application/xml,text/xml,*/*"},
+            )
+            root = ET_XML.fromstring(xml_text)
+        except Exception as exc:
+            log(f"WARN news feed {source_name} failed: {type(exc).__name__}")
+            continue
+        for node in root.iter():
+            if str(node.tag).split("}")[-1].lower() not in ("item", "entry"):
+                continue
+            link = _xml_link(node)
+            if not link or not re.match(r"^https?://", link) or link in seen_links:
+                continue
+            title = clean_text(_xml_child_text(node, ("title",)))
+            summary = clean_text(_xml_child_text(node, ("description", "summary", "encoded")))
+            if not title or NEWS_BLOCK_RE.search(title):
+                continue
+            hay = f"{title} {summary[:500]}"
+            if not NEWS_POSITIVE_RE.search(hay):
+                continue
+            published = _parse_feed_date(node, now)
+            if not published or published > now + dt.timedelta(hours=6) or published < now - dt.timedelta(days=10):
+                continue
+            title = re.sub(r"\s+[-|]\s+" + re.escape(source_name) + r"\s*$", "", title, flags=re.I).strip()
+            if re.search(r"\b(dlc|expansion|expansion pass)\b", hay, re.I):
+                badge, tone = "DLC", "amber"
+            elif re.search(r"\b(out now|available now|launched|released|release date|releases? (?:on|this|next)|coming out)\b", hay, re.I):
+                badge, tone = "NEW RELEASE", "lime"
+            elif re.search(r"\b(announce[sd]?|announcement|reveal(?:s|ed)?|coming soon|coming to|roadmap|in development)\b", hay, re.I):
+                badge, tone = "ANNOUNCED", "cyan"
+            else:
+                badge, tone = "NEWS", "violet"
+            published_local = published.astimezone(ET)
+            date_label = f"{MONTHS[published_local.month - 1]} {published_local.day}, {published_local.year}"
+            gid = hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
+            age_hours = max(0.0, (now - published).total_seconds() / 3600)
+            score = clamp(84 + (6 if badge == "DLC" else 4 if badge == "NEW RELEASE" else 2)
+                          + (4 if age_hours <= 24 else 2 if age_hours <= 72 else 0), 76, 96)
+            seen_links.add(link)
+            found.append({
+                "id": f"patch-news-{gid}", "category": "patches", "title": title[:120], "source": source_name,
+                "eyebrow": "DLC & announcements",
+                "deadline": f"{badge.title()} · {MONTHS[published_local.month - 1]} {published_local.day}",
+                "badge": badge, "badgeTone": tone,
+                "image": _xml_image(node) or NEWS_FALLBACK_IMAGE,
+                "imageAlt": f"{title[:80]} announcement art",
+                "why": clean_text(f"{source_name} reports: {title}. {trim_to(summary, 180)}" if summary else f"{source_name} reports: {title}."),
+                "facts": [["Released", date_label], ["Source", source_name], ["Focus", trim_to(title, 44)]],
+                "link": link, "linkLabel": "Read announcement",
+                "score": score, "date": iso_utc(published), "expires": None,
+                "tags": " ".join([title, summary[:200], source_name, badge.lower(), "dlc", "expansion", "announcement", "release", "news"]).lower(),
+                "_rawDescription": trim_to(summary or title, 520),
+            })
+    found.sort(key=lambda c: (-c["score"], c["date"]))
+    return found[:limit]
+
+
+# --------------------------------------------------------------------------
 # Local fallback copy (used when DeepSeek is unavailable)
 # --------------------------------------------------------------------------
 def local_copy(card: dict) -> dict:
@@ -834,15 +971,27 @@ def local_copy(card: dict) -> dict:
     else:
         released = facts.get("Released", "recently")
         focus = facts.get("Focus", "a new update")
-        hook = f"{title} just shipped a fresh update, and here is what changed."
-        context = f"The new {title} patch is live on Steam, focused on {fit_words(focus, 6)}"
-        if desc:
-            context += " " + fit_words(desc, 12)
-        payoff = f"The update arrived on {released}. Read the notes before you jump back in, then update the game and play."
-        cta = "Open the patch notes, update the game, and tell me what changed."
-        alt_hooks = [f"New patch alert for {title}.", f"{title} players, take note: a fresh update is live."]
-        alt_ctas = ["Check the full notes at the link, then update and jump in.",
-                    "Update the game and see what changed for yourself."]
+        badge = card.get("badge", "")
+        if badge in ("DLC", "ANNOUNCED", "NEW RELEASE", "NEWS"):
+            hook = f"{title} is making waves in the games world right now."
+            context = f"{card.get('source', 'Game news')} reports on {title}."
+            if desc:
+                context += " " + fit_words(desc, 14)
+            payoff = f"The story landed on {released}. Check the full announcement before it gets buried in your feed."
+            cta = "Open the announcement and see what is coming next."
+            alt_hooks = [f"New game announcement: {title}.", f"Here is the latest on {title}."]
+            alt_ctas = ["Read the announcement and share it with your squad.",
+                        "Tap the link for the full story and release details."]
+        else:
+            hook = f"{title} just shipped a fresh update, and here is what changed."
+            context = f"The new {title} patch is live on Steam, focused on {fit_words(focus, 6)}"
+            if desc:
+                context += " " + fit_words(desc, 12)
+            payoff = f"The update arrived on {released}. Read the notes before you jump back in, then update the game and play."
+            cta = "Open the patch notes, update the game, and tell me what changed."
+            alt_hooks = [f"New patch alert for {title}.", f"{title} players, take note: a fresh update is live."]
+            alt_ctas = ["Check the full notes at the link, then update and jump in.",
+                        "Update the game and see what changed for yourself."]
 
     return {
         "eyebrow": card["eyebrow"],
@@ -858,7 +1007,7 @@ def local_copy(card: dict) -> dict:
 # --------------------------------------------------------------------------
 # DeepSeek (deepseek-flash)
 # --------------------------------------------------------------------------
-SYSTEM_PROMPT = """You are the editor of PlaySignal, a concise plain-English briefing about game deals, free games, streaming picks, and patches. Write like a sharp friend texting the group chat: concrete, useful, short sentences, no hype.
+SYSTEM_PROMPT = """You are the editor of PlaySignal, a concise plain-English briefing about game deals, free games, streaming picks, patches, DLC, and recent game announcements. Write like a sharp friend texting the group chat: concrete, useful, short sentences, no hype.
 
 Return ONLY a valid JSON object with this exact shape:
 {
@@ -1287,13 +1436,21 @@ def collect_sources(now: dt.datetime) -> dict[str, list[dict]]:
     epic_limit = env_int("MAX_EPIC", 3, 0, 5)
     streaming_limit = env_int("MAX_STREAMING", 6, 0, 10)
     patch_limit = env_int("MAX_PATCHES", 5, 0, 8)
+    announcement_limit = env_int("MAX_ANNOUNCEMENTS", 3, 0, 6)
     streaming_days = env_int("STREAMING_DAYS", 7, 1, 7)
+
+    def fetch_all_patch_notes():
+        notes = fetch_patches(now, patch_limit)
+        announcements = fetch_announcements(now, announcement_limit)
+        combined = notes + announcements
+        combined.sort(key=lambda c: (-c["score"], c["date"]))
+        return combined
 
     jobs = {
         "free": lambda: fetch_epic_freebies(now, epic_limit),
         "steam": lambda: fetch_steam_deals(now, steam_limit),
         "streaming": lambda: fetch_streaming(now, streaming_limit, streaming_days),
-        "patches": lambda: fetch_patches(now, patch_limit),
+        "patches": fetch_all_patch_notes,
     }
     groups: dict[str, list[dict]] = {key: [] for key in jobs}
     with concurrent.futures.ThreadPoolExecutor(max_workers=len(jobs)) as pool:

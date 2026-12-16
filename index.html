@@ -244,6 +244,20 @@ main{display:block}
 .patch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;align-items:stretch}
 .section-empty{margin:0;padding:24px 18px;border:1px dashed var(--line-2);border-radius:4px;background:rgba(27,40,56,.4);color:var(--muted);font-size:.86rem;text-align:center}
 .picks-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;align-items:stretch}
+.calendar{padding-top:28px}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.cal-day{min-width:0;display:flex;flex-direction:column;gap:6px;padding:10px;border:1px solid var(--line);border-radius:4px;background:rgba(27,40,56,.55)}
+.cal-day.today{border-color:rgba(var(--accent-rgb),.55);background:rgba(30,49,72,.72)}
+.cal-day-head{display:flex;align-items:baseline;justify-content:space-between;gap:4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.cal-dow{font-family:var(--font-mono);font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--link)}
+.cal-date{font-size:.68rem;color:var(--muted)}
+.cal-event{display:block;padding:5px 6px;border-radius:3px;background:rgba(255,255,255,.04);border-left:2px solid var(--ev,var(--link));color:#e6eef5;text-decoration:none;font-size:.7rem;line-height:1.35;transition:background .15s}
+.cal-event:hover{background:rgba(102,192,244,.15);color:#fff}
+.cal-event b{display:block;margin-bottom:1px;font-size:.55rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ev,var(--link))}
+.cal-event span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cal-empty{font-size:.68rem;color:var(--dim);padding:4px 2px}
+@media (max-width:1100px){.calendar-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:640px){.calendar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* ==========================================================================
    8. CARDS (Steam store capsule style)
@@ -280,6 +294,7 @@ main{display:block}
 .tone-pink{background:#8f2d58 !important;color:#ffd0e4 !important}
 .tone-red{background:#8f2f2f !important;color:#ffd0d0 !important}
 .tone-blue{background:#1f5f86 !important;color:#d9f1ff !important}
+.tone-violet{background:#5b3a8f !important;color:#eadcff !important}
 .tone-slate{background:#3d4b5c !important;color:#e6eef5 !important}
 .card-body{display:flex;flex-direction:column;gap:7px;flex:1;padding:13px 14px 12px}
 .pick-body{display:flex;flex-direction:column;gap:7px;flex:1;padding:14px 16px 12px}
@@ -593,6 +608,7 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
       <span class="brand-name">Play<em>Signal</em></span>
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Primary">
+      <a href="#release-calendar">Calendar</a>
       <a href="#steam-deals">Steam Deals</a>
       <a href="#epic-deals">Epic Deals</a>
       <a href="#movies">Movies</a>
@@ -691,13 +707,28 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
     <nav class="subnav" id="subnav" aria-label="Sections" hidden>
       <div class="container subnav-inner">
         <a class="subnav-link" href="#top-picks">Top Picks</a>
+        <a class="subnav-link" href="#release-calendar">Calendar</a>
         <a class="subnav-link" href="#steam-deals">Steam Deals <span class="count" data-count="steam">0</span></a>
         <a class="subnav-link" href="#epic-deals">Epic Deals <span class="count" data-count="free">0</span></a>
         <a class="subnav-link" href="#movies">Movies <span class="count" data-count="movies">0</span></a>
         <a class="subnav-link" href="#tv-shows">TV Shows &amp; Anime <span class="count" data-count="tv">0</span></a>
-        <a class="subnav-link subtle" id="subnav-patches" href="#patch-notes">Patch Notes <span class="count" data-count="patches">0</span></a>
+        <a class="subnav-link subtle" id="subnav-patches" href="#patch-notes">Patch Notes &amp; DLC <span class="count" data-count="patches">0</span></a>
       </div>
     </nav>
+
+    <!-- ============================== RELEASE CALENDAR ============================== -->
+    <section class="shelf calendar" id="release-calendar" aria-labelledby="calendar-title" hidden>
+      <div class="container">
+        <header class="shelf-head">
+          <div>
+            <span class="shelf-kicker">Next 7 days</span>
+            <h2 id="calendar-title">Release Calendar</h2>
+          </div>
+          <p class="shelf-sub" id="calendar-sub">Premieres, free-game windows, deal deadlines, and announcements at a glance.</p>
+        </header>
+        <div class="calendar-grid" id="calendar-grid"></div>
+      </div>
+    </section>
 
     <div class="container">
       <!-- ============================== FALLBACK ============================== -->
@@ -801,10 +832,10 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
       <div class="container">
         <header class="shelf-head">
           <div>
-            <span class="shelf-kicker kicker-patch">Steam News</span>
-            <h2 id="patches-title">Patch Notes</h2>
+            <span class="shelf-kicker kicker-patch">Steam News + Game News</span>
+            <h2 id="patches-title">Patch Notes &amp; DLC</h2>
           </div>
-          <p class="shelf-sub" id="patches-sub">Fresh updates from Steam News.</p>
+          <p class="shelf-sub" id="patches-sub">Fresh patches, DLC, and recent announcements from Steam News and gaming news sites.</p>
         </header>
         <div class="patch-grid" id="patch-grid"></div>
         <p class="section-empty" id="patch-empty" hidden>No patch notes right now.</p>
@@ -978,7 +1009,7 @@ let SUPPORT = null;
     patches: { label: 'Patch Notes', short: 'Patches', chip: 'PATCH' }
   };
   const KIND_LABEL = { steam: 'Steam deal', epic: 'Epic freebie', movie: 'Movie', tv: 'TV show', anime: 'Anime', patch: 'Patch notes' };
-  const TONE_CLASS = { lime: 'tone-green', green: 'tone-green', amber: 'tone-amber', pink: 'tone-pink', red: 'tone-red', cyan: 'tone-blue', blue: 'tone-blue' };
+  const TONE_CLASS = { lime: 'tone-green', green: 'tone-green', amber: 'tone-amber', pink: 'tone-pink', red: 'tone-red', cyan: 'tone-blue', blue: 'tone-blue', violet: 'tone-violet' };
   const TICKER_COLORS = { steam: '#67c1f5', free: '#beee11', stream: '#ff8fb8', patch: '#ffd166', accent: '#ff6d00' };
   const ANIME_HINTS = [
     'reincarnated as a sword', 'isekai', 'shonen', 'shōnen', 'naruto', 'one piece', 'demon slayer',
@@ -1300,6 +1331,81 @@ let SUPPORT = null;
     box.hidden = false;
   }
 
+  const CAL_TZ = 'America/New_York';
+  const CAL_DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const CAL_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  function etDateKey(date) {
+    try {
+      return new Intl.DateTimeFormat('en-CA', { timeZone: CAL_TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(date);
+    } catch {
+      const y = date.getFullYear(), m = String(date.getMonth() + 1).padStart(2, '0'), d = String(date.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+  }
+
+  function parseCardDate(value) {
+    if (!value) return null;
+    const d = new Date(value);
+    return Number.isNaN(d.getTime()) ? null : d;
+  }
+
+  function calendarEventFor(card) {
+    if (!card || !card.date && !card.expires) return null;
+    if (card.category === 'steam') {
+      const d = parseCardDate(card.expires || card.date);
+      return d ? { date: d, label: 'Deal ends', color: '#66c0f4' } : null;
+    }
+    if (card.category === 'free') {
+      const freeNow = /free now/i.test(card.badge);
+      const d = parseCardDate(freeNow ? (card.expires || card.date) : (card.date || card.expires));
+      return d ? { date: d, label: freeNow ? 'Free ends' : 'Free unlock', color: '#beee11' } : null;
+    }
+    if (card.category === 'streaming') {
+      if (card._kind === 'movie') return null;
+      const d = parseCardDate(card.date);
+      return d ? { date: d, label: card._kind === 'anime' ? 'Anime' : 'Streams', color: '#ff8fb8' } : null;
+    }
+    if (card.category === 'patches') {
+      if (!card.id.startsWith('patch-news-')) return null;
+      const d = parseCardDate(card.date);
+      return d ? { date: d, label: card.badge || 'Announced', color: '#ffd166' } : null;
+    }
+    return null;
+  }
+
+  function renderCalendar() {
+    const grid = $('#calendar-grid');
+    if (!grid) return;
+    const todayKey = etDateKey(new Date());
+    const startMs = Date.parse(`${todayKey}T00:00:00Z`);
+    const days = Array.from({ length: 7 }, (_, i) => new Date(startMs + i * 86400000).toISOString().slice(0, 10));
+    const lastKey = days[days.length - 1];
+    const events = [];
+    SIGNALS.forEach(card => {
+      const ev = calendarEventFor(card);
+      if (!ev) return;
+      const key = etDateKey(ev.date);
+      if (key < todayKey || key > lastKey) return;
+      events.push({ key, card, label: ev.label, color: ev.color, time: ev.date.getTime() });
+    });
+    const sub = $('#calendar-sub');
+    if (sub) {
+      sub.textContent = events.length
+        ? `${events.length} event${events.length === 1 ? '' : 's'} in the next 7 days — click any item for details.`
+        : 'Nothing scheduled in the next 7 days — check the shelves below for live deals.';
+    }
+    grid.innerHTML = days.map(key => {
+      const d = new Date(`${key}T00:00:00Z`);
+      const dayEvents = events.filter(e => e.key === key).sort((a, b) => a.time - b.time);
+      const label = key === todayKey ? 'Today' : `${CAL_DOW[d.getUTCDay()]} · ${CAL_MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}`;
+      const body = dayEvents.length
+        ? dayEvents.map(ev => `<a class="cal-event" href="${esc(detailsHref(ev.card))}" style="--ev:${ev.color}"><b>${esc(ev.label)}</b><span>${esc(ev.card.title)}</span></a>`).join('')
+        : '<span class="cal-empty">Nothing scheduled</span>';
+      return `<div class="cal-day${key === todayKey ? ' today' : ''}"><div class="cal-day-head"><span class="cal-dow">${key === todayKey ? 'Today' : CAL_DOW[d.getUTCDay()]}</span><span class="cal-date">${CAL_MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}</span></div>${body}</div>`;
+    }).join('');
+  }
+
   function renderHero() {
     const collage = $('#hero-collage');
     if (collage) {
@@ -1445,7 +1551,7 @@ let SUPPORT = null;
     if (patchGrid) patchGrid.innerHTML = patches.map(patchHTML).join('');
     setEmpty($('#patch-empty'), patches.length === 0, STATE.patches.length === 0 ? 'No patch notes right now.' : 'No patch notes match your search.');
     const patchSub = $('#patches-sub');
-    if (patchSub) patchSub.textContent = searching ? `${patches.length} of ${STATE.patches.length} updates match your search.` : `${STATE.patches.length} fresh update${STATE.patches.length === 1 ? '' : 's'} from Steam News.`;
+    if (patchSub) patchSub.textContent = searching ? `${patches.length} of ${STATE.patches.length} updates match your search.` : `${STATE.patches.length} fresh update${STATE.patches.length === 1 ? '' : 's'}, DLC drops, and announcements from Steam News and gaming news sites.`;
 
     // Search status line
     const status = $('#search-status');
@@ -1462,7 +1568,7 @@ let SUPPORT = null;
   }
 
   function showLoadedSections() {
-    ['#signal-strip', '#subnav', '#steam-deals', '#epic-deals', '#movies', '#tv-shows'].forEach(sel => {
+    ['#signal-strip', '#subnav', '#release-calendar', '#steam-deals', '#epic-deals', '#movies', '#tv-shows'].forEach(sel => {
       const el = $(sel);
       if (el) el.hidden = false;
     });
@@ -1473,7 +1579,7 @@ let SUPPORT = null;
   }
 
   function hideLoadedSections() {
-    ['#signal-strip', '#subnav', '#top-picks', '#steam-deals', '#epic-deals', '#movies', '#tv-shows', '#patch-notes', '#ticker', '#picks-grid', '#steam-grid', '#epic-grid', '#movies-grid', '#tv-grid', '#patch-grid'].forEach(sel => {
+    ['#signal-strip', '#subnav', '#release-calendar', '#top-picks', '#steam-deals', '#epic-deals', '#movies', '#tv-shows', '#patch-notes', '#ticker', '#picks-grid', '#steam-grid', '#epic-grid', '#movies-grid', '#tv-grid', '#patch-grid'].forEach(sel => {
       const el = $(sel);
       if (el) el.hidden = true;
     });
@@ -2358,6 +2464,7 @@ let SUPPORT = null;
     setFallback(false, '', '');
     showLoadedSections();
     renderHero();
+    renderCalendar();
     renderTicker();
     renderSupport();
     renderFooter();
