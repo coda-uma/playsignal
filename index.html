@@ -133,7 +133,9 @@ svg{display:block}
 .hero-collage{position:absolute;inset:-8% -4%;z-index:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;gap:10px;opacity:.42;transform:rotate(-2.5deg) scale(1.06);pointer-events:none}
 .hero-collage img{width:100%;height:100%;object-fit:cover;display:block;border-radius:3px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 .hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#1b2838 0%,rgba(27,40,56,.96) 26%,rgba(27,40,56,.8) 52%,rgba(27,40,56,.5) 100%),linear-gradient(180deg,rgba(27,40,56,.5) 0%,rgba(27,40,56,.15) 36%,rgba(15,21,28,.95) 100%)}
-.hero-inner{z-index:2;padding:62px 0 52px}
+.hero-inner{z-index:2;padding:56px 0 48px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:42px;align-items:center}
+.hero-copy{min-width:0}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;font-family:var(--font-mono);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ffb36b}
 .live-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:pulseDot 1.8s ease-in-out infinite}
 @keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
@@ -145,11 +147,37 @@ svg{display:block}
 .btn-hero.ghost{background:rgba(23,29,37,.62);color:#fff;border:1px solid rgba(255,255,255,.22);box-shadow:none}
 .btn-hero.ghost:hover{background:rgba(255,255,255,.12)}
 .btn-hero .ic{width:15px;height:15px}
-.hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.hero-stats .stat{display:flex;align-items:baseline;gap:8px;padding:8px 13px;border-radius:4px;background:rgba(14,20,27,.64);border:1px solid rgba(255,255,255,.08);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.hero-stats b{font-size:1.1rem;font-weight:800;color:#fff;line-height:1}
-.hero-stats span{font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#a9b6c2}
-@media (max-width:980px){.hero-inner{padding:44px 0 40px}.hero-collage{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hero-hot{position:relative;min-width:0;padding:14px;border-radius:18px;background:linear-gradient(180deg,rgba(27,40,56,.94) 0%,rgba(14,20,27,.97) 100%);border:1px solid rgba(255,179,107,.35);box-shadow:0 26px 54px -24px rgba(0,0,0,.92),inset 0 1px 0 rgba(255,255,255,.06);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.hero-hot::before{content:'';position:absolute;inset:-1px;z-index:0;border-radius:inherit;pointer-events:none;background:radial-gradient(480px 180px at 88% 0%,rgba(255,109,0,.22),transparent 70%)}
+.hero-hot > *{position:relative;z-index:1}
+.hot-media{position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:11px;background:radial-gradient(circle at 50% 35%,#24374d,#0d1620 78%)}
+.hot-media img{width:100%;height:100%;object-fit:cover;display:block}
+.hot-badge{position:absolute;left:10px;top:10px;display:inline-flex;align-items:center;padding:6px 9px;border-radius:4px;background:var(--green-bg);color:var(--green-text);font-size:.9rem;font-weight:800;line-height:1;box-shadow:0 4px 12px rgba(0,0,0,.5)}
+.hot-body{padding:13px 4px 2px}
+.hot-kicker{display:block;margin-bottom:4px;font-family:var(--font-mono);font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ffb36b}
+.hot-title{margin:0;font-size:clamp(1.2rem,2vw,1.55rem);line-height:1.15;font-weight:800;color:#fff}
+.hot-title a{color:inherit;text-decoration:none}
+.hot-title a:hover{color:var(--link)}
+.hot-meta{margin:6px 0 0;font-size:.8rem;font-weight:600;color:#ffcf9a}
+.hot-meta s{color:var(--muted);font-weight:500}
+.hot-why{margin:8px 0 0;font-size:.85rem;line-height:1.5;color:#b9c6d2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hot-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:13px}
+.btn-hot{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:9px 15px;border-radius:6px;font-size:.84rem;font-weight:800;text-decoration:none;white-space:nowrap;transition:filter .15s,transform .15s,background .15s}
+.btn-hot.primary{flex:1 1 auto;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#1a0d00;box-shadow:0 10px 22px -12px rgba(var(--accent-rgb),.8)}
+.btn-hot.primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-hot.ghost{background:rgba(103,193,245,.1);border:1px solid rgba(103,193,245,.28);color:var(--link)}
+.btn-hot.ghost:hover{background:rgba(103,193,245,.2);color:#fff}
+.signal-strip{background:rgba(14,20,27,.72);border-bottom:1px solid var(--line)}
+.signal-strip-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;padding:9px 0}
+.signal-total{display:inline-flex;align-items:baseline;gap:8px}
+.signal-total b{font-size:1.15rem;font-weight:800;color:#fff;line-height:1}
+.signal-total span{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ffb36b}
+.hero-stats{display:flex;flex-wrap:wrap;gap:8px}
+.hero-stats .stat{display:flex;align-items:baseline;gap:7px;padding:5px 11px;border-radius:4px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.hero-stats b{font-size:.98rem;font-weight:800;color:#fff;line-height:1}
+.hero-stats span{font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#a9b6c2}
+@media (max-width:980px){.hero-inner{padding:40px 0 36px}.hero-collage{grid-template-columns:repeat(3,minmax(0,1fr))}.hero-grid{grid-template-columns:1fr;gap:26px}.hero-hot{max-width:560px}}
+@media (max-width:560px){.signal-strip-inner{justify-content:flex-start}}
 
 /* ==========================================================================
    5. TICKER
@@ -459,15 +487,27 @@ main{display:block}
       <div class="hero-collage" id="hero-collage" aria-hidden="true"></div>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="container hero-inner">
-        <p class="hero-eyebrow"><span class="live-dot" aria-hidden="true"></span><span id="hero-updated">CHECKED EVERY 6 HOURS</span></p>
-        <h1 id="hero-title">Discounts &amp; Events</h1>
-        <p class="hero-sub">Live Steam discounts, Epic free games, and the movies, TV shows &amp; anime worth watching — checked against official sources and linked straight to the store.</p>
-        <div class="hero-actions">
-          <a class="btn-hero" href="#steam-deals">Browse today’s deals
-            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-          </a>
-          <a class="btn-hero ghost" href="#epic-deals">See Epic free games</a>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow"><span class="live-dot" aria-hidden="true"></span><span id="hero-updated">CHECKED EVERY 6 HOURS</span></p>
+            <h1 id="hero-title">Discounts &amp; Events</h1>
+            <p class="hero-sub">Live Steam discounts, Epic free games, and the movies, TV shows &amp; anime worth watching — checked against official sources and linked straight to the store.</p>
+            <div class="hero-actions">
+              <a class="btn-hero" href="#steam-deals">Browse today’s deals
+                <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+              </a>
+              <a class="btn-hero ghost" href="#epic-deals">See Epic free games</a>
+            </div>
+          </div>
+          <aside class="hero-hot" id="hero-hot" aria-label="Hottest game deal" hidden></aside>
         </div>
+      </div>
+    </section>
+
+    <!-- ============================== SIGNAL STRIP ============================== -->
+    <section class="signal-strip" id="signal-strip" aria-label="Signals tracked this refresh" hidden>
+      <div class="container signal-strip-inner">
+        <div class="signal-total"><b data-stat="total">0</b><span>Signals tracked</span></div>
         <div class="hero-stats" aria-label="Live counts">
           <div class="stat"><b data-stat="steam">0</b><span>Steam deals</span></div>
           <div class="stat"><b data-stat="free">0</b><span>Epic freebies</span></div>
@@ -619,6 +659,7 @@ main{display:block}
     </div>
     <div class="footer-side">
       <div class="trust-item"><span><b>Checked against official sources</b> every 6 hours — direct links only, no redirects.</span></div>
+      <div class="trust-item"><span><b>Human-approved picks:</b> no negative-review filler here — we only list deals on good games that pass human review, so every discount is worth your time.</span></div>
       <div class="trust-item"><span><b>Data:</b> <span id="footer-data">Loading live feed…</span></span></div>
       <div class="trust-item"><span><b>Independent:</b> no account needed, and no analytics or tracking pixels are configured by default.</span></div>
     </div>
@@ -955,6 +996,45 @@ let SUPPORT = null;
     } catch { return d.toUTCString(); }
   }
 
+  function discountValue(card) {
+    const m = /(\d+(?:\.\d+)?)/.exec(discountLabel(card) || '');
+    return m ? Number(m[1]) : 0;
+  }
+
+  function renderHotDeal() {
+    const box = $('#hero-hot');
+    if (!box) return;
+    const candidates = STATE.steam.filter(c => c.title && c.image);
+    if (!candidates.length) {
+      box.hidden = true;
+      box.innerHTML = '';
+      return;
+    }
+    const hot = candidates.slice().sort((a, b) => {
+      const scoreDiff = (b.score || 0) - (a.score || 0);
+      if (scoreDiff) return scoreDiff;
+      return discountValue(b) - discountValue(a);
+    })[0];
+    const disc = discountLabel(hot) || 'HOT DEAL';
+    const price = splitPrice(getFact(hot, 'price'));
+    const href = detailsHref(hot);
+    box.innerHTML = `<div class="hot-media">
+      <img src="${esc(hot.image)}" alt="${esc(hot.imageAlt || hot.title)}" loading="eager" decoding="async" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      <span class="hot-badge">${esc(disc)}</span>
+    </div>
+    <div class="hot-body">
+      <span class="hot-kicker">Hottest game deal</span>
+      <h2 class="hot-title"><a href="${esc(href)}">${esc(hot.title)}</a></h2>
+      <p class="hot-meta">${esc(hot.deadline || hot.source || 'Steam deal')}${price.now ? ` · ${esc(price.now)}` : ''}${price.was ? ` <s>${esc(price.was)}</s>` : ''}</p>
+      ${hot.why ? `<p class="hot-why">${esc(hot.why)}</p>` : ''}
+      <div class="hot-actions">
+        <a class="btn-hot primary" href="${esc(href)}">Why you should buy</a>
+        <a class="btn-hot ghost" href="#steam-deals">Hot Steam Deals</a>
+      </div>
+    </div>`;
+    box.hidden = false;
+  }
+
   function renderHero() {
     const collage = $('#hero-collage');
     if (collage) {
@@ -971,6 +1051,7 @@ let SUPPORT = null;
     if (upd) upd.textContent = checked ? `Checked against official sources · ${checked}` : 'Checked against official sources every 6 hours';
 
     const counts = {
+      total: SIGNALS.length,
       steam: STATE.steam.length,
       free: STATE.epic.length,
       streaming: STATE.movies.length + STATE.tv.length,
@@ -980,6 +1061,7 @@ let SUPPORT = null;
     };
     $$('[data-stat]').forEach(el => { el.textContent = String(counts[el.dataset.stat] ?? 0); });
     $$('[data-count]').forEach(el => { el.textContent = String(counts[el.dataset.count] ?? 0); });
+    renderHotDeal();
   }
 
   function renderTicker() {
@@ -1115,7 +1197,7 @@ let SUPPORT = null;
   }
 
   function showLoadedSections() {
-    ['#subnav', '#steam-deals', '#epic-deals', '#movies', '#tv-shows'].forEach(sel => {
+    ['#signal-strip', '#subnav', '#steam-deals', '#epic-deals', '#movies', '#tv-shows'].forEach(sel => {
       const el = $(sel);
       if (el) el.hidden = false;
     });
@@ -1126,7 +1208,7 @@ let SUPPORT = null;
   }
 
   function hideLoadedSections() {
-    ['#subnav', '#top-picks', '#steam-deals', '#epic-deals', '#movies', '#tv-shows', '#patch-notes', '#ticker', '#picks-grid', '#steam-grid', '#epic-grid', '#movies-grid', '#tv-grid', '#patch-grid'].forEach(sel => {
+    ['#signal-strip', '#subnav', '#top-picks', '#steam-deals', '#epic-deals', '#movies', '#tv-shows', '#patch-notes', '#ticker', '#picks-grid', '#steam-grid', '#epic-grid', '#movies-grid', '#tv-grid', '#patch-grid'].forEach(sel => {
       const el = $(sel);
       if (el) el.hidden = true;
     });
