@@ -1,62 +1,62 @@
 {
-  "updatedAt": "2026-12-17T12:39:42Z",
+  "updatedAt": "2026-12-17T18:33:37Z",
   "ticker": [
     {
       "tag": "EPIC",
       "tone": "free",
-      "text": "Skull and Bones Deluxe Edition is free on Epic until 11 AM ET today, keep forever"
-    },
-    {
-      "tag": "STEAM",
-      "tone": "steam",
-      "text": "Spyro Reignited Trilogy is 90% off at $3.99, but the flash deal ends at 1 PM ET"
-    },
-    {
-      "tag": "STEAM",
-      "tone": "steam",
-      "text": "Red Dead Redemption is 60% off at $19.99 until 1 PM ET"
-    },
-    {
-      "tag": "STEAM",
-      "tone": "steam",
-      "text": "ARMORED CORE VI FIRES OF RUBICON is 50% off at $29.99 until 1 PM ET"
-    },
-    {
-      "tag": "STEAM",
-      "tone": "steam",
-      "text": "Marathon is 50% off at $19.99 until 1 PM ET"
-    },
-    {
-      "tag": "STEAM",
-      "tone": "steam",
-      "text": "GTA V Enhanced is 50% off at $14.99 until 1 PM ET"
-    },
-    {
-      "tag": "STEAM",
-      "tone": "steam",
-      "text": "Resident Evil Requiem is 43% off at $39.89 until 1 PM ET"
+      "text": "My Time at Sandrock is free until Fri, Dec 18 at 11 AM ET, keep forever"
     },
     {
       "tag": "EPIC",
       "tone": "free",
-      "text": "Mystery Game 2 unlocks on Epic at 11 AM ET for 24 hours only"
+      "text": "Mystery Game 3 unlocks Fri, Dec 18 at 11 AM ET for 24 hours only"
+    },
+    {
+      "tag": "STEAM",
+      "tone": "steam",
+      "text": "Spyro Reignited Trilogy is 90% off at $3.99 through Jan 4"
+    },
+    {
+      "tag": "STEAM",
+      "tone": "steam",
+      "text": "ICARUS is 90% off at $3.74 through Jan 4"
+    },
+    {
+      "tag": "STEAM",
+      "tone": "steam",
+      "text": "Red Dead Redemption is 60% off at $19.99 through Jan 4"
+    },
+    {
+      "tag": "STEAM",
+      "tone": "steam",
+      "text": "ARMORED CORE VI is 50% off at $29.99 through Jan 4"
+    },
+    {
+      "tag": "STEAM",
+      "tone": "steam",
+      "text": "Grand Theft Auto V Enhanced is 50% off at $14.99 through Jan 4"
+    },
+    {
+      "tag": "PATCH",
+      "tone": "patch",
+      "text": "Counter-Strike 2 adds Champions Autograph Stickers to the Major Shop, patched Dec 16"
     }
   ],
   "affiliateDisclosure": "",
   "support": {},
   "signals": [
     {
-      "id": "epic-641526672f1141f68b0c0d2ae293e523",
+      "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
       "category": "free",
-      "title": "Skull and Bones Deluxe Edition",
+      "title": "My Time at Sandrock",
       "source": "Epic Games Store",
       "eyebrow": "Free now · keep forever",
-      "deadline": "Ends today · 11 AM ET",
+      "deadline": "Ends tomorrow · 11 AM ET",
       "badge": "FREE NOW",
       "badgeTone": "lime",
-      "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
-      "imageAlt": "Key art for Skull and Bones Deluxe Edition",
-      "why": "Epic is giving away Skull and Bones Deluxe Edition free on PC. Claim it before 11 AM ET today and it stays in your library for good.",
+      "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+      "imageAlt": "Key art for My Time at Sandrock",
+      "why": "Epic is giving away My Time at Sandrock for free, and you keep it forever. Claim it before Fri, Dec 18 at 11 AM ET.",
       "facts": [
         [
           "Price",
@@ -64,46 +64,46 @@
         ],
         [
           "Claim by",
-          "Thu, Dec 17 · 11 AM ET"
+          "Fri, Dec 18 · 11 AM ET"
         ],
         [
           "Where",
           "Epic Games Store · PC"
         ]
       ],
-      "link": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+      "link": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
       "linkLabel": "Claim on Epic",
       "score": 94,
-      "date": "2026-12-10T16:00:00Z",
-      "expires": "2026-12-17T16:00:00Z",
-      "tags": "skull and bones deluxe edition epic free giveaway keep forever ",
+      "date": "2026-12-17T16:00:00Z",
+      "expires": "2026-12-18T16:00:00Z",
+      "tags": "my time at sandrock epic free giveaway keep forever ",
       "pitch": {
-        "hook": "Epic is giving away Skull and Bones Deluxe Edition, but only until 11 AM ET today.",
-        "context": "The Deluxe Edition of Skull and Bones is free on the Epic Games Store for PC players right now.",
-        "payoff": "Claim it once before the 11 AM ET cutoff and the game is yours to keep forever. After that, the window closes and you pay.",
-        "cta": "Open Epic and claim Skull and Bones Deluxe Edition before 11 AM ET.",
+        "hook": "Epic is giving away My Time at Sandrock, and you keep it forever.",
+        "context": "My Time at Sandrock is free on the Epic Games Store for PC right now. Claim it once and it stays in your library permanently.",
+        "payoff": "The giveaway ends Fri, Dec 18 at 11 AM ET. After that the price goes back up, so grab it while it costs nothing.",
+        "cta": "Claim it on Epic before Friday at 11 AM ET.",
         "altHooks": [
-          "Skull and Bones Deluxe Edition is free on Epic, but the clock runs out at 11 AM ET.",
-          "You have until 11 AM ET today to grab Skull and Bones Deluxe Edition for nothing."
+          "Free on Epic: My Time at Sandrock, and it is yours to keep.",
+          "You have until Friday morning to claim My Time at Sandrock for free."
         ],
         "altCtas": [
-          "Head to the Epic Games Store and claim your copy now.",
-          "Claim it on Epic before the 11 AM ET deadline passes."
+          "Open the Epic Games Store and claim your copy now.",
+          "Grab it free on Epic and keep it forever."
         ]
       }
     },
     {
-      "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
+      "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2",
       "category": "free",
-      "title": "Mystery Game 2 — Holiday Sale 2026",
+      "title": "Mystery Game 3 — Holiday Sale 2026",
       "source": "Epic Games Store",
       "eyebrow": "Next up · mystery drop",
-      "deadline": "Starts today · 11 AM ET",
+      "deadline": "Starts tomorrow · 11 AM ET",
       "badge": "NEXT UP",
       "badgeTone": "amber",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
       "imageAlt": "Epic Games Store mystery giveaway teaser art",
-      "why": "Epic's next free game is still a mystery and unlocks at 11 AM ET today. The window is 24 hours only, so check back fast.",
+      "why": "Epic's next free game is still a mystery. It unlocks Fri, Dec 18 at 11 AM ET and stays free for 24 hours only.",
       "facts": [
         [
           "Price",
@@ -111,7 +111,7 @@
         ],
         [
           "Unlocks",
-          "Thu, Dec 17 · 11 AM ET"
+          "Fri, Dec 18 · 11 AM ET"
         ],
         [
           "Window",
@@ -121,21 +121,21 @@
       "link": "https://store.epicgames.com/en-US/free-games",
       "linkLabel": "Open Epic free games",
       "score": 88,
-      "date": "2026-12-17T16:00:00Z",
-      "expires": "2026-12-17T16:00:00Z",
-      "tags": "mystery game 2 — holiday sale 2026 epic free giveaway next up ",
+      "date": "2026-12-18T16:00:00Z",
+      "expires": "2026-12-18T16:00:00Z",
+      "tags": "mystery game 3 — holiday sale 2026 epic free giveaway next up ",
       "pitch": {
-        "hook": "Epic's next free game is a mystery, and it unlocks at 11 AM ET today.",
-        "context": "The title stays secret until the giveaway goes live on the Epic Games Store. Nobody knows what it is yet.",
-        "payoff": "It unlocks at 11 AM ET and the window is 24 hours only. Miss it and the mystery stays a mystery for you.",
-        "cta": "Open Epic's free games page at 11 AM ET and see what drops.",
+        "hook": "Epic's next free game is a mystery, and it unlocks tomorrow morning.",
+        "context": "Epic Games Store is keeping the title secret until the giveaway goes live. It is the third mystery drop of the Holiday Sale 2026.",
+        "payoff": "It unlocks Fri, Dec 18 at 11 AM ET and the window is 24 hours only. Miss it and you miss the freebie entirely.",
+        "cta": "Set a reminder for Fri, Dec 18 at 11 AM ET.",
         "altHooks": [
-          "A mystery game is free on Epic at 11 AM ET, and the title is still secret.",
-          "Epic is dropping a mystery free game today at 11 AM ET for 24 hours only."
+          "Mystery Game 3 lands on Epic tomorrow at 11 AM ET.",
+          "Another mystery freebie is coming to Epic, but only for 24 hours."
         ],
         "altCtas": [
-          "Set a reminder for 11 AM ET and check Epic's free games page.",
-          "Keep Epic's free games page open and grab it when it unlocks."
+          "Open Epic free games tomorrow at 11 AM ET to see the title.",
+          "Check the Epic free games page when it unlocks tomorrow."
         ]
       }
     },
@@ -144,13 +144,13 @@
       "category": "steam",
       "title": "Spyro Reignited Trilogy",
       "source": "Steam",
-      "eyebrow": "Flash deal · ends soon",
-      "deadline": "Ends today · 1 PM ET",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends Jan 4",
       "badge": "−90%",
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
       "imageAlt": "Spyro Reignited Trilogy Steam header art",
-      "why": "Spyro Reignited Trilogy is 90% off at $3.99 on Steam, down from $39.99. The flash deal ends at 1 PM ET today, so act fast.",
+      "why": "Spyro Reignited Trilogy is 90% off at $3.99, down from $39.99. The sale ends Jan 4, so act before then.",
       "facts": [
         [
           "Price",
@@ -162,27 +162,74 @@
         ],
         [
           "Ends",
-          "today · 1 PM ET"
+          "Jan 4"
         ]
       ],
       "link": "https://store.steampowered.com/app/996580/",
       "linkLabel": "Open on Steam",
       "score": 97,
-      "date": "2026-12-17T12:39:42Z",
-      "expires": "2026-12-17T18:00:00Z",
+      "date": "2026-12-17T18:33:37Z",
+      "expires": "2027-01-04T18:00:00Z",
       "tags": "spyro reignited trilogy steam deal discount action adventure same sick burns, same smoldering attitude, now all scaled up in stunning hd, spyro is back in the spyro™ reignited trilogy! rekindle the fire with remastered versions of the original three games, spyro™ the dragon, spyro™ 2: ripto's rage! and spyro™: year of…",
       "pitch": {
-        "hook": "Spyro Reignited Trilogy is 90% off on Steam, but the deal dies at 1 PM ET.",
-        "context": "The bundle packs remastered versions of the original three Spyro games in HD, including Spyro the Dragon and Ripto's Rage.",
-        "payoff": "You pay $3.99 instead of $39.99, a 90% cut. That price only lasts until 1 PM ET today, so don't sit on it.",
-        "cta": "Open Steam and grab Spyro Reignited Trilogy before 1 PM ET.",
+        "hook": "Spyro Reignited Trilogy is 90% off on Steam right now.",
+        "context": "The bundle includes remastered versions of the original three Spyro games: Spyro the Dragon, Ripto's Rage, and Year of the Dragon, all in HD.",
+        "payoff": "It is $3.99, down from $39.99, which is 90% off. The sale ends Jan 4, so there is still time to grab it.",
+        "cta": "Open Steam and add Spyro to your cart before Jan 4.",
         "altHooks": [
-          "Three remastered Spyro games for $3.99 on Steam, ending at 1 PM ET.",
-          "Spyro Reignited Trilogy is down to $3.99, a 90% cut that ends at 1 PM ET."
+          "Three remastered Spyro games for $3.99 on Steam.",
+          "Spyro's remastered trilogy is down to $3.99 on Steam."
         ],
         "altCtas": [
-          "Head to Steam and buy it before the 1 PM ET cutoff.",
-          "Grab the trilogy on Steam now while it is still $3.99."
+          "Grab the Spyro trilogy on Steam before the sale ends Jan 4.",
+          "Check the Steam page and pick it up for $3.99."
+        ]
+      }
+    },
+    {
+      "id": "steam-1149460",
+      "category": "steam",
+      "title": "ICARUS",
+      "source": "Steam",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends Jan 4",
+      "badge": "−90%",
+      "badgeTone": "pink",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+      "imageAlt": "ICARUS Steam header art",
+      "why": "ICARUS is 90% off at $3.74, down from $37.49. The sale ends Jan 4, so it is a cheap way into a survival game.",
+      "facts": [
+        [
+          "Price",
+          "$3.74 · was $37.49"
+        ],
+        [
+          "Discount",
+          "90% off"
+        ],
+        [
+          "Ends",
+          "Jan 4"
+        ]
+      ],
+      "link": "https://store.steampowered.com/app/1149460/",
+      "linkLabel": "Open on Steam",
+      "score": 97,
+      "date": "2026-12-17T18:33:37Z",
+      "expires": "2027-01-04T18:00:00Z",
+      "tags": "icarus steam deal discount action adventure simulation icarus is a solo or multiplayer pve survival game. explore a savage wilderness in the aftermath of terraforming gone wrong. complete narrative quests as either open world operations or individual missions. explore, build, craft and hunt while seeking your…",
+      "pitch": {
+        "hook": "ICARUS is 90% off on Steam, down to $3.74.",
+        "context": "ICARUS is a solo or multiplayer PvE survival game. You explore a savage wilderness after terraforming went wrong, building, crafting, and hunting.",
+        "payoff": "It is $3.74, down from $37.49, which is 90% off. The sale ends Jan 4, so the discount will not last long.",
+        "cta": "Open Steam and grab ICARUS before Jan 4.",
+        "altHooks": [
+          "ICARUS is down to $3.74 on Steam, 90% off.",
+          "A 90% discount drops ICARUS to $3.74 on Steam."
+        ],
+        "altCtas": [
+          "Check the Steam page and pick up ICARUS for $3.74.",
+          "Add ICARUS to your Steam library before the sale ends."
         ]
       }
     },
@@ -191,13 +238,13 @@
       "category": "steam",
       "title": "Red Dead Redemption",
       "source": "Steam",
-      "eyebrow": "Flash deal · ends soon",
-      "deadline": "Ends today · 1 PM ET",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends Jan 4",
       "badge": "−60%",
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
       "imageAlt": "Red Dead Redemption Steam header art",
-      "why": "Red Dead Redemption is 60% off at $19.99 on Steam, down from $49.99. The flash deal ends at 1 PM ET today.",
+      "why": "Red Dead Redemption is 60% off at $19.99, down from $49.99. This is the PC debut of the predecessor to Red Dead Redemption 2, and the sale ends Jan 4.",
       "facts": [
         [
           "Price",
@@ -209,27 +256,27 @@
         ],
         [
           "Ends",
-          "today · 1 PM ET"
+          "Jan 4"
         ]
       ],
       "link": "https://store.steampowered.com/app/2668510/",
       "linkLabel": "Open on Steam",
       "score": 97,
-      "date": "2026-12-17T12:39:42Z",
-      "expires": "2026-12-17T18:00:00Z",
+      "date": "2026-12-17T18:33:37Z",
+      "expires": "2027-01-04T18:00:00Z",
       "tags": "red dead redemption steam deal discount action experience the story of former outlaw john marston as he tracks down the last remaining members of the notorious van der linde gang in the pc debut of the critically acclaimed predecessor to red dead redemption 2.",
       "pitch": {
-        "hook": "Red Dead Redemption is 60% off on Steam, ending at 1 PM ET today.",
-        "context": "This is the PC debut of the predecessor to Red Dead Redemption 2, following former outlaw John Marston as he hunts the Van der Linde Gang.",
-        "payoff": "It drops to $19.99 from $49.99, a 60% cut. That price ends at 1 PM ET today, so the window is short.",
-        "cta": "Open Steam and pick up Red Dead Redemption before 1 PM ET.",
+        "hook": "Red Dead Redemption is 60% off on Steam at $19.99.",
+        "context": "This is the PC debut of the predecessor to Red Dead Redemption 2. You play former outlaw John Marston tracking down the Van der Linde Gang.",
+        "payoff": "It is $19.99, down from $49.99, which is 60% off. The sale ends Jan 4, so the window is closing.",
+        "cta": "Open Steam and grab Red Dead Redemption before Jan 4.",
         "altHooks": [
-          "The original Red Dead Redemption is $19.99 on Steam until 1 PM ET.",
-          "Red Dead Redemption on PC is 60% off, but only until 1 PM ET today."
+          "Red Dead Redemption is $19.99 on Steam, 60% off.",
+          "The PC version of Red Dead Redemption is 60% off right now."
         ],
         "altCtas": [
-          "Buy it on Steam now before the 1 PM ET deadline.",
-          "Head to Steam and lock in the $19.99 price today."
+          "Check the Steam page and pick it up for $19.99.",
+          "Add Red Dead Redemption to your cart before Jan 4."
         ]
       }
     },
@@ -238,13 +285,13 @@
       "category": "steam",
       "title": "ARMORED CORE VI FIRES OF RUBICON",
       "source": "Steam",
-      "eyebrow": "Flash deal · ends soon",
-      "deadline": "Ends today · 1 PM ET",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends Jan 4",
       "badge": "−50%",
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
       "imageAlt": "ARMORED CORE VI FIRES OF RUBICON Steam header art",
-      "why": "ARMORED CORE VI FIRES OF RUBICON is 50% off at $29.99 on Steam, down from $59.99. The flash deal ends at 1 PM ET today.",
+      "why": "ARMORED CORE VI FIRES OF RUBICON is 50% off at $29.99, down from $59.99. The sale ends Jan 4.",
       "facts": [
         [
           "Price",
@@ -256,27 +303,27 @@
         ],
         [
           "Ends",
-          "today · 1 PM ET"
+          "Jan 4"
         ]
       ],
       "link": "https://store.steampowered.com/app/1888160/",
       "linkLabel": "Open on Steam",
-      "score": 97,
-      "date": "2026-12-17T12:39:42Z",
-      "expires": "2026-12-17T18:00:00Z",
+      "score": 94,
+      "date": "2026-12-17T18:33:37Z",
+      "expires": "2027-01-04T18:00:00Z",
       "tags": "armored core vi fires of rubicon steam deal discount action a new action game based on the concept of the armored core series that uses the knowledge gained from fromsoftware's recent action game development.",
       "pitch": {
-        "hook": "ARMORED CORE VI FIRES OF RUBICON is half off on Steam until 1 PM ET.",
-        "context": "It is a new action game built on the ARMORED CORE series concept, using what FromSoftware learned from its recent action games.",
-        "payoff": "The price is $29.99 instead of $59.99, a 50% cut. That deal ends at 1 PM ET today, so decide before then.",
-        "cta": "Open Steam and grab ARMORED CORE VI before 1 PM ET.",
+        "hook": "ARMORED CORE VI FIRES OF RUBICON is 50% off on Steam.",
+        "context": "It is a new action game built on the ARMORED CORE series, using what FromSoftware learned from its recent action games.",
+        "payoff": "It is $29.99, down from $59.99, which is 50% off. The sale ends Jan 4, so the discount is still live for now.",
+        "cta": "Open Steam and add ARMORED CORE VI before Jan 4.",
         "altHooks": [
-          "FromSoftware's ARMORED CORE VI is $29.99 on Steam, ending at 1 PM ET.",
-          "ARMORED CORE VI FIRES OF RUBICON is 50% off, but the clock stops at 1 PM ET."
+          "ARMORED CORE VI is down to $29.99 on Steam.",
+          "Half off: ARMORED CORE VI FIRES OF RUBICON on Steam."
         ],
         "altCtas": [
-          "Head to Steam and buy it before the 1 PM ET cutoff.",
-          "Grab the 50% discount on Steam while it lasts today."
+          "Check the Steam page and grab it for $29.99.",
+          "Pick up ARMORED CORE VI on Steam before the sale ends."
         ]
       }
     },
@@ -285,13 +332,13 @@
       "category": "steam",
       "title": "Marathon",
       "source": "Steam",
-      "eyebrow": "Flash deal · ends soon",
-      "deadline": "Ends today · 1 PM ET",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends Jan 4",
       "badge": "−50%",
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
       "imageAlt": "Marathon Steam header art",
-      "why": "Marathon is 50% off at $19.99 on Steam, down from $39.99. The flash deal ends at 1 PM ET today.",
+      "why": "Marathon is 50% off at $19.99, down from $39.99. Bungie's multiplayer sci-fi shooter sale ends Jan 4.",
       "facts": [
         [
           "Price",
@@ -303,27 +350,27 @@
         ],
         [
           "Ends",
-          "today · 1 PM ET"
+          "Jan 4"
         ]
       ],
       "link": "https://store.steampowered.com/app/3065800/",
       "linkLabel": "Open on Steam",
-      "score": 97,
-      "date": "2026-12-17T12:39:42Z",
-      "expires": "2026-12-17T18:00:00Z",
+      "score": 94,
+      "date": "2026-12-17T18:33:37Z",
+      "expires": "2027-01-04T18:00:00Z",
       "tags": "marathon steam deal discount action a world beyond life and self. download your consciousness into a bio-cybernetic shell in bungie’s multiplayer sci-fi shooter. fight, explore and face the horrors of tau ceti iv, with a crew or solo. every run is a chance to go further than your last body did.",
       "pitch": {
-        "hook": "Bungie's Marathon is 50% off on Steam, but only until 1 PM ET today.",
-        "context": "It is Bungie's multiplayer sci-fi shooter where you download your consciousness into a bio-cybernetic shell and fight on Tau Ceti IV.",
-        "payoff": "The price drops to $19.99 from $39.99, a 50% cut. Every run is a chance to go further, and that price ends at 1 PM ET.",
-        "cta": "Open Steam and pick up Marathon before 1 PM ET today.",
+        "hook": "Marathon is 50% off on Steam at $19.99.",
+        "context": "Marathon is Bungie's multiplayer sci-fi shooter. You download your consciousness into a bio-cybernetic shell and fight on Tau Ceti IV, solo or with a crew.",
+        "payoff": "It is $19.99, down from $39.99, which is 50% off. The sale ends Jan 4, so there is still time to jump in.",
+        "cta": "Open Steam and add Marathon to your cart before Jan 4.",
         "altHooks": [
-          "Marathon is $19.99 on Steam right now, a 50% cut ending at 1 PM ET.",
-          "Bungie's sci-fi shooter Marathon is half off until 1 PM ET today."
+          "Bungie's Marathon is half off on Steam at $19.99.",
+          "Marathon drops to $19.99 on Steam, 50% off."
         ],
         "altCtas": [
-          "Head to Steam and buy Marathon before the 1 PM ET deadline.",
-          "Grab the 50% discount on Steam now while it is live."
+          "Check the Steam page and grab Marathon for $19.99.",
+          "Pick up Marathon on Steam before the sale ends Jan 4."
         ]
       }
     },
@@ -332,13 +379,13 @@
       "category": "steam",
       "title": "Grand Theft Auto V Enhanced",
       "source": "Steam",
-      "eyebrow": "Flash deal · ends soon",
-      "deadline": "Ends today · 1 PM ET",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends Jan 4",
       "badge": "−50%",
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
       "imageAlt": "Grand Theft Auto V Enhanced Steam header art",
-      "why": "Grand Theft Auto V Enhanced is 50% off at $14.99 on Steam, down from $29.99. The flash deal ends at 1 PM ET today.",
+      "why": "Grand Theft Auto V Enhanced is 50% off at $14.99, down from $29.99. The sale ends Jan 4.",
       "facts": [
         [
           "Price",
@@ -350,74 +397,27 @@
         ],
         [
           "Ends",
-          "today · 1 PM ET"
+          "Jan 4"
         ]
       ],
       "link": "https://store.steampowered.com/app/3240220/",
       "linkLabel": "Open on Steam",
-      "score": 97,
-      "date": "2026-12-17T12:39:42Z",
-      "expires": "2026-12-17T18:00:00Z",
+      "score": 92,
+      "date": "2026-12-17T18:33:37Z",
+      "expires": "2027-01-04T18:00:00Z",
       "tags": "grand theft auto v enhanced steam deal discount action adventure racing experience entertainment blockbusters grand theft auto v and grand theft auto online — now upgraded for a new generation with stunning visuals, faster loading, 3d audio, and more, plus exclusive content for gta online players.",
       "pitch": {
-        "hook": "GTA V Enhanced is 50% off on Steam, ending at 1 PM ET today.",
-        "context": "It bundles Grand Theft Auto V and Grand Theft Auto Online, upgraded with stunning visuals, faster loading, 3D audio, and exclusive GTA Online content.",
-        "payoff": "You pay $14.99 instead of $29.99, a 50% cut. That price ends at 1 PM ET today, so the window is closing fast.",
-        "cta": "Open Steam and grab GTA V Enhanced before 1 PM ET.",
+        "hook": "Grand Theft Auto V Enhanced is 50% off on Steam at $14.99.",
+        "context": "This version includes Grand Theft Auto V and Grand Theft Auto Online, upgraded with stunning visuals, faster loading, 3D audio, and exclusive GTA Online content.",
+        "payoff": "It is $14.99, down from $29.99, which is 50% off. The sale ends Jan 4, so the price goes back up after that.",
+        "cta": "Open Steam and grab GTA V Enhanced before Jan 4.",
         "altHooks": [
-          "GTA V Enhanced is $14.99 on Steam until 1 PM ET today.",
-          "Grand Theft Auto V Enhanced is half off, but only until 1 PM ET."
+          "GTA V Enhanced is down to $14.99 on Steam.",
+          "Half off: Grand Theft Auto V Enhanced on Steam for $14.99."
         ],
         "altCtas": [
-          "Head to Steam and buy it before the 1 PM ET cutoff.",
-          "Lock in the $14.99 price on Steam while it lasts today."
-        ]
-      }
-    },
-    {
-      "id": "steam-3764200",
-      "category": "steam",
-      "title": "Resident Evil Requiem",
-      "source": "Steam",
-      "eyebrow": "Flash deal · ends soon",
-      "deadline": "Ends today · 1 PM ET",
-      "badge": "−43%",
-      "badgeTone": "pink",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-      "imageAlt": "Resident Evil Requiem Steam header art",
-      "why": "Resident Evil Requiem is 43% off at $39.89 on Steam, down from $69.99. The flash deal ends at 1 PM ET today.",
-      "facts": [
-        [
-          "Price",
-          "$39.89 · was $69.99"
-        ],
-        [
-          "Discount",
-          "43% off"
-        ],
-        [
-          "Ends",
-          "today · 1 PM ET"
-        ]
-      ],
-      "link": "https://store.steampowered.com/app/3764200/",
-      "linkLabel": "Open on Steam",
-      "score": 97,
-      "date": "2026-12-17T12:39:42Z",
-      "expires": "2026-12-17T18:00:00Z",
-      "tags": "resident evil requiem steam deal discount action adventure requiem for the dead. nightmare for the living. prepare to escape death in a heart-stopping experience that will chill you to your core.",
-      "pitch": {
-        "hook": "Resident Evil Requiem is 43% off on Steam, ending at 1 PM ET today.",
-        "context": "It is a heart-stopping action and adventure experience that promises to chill you to your core. Requiem for the dead, nightmare for the living.",
-        "payoff": "The price is $39.89 instead of $69.99, a 43% cut. That deal ends at 1 PM ET today, so decide before the clock runs out.",
-        "cta": "Open Steam and pick up Resident Evil Requiem before 1 PM ET.",
-        "altHooks": [
-          "Resident Evil Requiem is $39.89 on Steam, but only until 1 PM ET.",
-          "Resident Evil Requiem is 43% off, and the deal ends at 1 PM ET today."
-        ],
-        "altCtas": [
-          "Head to Steam and buy it before the 1 PM ET deadline.",
-          "Grab the 43% discount on Steam now while it is live."
+          "Check the Steam page and pick it up for $14.99.",
+          "Add GTA V Enhanced to your library before the sale ends."
         ]
       }
     },
@@ -433,7 +433,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609333.jpg",
       "imageLayout": "poster",
       "imageAlt": "Ted: The Animated Series poster",
-      "why": "Ted: The Animated Series Season 1 premieres on Peacock today with 8 episodes. It is a sequel to the Ted and Ted 2 films.",
+      "why": "Ted: The Animated Series Season 1 premieres on Peacock today with 8 episodes. It picks up twelve years after the last movie.",
       "facts": [
         [
           "Date",
@@ -455,17 +455,17 @@
       "expires": null,
       "tags": "ted: the animated series peacock streaming upcoming premiere comedy fantasy ted: the animated series is a sequel to the ted and ted 2 films. picking up twelve years after the conclusion of the last movie, john and his thunder-buddy ted are neighbors, both with families of their own and dead-end jobs. the series follows these two lovable stoners as they enable each other's b",
       "pitch": {
-        "hook": "Ted: The Animated Series premieres on Peacock today with 8 episodes.",
-        "context": "It is a sequel to the Ted and Ted 2 films, set twelve years later, with John and Ted as neighbors, both with families and dead-end jobs.",
-        "payoff": "The full first season of 8 episodes streams today on Peacock. It follows the two lovable stoners enabling each other's bad ideas about marriage and parenting.",
-        "cta": "Open Peacock today and start Ted: The Animated Series.",
+        "hook": "Ted: The Animated Series premieres on Peacock today.",
+        "context": "It is a sequel to the Ted and Ted 2 films. Twelve years later, John and Ted are neighbors with families and dead-end jobs, enabling each other's bad ideas.",
+        "payoff": "Season 1 premieres today on Peacock with 8 episodes. If you liked the movies, this picks up the same thunder-buddy dynamic.",
+        "cta": "Open Peacock and start watching Ted: The Animated Series today.",
         "altHooks": [
-          "Ted is back as an animated series, and Season 1 hits Peacock today.",
-          "Season 1 of Ted: The Animated Series lands on Peacock today with 8 episodes."
+          "Ted is back as an animated series, premiering today on Peacock.",
+          "Ted: The Animated Series starts today on Peacock with 8 episodes."
         ],
         "altCtas": [
-          "Head to Peacock and stream the Season 1 premiere now.",
-          "Check Peacock today for all 8 episodes of Season 1."
+          "Check Peacock today for the Season 1 premiere.",
+          "Stream Ted: The Animated Series on Peacock now."
         ]
       }
     },
@@ -481,7 +481,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283968.jpg",
       "imageLayout": "poster",
       "imageAlt": "Spidey and His Amazing Friends poster",
-      "why": "Spidey and His Amazing Friends Season 5 continues on Disney+ tomorrow with S5E23–E24. It is a kids' action and adventure series.",
+      "why": "Spidey and His Amazing Friends Season 5 continues on Disney+ tomorrow with episodes 23 and 24. It is a kids' action-adventure series about teamwork.",
       "facts": [
         [
           "Date",
@@ -503,17 +503,17 @@
       "expires": null,
       "tags": "spidey and his amazing friends disney+ streaming upcoming new episode action adventure children our favorite neighborhood web-slinger is used to working solo, but now peter parker must discover what it takes to become a truly amazing super hero: being a spider friend who works well with others. together with his friends miles morales and gwen aka ghost-spider, they will team up with heroes suc",
       "pitch": {
-        "hook": "Spidey and His Amazing Friends returns to Disney+ tomorrow with two new episodes.",
-        "context": "Peter Parker teams with Miles Morales and Gwen, also known as Ghost-Spider, plus heroes like Hulk, Black Panther, and Ms. Marvel.",
-        "payoff": "S5E23 and S5E24 stream tomorrow on Disney+. It is a kids' action and adventure show about teamwork being the best way to save the day.",
-        "cta": "Open Disney+ tomorrow and queue up the new Spidey episodes.",
+        "hook": "Spidey and His Amazing Friends returns to Disney+ tomorrow.",
+        "context": "Season 5 continues with episodes 23 and 24. Peter Parker teams up with Miles Morales and Gwen, plus heroes like Hulk and Black Panther.",
+        "payoff": "The new episodes stream tomorrow on Disney+. It is a kids' action-adventure show built around teamwork, so it is an easy watch for families.",
+        "cta": "Open Disney+ tomorrow for the new Spidey episodes.",
         "altHooks": [
-          "Two new Spidey and His Amazing Friends episodes hit Disney+ tomorrow.",
-          "Season 5 of Spidey and His Amazing Friends continues tomorrow on Disney+."
+          "New Spidey and His Amazing Friends episodes land tomorrow on Disney+.",
+          "Spidey and His Amazing Friends Season 5 continues tomorrow on Disney+."
         ],
         "altCtas": [
-          "Head to Disney+ tomorrow for S5E23 and S5E24.",
-          "Set a reminder to stream the new episodes on Disney+ tomorrow."
+          "Check Disney+ tomorrow for episodes 23 and 24.",
+          "Stream the new episodes on Disney+ tomorrow."
         ]
       }
     },
@@ -529,7 +529,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
       "imageLayout": "poster",
       "imageAlt": "Only Murders in the Building poster",
-      "why": "Only Murders in the Building S6E5 streams on Hulu Tuesday, Dec 22. The comedy, crime, and mystery series follows three New Yorkers solving murders in their building.",
+      "why": "Only Murders in the Building S6E5 streams on Hulu Tue, Dec 22. The comedy-crime-mystery series follows three New Yorkers solving murders in their building.",
       "facts": [
         [
           "Date",
@@ -551,17 +551,17 @@
       "expires": null,
       "tags": "only murders in the building hulu streaming upcoming new episode comedy crime mystery only murders in the building follows three new yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
       "pitch": {
-        "hook": "Only Murders in the Building returns with S6E5 on Hulu Tuesday, Dec 22.",
-        "context": "The comedy, crime, and mystery series follows three New Yorkers with a mutual interest in solving true crime, limited to murders in their building.",
-        "payoff": "S6E5 streams Tuesday, Dec 22 on Hulu. It is the next episode in the series about amateur sleuthing that stays inside their own building.",
-        "cta": "Open Hulu on Tuesday, Dec 22 for the new episode.",
+        "hook": "Only Murders in the Building returns with S6E5 on Hulu.",
+        "context": "The comedy-crime-mystery series follows three New Yorkers who share an interest in solving true crime, but only for murders in their own building.",
+        "payoff": "Episode 5 of Season 6 streams Tue, Dec 22 on Hulu. If you are following the season, this is the next episode to catch.",
+        "cta": "Open Hulu on Tue, Dec 22 for S6E5.",
         "altHooks": [
-          "Only Murders in the Building S6E5 hits Hulu on Tuesday, Dec 22.",
-          "The amateur sleuths are back: S6E5 streams on Hulu Tuesday, Dec 22."
+          "Only Murders in the Building S6E5 lands on Hulu Tue, Dec 22.",
+          "New Only Murders in the Building episode streams Tue, Dec 22 on Hulu."
         ],
         "altCtas": [
-          "Head to Hulu on Dec 22 and stream S6E5.",
-          "Mark Tuesday, Dec 22 and catch the new episode on Hulu."
+          "Check Hulu on Tuesday for the new episode.",
+          "Stream S6E5 on Hulu when it drops Dec 22."
         ]
       }
     },
@@ -577,7 +577,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
       "imageLayout": "poster",
       "imageAlt": "The Boulet Brothers' Dragula poster",
-      "why": "The Boulet Brothers' Dragula S7E9 streams on Shudder Tuesday, Dec 22. The drag competition pushes the envelope with themes like Zombie and challenges like being buried alive.",
+      "why": "The Boulet Brothers' Dragula S7E9 streams on Shudder Tue, Dec 22. The drag competition pushes the envelope with themes like Zombie and challenges like being buried alive.",
       "facts": [
         [
           "Date",
@@ -599,17 +599,17 @@
       "expires": null,
       "tags": "the boulet brothers' dragula shudder streaming upcoming new episode  the boulet brothers host a competition of drag performers who don't just push the envelope - they chew it up and spit it out. with themes like zombie and challenges like being buried alive, this ain't your momma's drag competition.",
       "pitch": {
-        "hook": "The Boulet Brothers' Dragula S7E9 hits Shudder on Tuesday, Dec 22.",
-        "context": "The Boulet Brothers host a drag competition that pushes the envelope with themes like Zombie and challenges like being buried alive.",
-        "payoff": "S7E9 streams Tuesday, Dec 22 on Shudder. This is not your momma's drag competition, and the next episode is the one to catch.",
-        "cta": "Open Shudder on Tuesday, Dec 22 and stream S7E9.",
+        "hook": "The Boulet Brothers' Dragula returns with S7E9 on Shudder.",
+        "context": "The Boulet Brothers host a drag competition that pushes the envelope. Themes like Zombie and challenges like being buried alive set it apart from typical drag shows.",
+        "payoff": "Episode 9 of Season 7 streams Tue, Dec 22 on Shudder. If you are following the season, this is the next episode to watch.",
+        "cta": "Open Shudder on Tue, Dec 22 for S7E9.",
         "altHooks": [
-          "Dragula S7E9 lands on Shudder Tuesday, Dec 22, and it is not for everyone.",
-          "The Boulet Brothers' Dragula continues on Shudder with S7E9 on Dec 22."
+          "Dragula S7E9 streams on Shudder Tue, Dec 22.",
+          "The Boulet Brothers' Dragula continues with S7E9 on Shudder."
         ],
         "altCtas": [
-          "Head to Shudder on Dec 22 and watch the new episode.",
-          "Mark Tuesday, Dec 22 and stream S7E9 on Shudder."
+          "Check Shudder on Tuesday for the new episode.",
+          "Stream S7E9 on Shudder when it drops Dec 22."
         ]
       }
     },
@@ -625,7 +625,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/600x900bb.jpg",
       "imageLayout": "poster",
       "imageAlt": "I Play Rocky movie poster",
-      "why": "I Play Rocky is the #1 movie on Apple TV's top movies chart. It is $24.99 to rent or buy digitally.",
+      "why": "I Play Rocky is the #1 movie on Apple TV's top movies chart. It is $24.99 to rent or buy digitally, and tells how Sylvester Stallone bet on himself to play Rocky.",
       "facts": [
         [
           "Chart",
@@ -648,16 +648,16 @@
       "tags": "i play rocky apple tv movie streaming trending top chart the electrifying true story of how sylvester stallone bet everything on himself to play the lead role in rocky against seemingly impossible odds.",
       "pitch": {
         "hook": "I Play Rocky is the number one movie on Apple TV right now.",
-        "context": "It tells the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.",
-        "payoff": "It is $24.99 to rent or buy digitally on Apple TV. It sits at number one on the top movies chart, so it is the pick of the moment.",
+        "context": "It tells the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky, against seemingly impossible odds.",
+        "payoff": "It is $24.99 to rent or buy digitally on Apple TV. It is sitting at number one on the top movies chart, so it is getting attention.",
         "cta": "Open Apple TV and rent or buy I Play Rocky for $24.99.",
         "altHooks": [
-          "The true story of how Stallone bet everything on Rocky is number one on Apple TV.",
-          "I Play Rocky tops Apple TV's movie chart, and it costs $24.99 to rent or buy."
+          "The number one movie on Apple TV is I Play Rocky.",
+          "I Play Rocky tops Apple TV's movie chart at $24.99."
         ],
         "altCtas": [
-          "Head to Apple TV and watch the number one movie now.",
-          "Check out I Play Rocky on Apple TV for $24.99."
+          "Check Apple TV to rent or buy I Play Rocky.",
+          "Open Apple TV and watch the number one movie."
         ]
       }
     },
@@ -695,205 +695,17 @@
       "expires": null,
       "tags": "spider-man: brand new day apple tv movie streaming trending top chart it's a brand new day for peter parker. fighting crime full-time as spider-man in a world that doesn't remember him—and the pressure of seeing his old…",
       "pitch": {
-        "hook": "Spider-Man: Brand New Day is the number two movie on Apple TV.",
-        "context": "Peter Parker fights crime full-time in a world that does not remember him, while his old friends move on without him.",
-        "payoff": "It is $19.99 to rent or buy digitally on Apple TV. A change in Peter sparks a threat no one can even see, and it is number two on the chart.",
+        "hook": "Spider-Man: Brand New Day is number two on Apple TV.",
+        "context": "Peter Parker fights crime full-time in a world that does not remember him. Seeing old friends move on sparks a change he may not control.",
+        "payoff": "It is $19.99 to rent or buy digitally on Apple TV. It is number two on the top movies chart, so it is a popular pick right now.",
         "cta": "Open Apple TV and rent or buy Spider-Man: Brand New Day for $19.99.",
         "altHooks": [
-          "Spider-Man: Brand New Day is number two on Apple TV's movie chart.",
-          "A world that forgot Peter Parker: Spider-Man: Brand New Day is number two on Apple TV."
+          "Spider-Man: Brand New Day is the number two movie on Apple TV.",
+          "Brand New Day sits at number two on Apple TV's movie chart."
         ],
         "altCtas": [
-          "Head to Apple TV and stream the number two movie now.",
-          "Check out Spider-Man: Brand New Day on Apple TV for $19.99."
-        ]
-      }
-    },
-    {
-      "id": "patch-news-7e65c2e2b5c8",
-      "category": "patches",
-      "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take ",
-      "source": "Rock Paper Shotgun",
-      "eyebrow": "DLC & announcements",
-      "deadline": "Dlc · Dec 16",
-      "badge": "DLC",
-      "badgeTone": "amber",
-      "image": "https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-impressions-01.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "imageAlt": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director u announcement art",
-      "why": "Paradox released a promised update to Crusader Kings 3's Silk & Silver expansion on Dec 16, 2026. It rewrites events the game's director had used AI to slap together.",
-      "facts": [
-        [
-          "Released",
-          "Dec 16, 2026"
-        ],
-        [
-          "Source",
-          "Rock Paper Shotgun"
-        ],
-        [
-          "Focus",
-          "Crusader Kings 3 update rewrites Silk &…"
-        ]
-      ],
-      "link": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
-      "linkLabel": "Read announcement",
-      "score": 94,
-      "date": "2026-12-16T13:00:00Z",
-      "expires": null,
-      "tags": "crusader kings 3 update rewrites silk & silver events that the game's director used ai to slap together, but it'll take more than that to earn back my trust i played crusader kings 3 's merchant-themed silk & silver expansion prior to release for some impressions . i had a nice time doing so, as i did with previous pope-themed dlc by god alone . then, gam rock paper shotgun dlc dlc expansion announcement release news",
-      "pitch": {
-        "hook": "Crusader Kings 3 just rewrote the Silk & Silver events its director made with AI.",
-        "context": "Game director Alexander Oltner revealed the merchant-themed expansion included text he had slapped together with help from genAI, after players had already sunk hours in.",
-        "payoff": "Paradox released a previously promised update on Dec 16, 2026 that rewrites those Silk & Silver events. It follows the Pope-themed DLC By God Alone.",
-        "cta": "Read the announcement and check the new Silk & Silver update.",
-        "altHooks": [
-          "Paradox rewrote the AI-assisted Silk & Silver events in Crusader Kings 3.",
-          "The Silk & Silver expansion in Crusader Kings 3 got an update after its AI text reveal."
-        ],
-        "altCtas": [
-          "Open the announcement and see what changed in Silk & Silver.",
-          "Read the full story on the Crusader Kings 3 update."
-        ]
-      }
-    },
-    {
-      "id": "patch-news-32ba5827fc6a",
-      "category": "patches",
-      "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like th",
-      "source": "PC Gamer",
-      "eyebrow": "DLC & announcements",
-      "deadline": "Dlc · Dec 16",
-      "badge": "DLC",
-      "badgeTone": "amber",
-      "image": "https://cdn.mos.cms.futurecdn.net/X9yXbHMLjxpGzH46Tkohy-1920-80.png",
-      "imageAlt": "Vampire Survivors has announced what its final update will be because 'we're stu announcement art",
-      "why": "Vampire Survivors announced what its final update will be on Dec 16, 2026. The studio says it is not hiding how much content is packed into the expansion.",
-      "facts": [
-        [
-          "Released",
-          "Dec 16, 2026"
-        ],
-        [
-          "Source",
-          "PC Gamer"
-        ],
-        [
-          "Focus",
-          "Vampire Survivors has announced what its…"
-        ]
-      ],
-      "link": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
-      "linkLabel": "Read announcement",
-      "score": 94,
-      "date": "2026-12-16T13:49:23Z",
-      "expires": null,
-      "tags": "vampire survivors has announced what its final update will be because 'we're stupid enough to announce something like this' \"this time we're not even trying to hide how much content we packed into the expansion.\" pc gamer dlc dlc expansion announcement release news",
-      "pitch": {
-        "hook": "Vampire Survivors has announced what its final update will be.",
-        "context": "The studio behind the game revealed the plan for its last update, and it is framed as a final expansion rather than a quiet send-off.",
-        "payoff": "The announcement landed on Dec 16, 2026. The team says it is not even trying to hide how much content it packed into the expansion.",
-        "cta": "Read the announcement to see what the final update includes.",
-        "altHooks": [
-          "Vampire Survivors just revealed what its final update will be.",
-          "The final Vampire Survivors update is announced, and it is packed with content."
-        ],
-        "altCtas": [
-          "Open the announcement and see what is in the final update.",
-          "Read the full story on the Vampire Survivors final update."
-        ]
-      }
-    },
-    {
-      "id": "patch-news-ff12ac5aecb9",
-      "category": "patches",
-      "title": "What to Expect from GTA 6 in 2027",
-      "source": "IGN",
-      "eyebrow": "DLC & announcements",
-      "deadline": "Dlc · Dec 16",
-      "badge": "DLC",
-      "badgeTone": "amber",
-      "image": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-gta6-blogroll-1797342625891.jpg",
-      "imageAlt": "What to Expect from GTA 6 in 2027 announcement art",
-      "why": "IGN laid out what to expect from GTA 6 in 2027 on Dec 16, 2026. It covers a sideways expansion, story DLC, a PC version, and Online.",
-      "facts": [
-        [
-          "Released",
-          "Dec 16, 2026"
-        ],
-        [
-          "Source",
-          "IGN"
-        ],
-        [
-          "Focus",
-          "What to Expect from GTA 6 in 2027"
-        ]
-      ],
-      "link": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
-      "linkLabel": "Read announcement",
-      "score": 94,
-      "date": "2026-12-16T18:00:00Z",
-      "expires": null,
-      "tags": "what to expect from gta 6 in 2027 grand theft auto 6 may have already launched on console, but there's still plenty more to come from rockstar's latest. from \"sideways expansion\", story dlc, a pc version, and online, here's what to ex ign dlc dlc expansion announcement release news",
-      "pitch": {
-        "hook": "Here is what to expect from GTA 6 in 2027, according to IGN.",
-        "context": "Grand Theft Auto 6 may have already launched on console, but Rockstar's latest still has plenty more coming, according to the report.",
-        "payoff": "The Dec 16, 2026 report lists a sideways expansion, story DLC, a PC version, and Online for 2027. That is the roadmap to watch if you are waiting.",
-        "cta": "Read the IGN report on what GTA 6 has coming in 2027.",
-        "altHooks": [
-          "GTA 6 launched on console, but IGN says 2027 still has plenty coming.",
-          "A sideways expansion, story DLC, PC, and Online: what GTA 6 has in 2027."
-        ],
-        "altCtas": [
-          "Open the report and see the full 2027 GTA 6 roadmap.",
-          "Read the full IGN breakdown on GTA 6 in 2027."
-        ]
-      }
-    },
-    {
-      "id": "patch-1172470-1852363463725892",
-      "category": "patches",
-      "title": "Apex Legends",
-      "source": "Steam News",
-      "eyebrow": "Anti-Cheat Enforcement Update - 12/16/2026",
-      "deadline": "Patched Dec 16",
-      "badge": "UPDATE",
-      "badgeTone": "cyan",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
-      "imageAlt": "Apex Legends Steam header art",
-      "why": "Apex Legends patched on Dec 16, 2026 with an anti-cheat enforcement update. It targets unauthorized controller hardware and software, including 366,504 high-ranking players on Xbox and PlayStation.",
-      "facts": [
-        [
-          "Released",
-          "Dec 16, 2026"
-        ],
-        [
-          "Game",
-          "Apex Legends"
-        ],
-        [
-          "Focus",
-          "Anti-Cheat Enforcement Update - 12/16/2026"
-        ]
-      ],
-      "link": "https://store.steampowered.com/news/app/1172470/view/1852363463725892",
-      "linkLabel": "Read full patch notes",
-      "score": 94,
-      "date": "2026-12-16T18:08:31Z",
-      "expires": null,
-      "tags": "apex legends patch notes update update anti-cheat enforcement update - 12/16/2026 we are continuing to expand our anti-cheat efforts across all platforms, with a particular focus on addressing unauthorized controller hardware and software that provide unfair gam",
-      "pitch": {
-        "hook": "Apex Legends just banned 366,504 high-ranking players in an anti-cheat wave.",
-        "context": "The Dec 16, 2026 update expands anti-cheat across all platforms, focusing on unauthorized controller hardware and software that give unfair gameplay advantages.",
-        "payoff": "New detection tools strengthened enforcement against controller cheating, and the recent wave hit 366,504 high-ranking players across Xbox and PlayStation. The patch is live now.",
-        "cta": "Read the full patch notes for the Apex Legends update.",
-        "altHooks": [
-          "Apex Legends anti-cheat wave hit 366,504 high-ranking players on Xbox and PlayStation.",
-          "Apex Legends patched in new tools to catch unauthorized controller hardware and software."
-        ],
-        "altCtas": [
-          "Open the patch notes and see the full anti-cheat update.",
-          "Read the full Apex Legends enforcement update now."
+          "Check Apple TV to rent or buy Spider-Man: Brand New Day.",
+          "Open Apple TV and watch the number two movie."
         ]
       }
     },
@@ -908,7 +720,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
       "imageAlt": "Counter-Strike 2 Steam header art",
-      "why": "Counter-Strike 2 patched on Dec 16, 2026. Major Shop autograph stickers are on sale, Cache and Mirage got fixes, and new service medals arrive January 1, 2027.",
+      "why": "Counter-Strike 2 was patched Dec 16. It adds Champions Autograph Stickers to the Major Shop, puts all Major Shop stickers on sale, and fixes map gaps on Cache, Mirage, and Inferno.",
       "facts": [
         [
           "Released",
@@ -930,17 +742,158 @@
       "expires": null,
       "tags": "counter-strike 2 patch notes update update counter-strike 2 update \\champions autograph stickers are now available for purchase in the major shop, congratulations to furia!all stickers in the major shop are now on sale.\\cachefixed a pixel gap on a",
       "pitch": {
-        "hook": "Counter-Strike 2 patched in fixes for Cache and Mirage, plus a sticker sale.",
-        "context": "Champions Autograph Stickers are now in the Major Shop, and all stickers in the Major Shop are on sale after FURIA's win.",
-        "payoff": "The Dec 16, 2026 update fixed pixel gaps on Cache and Mirage, adjusted Inferno visibility, and added grenade clips under a manhole cover. New service medals start January 1, 2027.",
-        "cta": "Read the full patch notes for the Counter-Strike 2 update.",
+        "hook": "Counter-Strike 2 got a new update on Dec 16.",
+        "context": "Champions Autograph Stickers are now in the Major Shop, and all Major Shop stickers are on sale. The patch also fixes pixel gaps on Cache and Mirage and adjusts Inferno visibility.",
+        "payoff": "The update also adds the next collection of service medals, available starting January 1, 2027. If you play CS2, these changes are live now.",
+        "cta": "Open Steam and read the full Counter-Strike 2 patch notes.",
         "altHooks": [
-          "Counter-Strike 2 fixed Cache and Mirage, and Major Shop stickers are on sale.",
-          "New CS2 service medals arrive January 1, 2027, and the Dec 16 patch is live."
+          "CS2 adds Champions Autograph Stickers to the Major Shop.",
+          "Counter-Strike 2 patch fixes map gaps and puts Major Shop stickers on sale."
         ],
         "altCtas": [
-          "Open the patch notes and check the map fixes now.",
-          "Read the full Counter-Strike 2 update notes today."
+          "Check the CS2 patch notes on Steam for the full list.",
+          "Open Steam to see the Counter-Strike 2 update details."
+        ]
+      }
+    },
+    {
+      "id": "patch-news-3a9a5773fc52",
+      "category": "patches",
+      "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu",
+      "source": "Eurogamer",
+      "eyebrow": "DLC & announcements",
+      "deadline": "Dlc · Dec 17",
+      "badge": "DLC",
+      "badgeTone": "amber",
+      "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "imageAlt": "Vampire Survivors announces Final Update that's not actually its final update be announcement art",
+      "why": "Vampire Survivors announced a Final Update expansion on Dec 17, but Eurogamer reports it is not actually the last content in development.",
+      "facts": [
+        [
+          "Released",
+          "Dec 17, 2026"
+        ],
+        [
+          "Source",
+          "Eurogamer"
+        ],
+        [
+          "Focus",
+          "Vampire Survivors announces Final Update…"
+        ]
+      ],
+      "link": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+      "linkLabel": "Read announcement",
+      "score": 94,
+      "date": "2026-12-17T09:48:30Z",
+      "expires": null,
+      "tags": "vampire survivors announces final update that's not actually its final update because it's going to keep getting new stuff throughout 2027 vampire survivors is embarking on the path to end its years of support, starting with one final expansion called final update. this is actually not the last piece of content in development for the rog eurogamer dlc dlc expansion announcement release news",
+      "pitch": {
+        "hook": "Vampire Survivors announced a Final Update, but it is not actually final.",
+        "context": "The roguelite auto-shooter is starting to wind down years of support with one last expansion called Final Update. Eurogamer reports it has an absurd amount of stuff.",
+        "payoff": "The announcement landed Dec 17, and more content is still in development. If you play Vampire Survivors, expect one more big drop before support winds down.",
+        "cta": "Read the Eurogamer announcement for the full details.",
+        "altHooks": [
+          "Vampire Survivors' Final Update is not actually its final update.",
+          "Vampire Survivors is winding down support with a Final Update expansion."
+        ],
+        "altCtas": [
+          "Open Eurogamer to read what is in the Final Update.",
+          "Check the announcement for the full Vampire Survivors details."
+        ]
+      }
+    },
+    {
+      "id": "patch-news-541b4f8fe85a",
+      "category": "patches",
+      "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see",
+      "source": "Eurogamer",
+      "eyebrow": "DLC & announcements",
+      "deadline": "Dlc · Dec 17",
+      "badge": "DLC",
+      "badgeTone": "amber",
+      "image": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "imageAlt": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to le announcement art",
+      "why": "Methodical Games hired CJ Cowan, a 13-year Bungie veteran, as narrative design director on its unrevealed Halo game. Eurogamer reported it Dec 17.",
+      "facts": [
+        [
+          "Released",
+          "Dec 17, 2026"
+        ],
+        [
+          "Source",
+          "Eurogamer"
+        ],
+        [
+          "Focus",
+          "Methodical Games, the new Halo stewards…"
+        ]
+      ],
+      "link": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+      "linkLabel": "Read announcement",
+      "score": 94,
+      "date": "2026-12-17T13:16:30Z",
+      "expires": null,
+      "tags": "methodical games, the new halo stewards, hire a bungie veteran of 13 years to lead new game's story, as halo studios sees leadership shake-up cj cowan, a bungie veteran, and key figure in halo history, has joined the methodical games team as narrative design director on its as-yet-unrevealed halo game. cowan is a 13-year veteran of bungie:  eurogamer dlc dlc expansion announcement release news",
+      "pitch": {
+        "hook": "Methodical Games hired a 13-year Bungie veteran to lead Halo story.",
+        "context": "CJ Cowan joined Methodical Games as narrative design director on its as-yet-unrevealed Halo game. He worked on Halo 2, Halo 3, ODST, and Reach.",
+        "payoff": "He also led story teams on the original Destiny and The Taken King. The hire was reported Dec 17, and the Halo game is still unrevealed.",
+        "cta": "Read the Eurogamer report for the full details.",
+        "altHooks": [
+          "A Bungie veteran of 13 years is leading story on a new Halo game.",
+          "Methodical Games brings in a Halo and Destiny veteran for narrative."
+        ],
+        "altCtas": [
+          "Open Eurogamer to read the full hiring report.",
+          "Check the announcement for more on the new Halo game."
+        ]
+      }
+    },
+    {
+      "id": "patch-news-da7cc73254be",
+      "category": "patches",
+      "title": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
+      "source": "IGN",
+      "eyebrow": "DLC & announcements",
+      "deadline": "Dlc · Dec 17",
+      "badge": "DLC",
+      "badgeTone": "amber",
+      "image": "https://assets-prd.ignimgs.com/2026/12/16/atomicheart-thecube-preview-blogroll-1797441169018.jpg",
+      "imageAlt": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Prev announcement art",
+      "why": "IGN previewed Atomic Heart: The Cube on Dec 17, calling it a compelling, solo-friendly take on Destiny. Developer Mundfish has shipped four DLC expansions and announced a sequel.",
+      "facts": [
+        [
+          "Released",
+          "Dec 17, 2026"
+        ],
+        [
+          "Source",
+          "IGN"
+        ],
+        [
+          "Focus",
+          "Atomic Heart: The Cube Is a Compelling…"
+        ]
+      ],
+      "link": "https://www.ign.com/articles/atomic-heart-the-cube-is-a-compelling-solo-friendly-take-on-destiny-ign-preview",
+      "linkLabel": "Read announcement",
+      "score": 94,
+      "date": "2026-12-17T16:00:00Z",
+      "expires": null,
+      "tags": "atomic heart: the cube is a compelling, solo-friendly take on destiny | ign preview thanks to its compelling retro-sci-fi aesthetic, array of strange characters, and memorable boss fights, atomic heart was one of the freshest, most original, and best-looking single-player first-perso ign dlc dlc expansion announcement release news",
+      "pitch": {
+        "hook": "Atomic Heart: The Cube is a solo-friendly take on Destiny, per IGN.",
+        "context": "Mundfish is translating Atomic Heart's retro-sci-fi world to multiplayer. IGN's preview highlights its compelling aesthetic, strange characters, and memorable boss fights.",
+        "payoff": "The preview landed Dec 17. Mundfish has already shipped four DLC expansions and announced a sequel, so The Cube is another big swing for the studio.",
+        "cta": "Read the IGN preview for the full impressions.",
+        "altHooks": [
+          "IGN previewed Atomic Heart: The Cube and calls it compelling.",
+          "Atomic Heart: The Cube takes the series multiplayer, and IGN likes it."
+        ],
+        "altCtas": [
+          "Open IGN to read the full Atomic Heart: The Cube preview.",
+          "Check the IGN preview for more on The Cube."
         ]
       }
     },
@@ -955,7 +908,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
       "imageAlt": "Dota 2 Steam header art",
-      "why": "Dota 2 added a new combined hero, Bex & Bogg, in a major update on Dec 9, 2026. Bex is a junior witch second class who summoned the World Devourer.",
+      "why": "Dota 2 added a new combined hero, Bex & Bogg, in a major update patched Dec 9. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer.",
       "facts": [
         [
           "Released",
@@ -977,17 +930,64 @@
       "expires": null,
       "tags": "dota 2 patch notes update major update new hero: bex & bogg {steam_clan_loc_image}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png her whole life, everyone's told bex (junior witch second class) not to summon bogg shuggoth (the world d",
       "pitch": {
-        "hook": "Dota 2 has a new hero: Bex and Bogg, the junior witch and the World Devourer.",
-        "context": "Everyone told Bex not to summon Bogg Shuggoth into our world, even though he always seemed nice when he whispered to her in the dark.",
-        "payoff": "It turns out Bex was right. All Bogg Shuggoth wanted to devour was her friendship. Bex & Bogg arrived in the Dec 9, 2026 major update.",
-        "cta": "Read the full patch notes and try Bex & Bogg in Dota 2.",
+        "hook": "Dota 2 added a new hero: Bex & Bogg.",
+        "context": "Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer, into our world. Everyone told her not to, but Bogg only wanted her friendship.",
+        "payoff": "The major update was patched Dec 9. Bex & Bogg is Dota's newest combined hero, so if you play Dota 2, there is a new pick to learn.",
+        "cta": "Open Steam and read the full Dota 2 patch notes.",
         "altHooks": [
-          "Bex summoned the World Devourer in Dota 2, and he only wanted her friendship.",
-          "Dota 2's newest hero is a combined one: Bex & Bogg, live since Dec 9."
+          "Dota 2's newest hero is Bex & Bogg, a combined hero.",
+          "Meet Bex & Bogg, Dota 2's new combined hero."
         ],
         "altCtas": [
-          "Open the patch notes to see the new Dota 2 hero.",
-          "Read the full Dota 2 update notes now."
+          "Check the Dota 2 patch notes on Steam for details.",
+          "Open Steam to read the new hero update."
+        ]
+      }
+    },
+    {
+      "id": "patch-1172470-1852363463725892",
+      "category": "patches",
+      "title": "Apex Legends",
+      "source": "Steam News",
+      "eyebrow": "Anti-Cheat Enforcement Update - 12/16/2026",
+      "deadline": "Patched Dec 16",
+      "badge": "UPDATE",
+      "badgeTone": "cyan",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
+      "imageAlt": "Apex Legends Steam header art",
+      "why": "Apex Legends patched Dec 16 with an anti-cheat enforcement update. It targets unauthorized controller hardware and software, with a recent wave hitting 366,504 high-ranking players across Xbox and PlayStation.",
+      "facts": [
+        [
+          "Released",
+          "Dec 16, 2026"
+        ],
+        [
+          "Game",
+          "Apex Legends"
+        ],
+        [
+          "Focus",
+          "Anti-Cheat Enforcement Update - 12/16/2026"
+        ]
+      ],
+      "link": "https://store.steampowered.com/news/app/1172470/view/1852363463725892",
+      "linkLabel": "Read full patch notes",
+      "score": 91,
+      "date": "2026-12-16T18:08:31Z",
+      "expires": null,
+      "tags": "apex legends patch notes update update anti-cheat enforcement update - 12/16/2026 we are continuing to expand our anti-cheat efforts across all platforms, with a particular focus on addressing unauthorized controller hardware and software that provide unfair gam",
+      "pitch": {
+        "hook": "Apex Legends is cracking down on controller cheating.",
+        "context": "The Dec 16 anti-cheat update expands efforts across all platforms, focusing on unauthorized controller hardware and software that give unfair gameplay advantages.",
+        "payoff": "A recent enforcement wave targeted 366,504 high-ranking players across Xbox and PlayStation. New detection tools have strengthened enforcement actions against unauthorized controller hardware.",
+        "cta": "Open Steam and read the full Apex Legends patch notes.",
+        "altHooks": [
+          "Apex Legends' Dec 16 update targets unauthorized controller hardware.",
+          "Apex Legends banned 366,504 high-ranking players in a recent wave."
+        ],
+        "altCtas": [
+          "Check the Apex Legends patch notes on Steam for details.",
+          "Open Steam to read the anti-cheat enforcement update."
         ]
       }
     },
@@ -1002,7 +1002,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
       "imageAlt": "Team Fortress 2 Steam header art",
-      "why": "Team Fortress 2 patched on Dec 15, 2026 with security and stability improvements. It also fixed Explosive Headshot on invulnerable targets and the itemtest freeze when adding a cosmetic.",
+      "why": "Team Fortress 2 patched Dec 15 with security and stability improvements. It fixes Explosive Headshot on invulnerable targets, an itemtest freeze, and several cosmetic and weapon bugs.",
       "facts": [
         [
           "Released",
@@ -1024,17 +1024,17 @@
       "expires": null,
       "tags": "team fortress 2 patch notes update update team fortress 2 update released security and stability improvements fixed explosive headshot working on invulnerable target (community fix from hyperioncoding) fixed missing blu team normal map for mr. juice (com",
       "pitch": {
-        "hook": "Team Fortress 2 patched in security and stability fixes on Dec 15.",
-        "context": "The update includes community fixes from HyperionCoding and Chickenman, covering Explosive Headshot, missing BLU team textures, and the itemtest freeze.",
-        "payoff": "It also fixed The Freedom Staff's eagle not glowing when crit-boosted and a missing material parameter for the Tiny Timber. The patch landed Dec 15, 2026.",
-        "cta": "Read the full patch notes for the Team Fortress 2 update.",
+        "hook": "Team Fortress 2 got a security and stability update on Dec 15.",
+        "context": "The patch fixes Explosive Headshot working on invulnerable targets, an itemtest freeze when adding a cosmetic, and missing team or material details on several items.",
+        "payoff": "Several fixes come from community contributors, including HyperionCoding and Chickenman. If you play TF2, these fixes are live now.",
+        "cta": "Open Steam and read the full Team Fortress 2 patch notes.",
         "altHooks": [
-          "Team Fortress 2 fixed Explosive Headshot and the itemtest freeze on Dec 15.",
-          "A new Team Fortress 2 update brings security, stability, and community fixes."
+          "Team Fortress 2 patched security and stability issues on Dec 15.",
+          "TF2 fixes Explosive Headshot and itemtest freezes in a new patch."
         ],
         "altCtas": [
-          "Open the patch notes and see the full list of fixes.",
-          "Read the full Team Fortress 2 update notes now."
+          "Check the TF2 patch notes on Steam for the full list.",
+          "Open Steam to see the Team Fortress 2 update details."
         ]
       }
     },
@@ -1049,7 +1049,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
       "imageAlt": "Helldivers 2 Steam header art",
-      "why": "Helldivers 2 patched to Wings of Annihilation 8.0.1 on Dec 10, 2026. It fixes a crash when switching tabs in the Control Center and an invisible hazard near the cannon in Take Down Fleet.",
+      "why": "Helldivers 2 patched Dec 10 with Wings of Annihilation 8.0.1. It fixes a crash when switching tabs in the Control Center and an invisible hazard near the cannon in Take Down Fleet.",
       "facts": [
         [
           "Released",
@@ -1071,17 +1071,17 @@
       "expires": null,
       "tags": "helldivers 2 patch notes update update wings of annihilation: 8.0.1 release captain morris here to report that managed democracy is tenuously restored on marfark but our megacities on vernen wells and bekvam iii still burn! citizens under siege by ",
       "pitch": {
-        "hook": "Helldivers 2 patched to Wings of Annihilation 8.0.1 on Dec 10.",
-        "context": "Release Captain Morris reports Managed Democracy is tenuously restored on Marfark, but megacities on Vernen Wells and Bekvam III still burn.",
-        "payoff": "The Dec 10, 2026 patch fixed a crash when switching tabs in the Control Center and an invisible hazard near the cannon in Take Down Fleet.",
-        "cta": "Read the full patch notes for the Helldivers 2 update.",
+        "hook": "Helldivers 2 got the Wings of Annihilation 8.0.1 patch on Dec 10.",
+        "context": "Release Captain Morris reports Managed Democracy is tenuously restored on Marfark, but megacities on Vernen Wells and Bekvam III still burn under the Automaton armada.",
+        "payoff": "The patch fixes a crash when switching tabs in the Control Center and an invisible hazard near the cannon in Take Down Fleet. These fixes are live now.",
+        "cta": "Open Steam and read the full Helldivers 2 patch notes.",
         "altHooks": [
-          "Helldivers 2 fixed a Control Center crash and an invisible hazard in 8.0.1.",
-          "Wings of Annihilation 8.0.1 is live in Helldivers 2 with crash and mission fixes."
+          "Helldivers 2 patch 8.0.1 fixes a Control Center crash.",
+          "Wings of Annihilation 8.0.1 is live in Helldivers 2."
         ],
         "altCtas": [
-          "Open the patch notes and see the full 8.0.1 fixes.",
-          "Read the full Helldivers 2 update notes now."
+          "Check the Helldivers 2 patch notes on Steam for details.",
+          "Open Steam to read the Wings of Annihilation update."
         ]
       }
     }

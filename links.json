@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-17T12:39:42Z",
+ "updatedAt": "2026-12-17T18:33:37Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
    "slug": "skull-and-bones",
    "title": "Skull and Bones Deluxe Edition",
    "category": "free",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T14:58:50Z",
    "lastSeen": "2026-12-17T15:35:45Z",
    "snapshot": {
@@ -40,47 +40,48 @@
     "expires": "2026-12-17T16:00:00Z",
     "date": "2026-12-10T16:00:00Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "mystery": {
    "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
    "slug": "mystery",
-   "title": "Mystery Game 2 — Holiday Sale 2026",
+   "title": "My Time at Sandrock",
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
-    "title": "Mystery Game 2 — Holiday Sale 2026",
+    "title": "My Time at Sandrock",
     "category": "free",
     "source": "Epic Games Store",
-    "eyebrow": "Next up · mystery drop",
-    "deadline": "Starts today · 11 AM ET",
-    "badge": "NEXT UP",
-    "badgeTone": "amber",
-    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
-    "imageAlt": "Epic Games Store mystery giveaway teaser art",
-    "why": "Epic's next free game is still a mystery and unlocks at 11 AM ET today. The window is 24 hours only, so check back fast.",
+    "eyebrow": "Free now · keep forever",
+    "deadline": "Ends tomorrow · 11 AM ET",
+    "badge": "FREE NOW",
+    "badgeTone": "lime",
+    "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+    "imageAlt": "Key art for My Time at Sandrock",
+    "why": "Epic is giving away My Time at Sandrock for free, and you keep it forever. Claim it before Fri, Dec 18 at 11 AM ET.",
     "facts": [
      [
       "Price",
-      "$0 · mystery title"
+      "$0 · keep forever"
      ],
      [
-      "Unlocks",
-      "Thu, Dec 17 · 11 AM ET"
+      "Claim by",
+      "Fri, Dec 18 · 11 AM ET"
      ],
      [
-      "Window",
-      "24 hours only"
+      "Where",
+      "Epic Games Store · PC"
      ]
     ],
-    "link": "https://store.epicgames.com/en-US/free-games",
-    "linkLabel": "Open Epic free games",
-    "expires": "2026-12-17T16:00:00Z",
+    "link": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
+    "linkLabel": "Claim on Epic",
+    "expires": "2026-12-18T16:00:00Z",
     "date": "2026-12-17T16:00:00Z",
-    "score": 88
+    "score": 94
    }
   },
   "spyro": {
@@ -90,19 +91,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "steam-996580",
     "title": "Spyro Reignited Trilogy",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Flash deal · ends soon",
-    "deadline": "Ends today · 1 PM ET",
+    "eyebrow": "Big cut · limited time",
+    "deadline": "Ends Jan 4",
     "badge": "−90%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
     "imageAlt": "Spyro Reignited Trilogy Steam header art",
-    "why": "Spyro Reignited Trilogy is 90% off at $3.99 on Steam, down from $39.99. The flash deal ends at 1 PM ET today, so act fast.",
+    "why": "Spyro Reignited Trilogy is 90% off at $3.99, down from $39.99. The sale ends Jan 4, so act before then.",
     "facts": [
      [
       "Price",
@@ -114,13 +115,13 @@
      ],
      [
       "Ends",
-      "today · 1 PM ET"
+      "Jan 4"
      ]
     ],
     "link": "https://store.steampowered.com/app/996580/",
     "linkLabel": "Open on Steam",
-    "expires": "2026-12-17T18:00:00Z",
-    "date": "2026-12-17T12:39:42Z",
+    "expires": "2027-01-04T18:00:00Z",
+    "date": "2026-12-17T18:33:37Z",
     "score": 97
    }
   },
@@ -131,19 +132,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "steam-2668510",
     "title": "Red Dead Redemption",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Flash deal · ends soon",
-    "deadline": "Ends today · 1 PM ET",
+    "eyebrow": "Big cut · limited time",
+    "deadline": "Ends Jan 4",
     "badge": "−60%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
     "imageAlt": "Red Dead Redemption Steam header art",
-    "why": "Red Dead Redemption is 60% off at $19.99 on Steam, down from $49.99. The flash deal ends at 1 PM ET today.",
+    "why": "Red Dead Redemption is 60% off at $19.99, down from $49.99. This is the PC debut of the predecessor to Red Dead Redemption 2, and the sale ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -155,13 +156,13 @@
      ],
      [
       "Ends",
-      "today · 1 PM ET"
+      "Jan 4"
      ]
     ],
     "link": "https://store.steampowered.com/app/2668510/",
     "linkLabel": "Open on Steam",
-    "expires": "2026-12-17T18:00:00Z",
-    "date": "2026-12-17T12:39:42Z",
+    "expires": "2027-01-04T18:00:00Z",
+    "date": "2026-12-17T18:33:37Z",
     "score": 97
    }
   },
@@ -172,19 +173,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "steam-1888160",
     "title": "ARMORED CORE VI FIRES OF RUBICON",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Flash deal · ends soon",
-    "deadline": "Ends today · 1 PM ET",
+    "eyebrow": "Big cut · limited time",
+    "deadline": "Ends Jan 4",
     "badge": "−50%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
     "imageAlt": "ARMORED CORE VI FIRES OF RUBICON Steam header art",
-    "why": "ARMORED CORE VI FIRES OF RUBICON is 50% off at $29.99 on Steam, down from $59.99. The flash deal ends at 1 PM ET today.",
+    "why": "ARMORED CORE VI FIRES OF RUBICON is 50% off at $29.99, down from $59.99. The sale ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -196,14 +197,14 @@
      ],
      [
       "Ends",
-      "today · 1 PM ET"
+      "Jan 4"
      ]
     ],
     "link": "https://store.steampowered.com/app/1888160/",
     "linkLabel": "Open on Steam",
-    "expires": "2026-12-17T18:00:00Z",
-    "date": "2026-12-17T12:39:42Z",
-    "score": 97
+    "expires": "2027-01-04T18:00:00Z",
+    "date": "2026-12-17T18:33:37Z",
+    "score": 94
    }
   },
   "marathon": {
@@ -213,19 +214,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "steam-3065800",
     "title": "Marathon",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Flash deal · ends soon",
-    "deadline": "Ends today · 1 PM ET",
+    "eyebrow": "Big cut · limited time",
+    "deadline": "Ends Jan 4",
     "badge": "−50%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
     "imageAlt": "Marathon Steam header art",
-    "why": "Marathon is 50% off at $19.99 on Steam, down from $39.99. The flash deal ends at 1 PM ET today.",
+    "why": "Marathon is 50% off at $19.99, down from $39.99. Bungie's multiplayer sci-fi shooter sale ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -237,14 +238,14 @@
      ],
      [
       "Ends",
-      "today · 1 PM ET"
+      "Jan 4"
      ]
     ],
     "link": "https://store.steampowered.com/app/3065800/",
     "linkLabel": "Open on Steam",
-    "expires": "2026-12-17T18:00:00Z",
-    "date": "2026-12-17T12:39:42Z",
-    "score": 97
+    "expires": "2027-01-04T18:00:00Z",
+    "date": "2026-12-17T18:33:37Z",
+    "score": 94
    }
   },
   "resident-evil": {
@@ -252,7 +253,7 @@
    "slug": "resident-evil",
    "title": "Resident Evil Requiem",
    "category": "steam",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T14:58:50Z",
    "lastSeen": "2026-12-17T15:35:45Z",
    "snapshot": {
@@ -286,7 +287,8 @@
     "expires": "2026-12-17T18:00:00Z",
     "date": "2026-12-17T12:39:42Z",
     "score": 97
-   }
+   },
+   "expiredRendered": true
   },
   "pragmata": {
    "id": "steam-3357650",
@@ -337,7 +339,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "tv-84576-2026-12-17",
     "title": "Ted: The Animated Series · Season 1",
@@ -350,7 +352,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609333.jpg",
     "imageLayout": "poster",
     "imageAlt": "Ted: The Animated Series poster",
-    "why": "Ted: The Animated Series Season 1 premieres on Peacock today with 8 episodes. It is a sequel to the Ted and Ted 2 films.",
+    "why": "Ted: The Animated Series Season 1 premieres on Peacock today with 8 episodes. It picks up twelve years after the last movie.",
     "facts": [
      [
       "Date",
@@ -378,7 +380,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "tv-43708-2026-12-18",
     "title": "Spidey and His Amazing Friends · Season 5",
@@ -391,7 +393,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283968.jpg",
     "imageLayout": "poster",
     "imageAlt": "Spidey and His Amazing Friends poster",
-    "why": "Spidey and His Amazing Friends Season 5 continues on Disney+ tomorrow with S5E23–E24. It is a kids' action and adventure series.",
+    "why": "Spidey and His Amazing Friends Season 5 continues on Disney+ tomorrow with episodes 23 and 24. It is a kids' action-adventure series about teamwork.",
     "facts": [
      [
       "Date",
@@ -419,7 +421,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "tv-48830-2026-12-22",
     "title": "Only Murders in the Building · S6E5",
@@ -432,7 +434,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
     "imageLayout": "poster",
     "imageAlt": "Only Murders in the Building poster",
-    "why": "Only Murders in the Building S6E5 streams on Hulu Tuesday, Dec 22. The comedy, crime, and mystery series follows three New Yorkers solving murders in their building.",
+    "why": "Only Murders in the Building S6E5 streams on Hulu Tue, Dec 22. The comedy-crime-mystery series follows three New Yorkers solving murders in their building.",
     "facts": [
      [
       "Date",
@@ -460,7 +462,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "tv-33234-2026-12-22",
     "title": "The Boulet Brothers' Dragula · S7E9",
@@ -473,7 +475,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Boulet Brothers' Dragula poster",
-    "why": "The Boulet Brothers' Dragula S7E9 streams on Shudder Tuesday, Dec 22. The drag competition pushes the envelope with themes like Zombie and challenges like being buried alive.",
+    "why": "The Boulet Brothers' Dragula S7E9 streams on Shudder Tue, Dec 22. The drag competition pushes the envelope with themes like Zombie and challenges like being buried alive.",
     "facts": [
      [
       "Date",
@@ -501,7 +503,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "movie-apple-1-i-play-rocky",
     "title": "I Play Rocky",
@@ -514,7 +516,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "I Play Rocky movie poster",
-    "why": "I Play Rocky is the #1 movie on Apple TV's top movies chart. It is $24.99 to rent or buy digitally.",
+    "why": "I Play Rocky is the #1 movie on Apple TV's top movies chart. It is $24.99 to rent or buy digitally, and tells how Sylvester Stallone bet on himself to play Rocky.",
     "facts": [
      [
       "Chart",
@@ -542,7 +544,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "movie-apple-2-spider-man-brand-new-day",
     "title": "Spider-Man: Brand New Day",
@@ -583,7 +585,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
@@ -595,7 +597,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
     "imageAlt": "Apex Legends Steam header art",
-    "why": "Apex Legends patched on Dec 16, 2026 with an anti-cheat enforcement update. It targets unauthorized controller hardware and software, including 366,504 high-ranking players on Xbox and PlayStation.",
+    "why": "Apex Legends patched Dec 16 with an anti-cheat enforcement update. It targets unauthorized controller hardware and software, with a recent wave hitting 366,504 high-ranking players across Xbox and PlayStation.",
     "facts": [
      [
       "Released",
@@ -613,7 +615,7 @@
     "link": "https://store.steampowered.com/news/app/1172470/view/1852363463725892",
     "linkLabel": "Read full patch notes",
     "date": "2026-12-16T18:08:31Z",
-    "score": 94
+    "score": 91
    }
   },
   "counter-strike": {
@@ -623,7 +625,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
@@ -635,7 +637,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
     "imageAlt": "Counter-Strike 2 Steam header art",
-    "why": "Counter-Strike 2 patched on Dec 16, 2026. Major Shop autograph stickers are on sale, Cache and Mirage got fixes, and new service medals arrive January 1, 2027.",
+    "why": "Counter-Strike 2 was patched Dec 16. It adds Champions Autograph Stickers to the Major Shop, puts all Major Shop stickers on sale, and fixes map gaps on Cache, Mirage, and Inferno.",
     "facts": [
      [
       "Released",
@@ -661,9 +663,9 @@
    "slug": "vampire-survivors",
    "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu",
    "category": "patches",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:01:18Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "patch-news-3a9a5773fc52",
     "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu",
@@ -675,7 +677,7 @@
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Vampire Survivors announces Final Update that's not actually its final update be announcement art",
-    "why": "Eurogamer reports: Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027. Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in…",
+    "why": "Vampire Survivors announced a Final Update expansion on Dec 17, but Eurogamer reports it is not actually the last content in development.",
     "facts": [
      [
       "Released",
@@ -694,17 +696,16 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-17T09:48:30Z",
     "score": 94
-   },
-   "expiredRendered": true
+   }
   },
   "methodical-games": {
    "id": "patch-news-541b4f8fe85a",
    "slug": "methodical-games",
    "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see",
    "category": "patches",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:01:18Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "patch-news-541b4f8fe85a",
     "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see",
@@ -716,7 +717,7 @@
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to le announcement art",
-    "why": "Eurogamer reports: Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up. CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a…",
+    "why": "Methodical Games hired CJ Cowan, a 13-year Bungie veteran, as narrative design director on its unrevealed Halo game. Eurogamer reported it Dec 17.",
     "facts": [
      [
       "Released",
@@ -735,8 +736,7 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-17T13:16:30Z",
     "score": 94
-   },
-   "expiredRendered": true
+   }
   },
   "dota": {
    "id": "patch-570-1851729137112094",
@@ -745,7 +745,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "patch-570-1851729137112094",
     "title": "Dota 2",
@@ -757,7 +757,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
     "imageAlt": "Dota 2 Steam header art",
-    "why": "Dota 2 added a new combined hero, Bex & Bogg, in a major update on Dec 9, 2026. Bex is a junior witch second class who summoned the World Devourer.",
+    "why": "Dota 2 added a new combined hero, Bex & Bogg, in a major update patched Dec 9. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer.",
     "facts": [
      [
       "Released",
@@ -785,7 +785,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "patch-440-1852363463722683",
     "title": "Team Fortress 2",
@@ -797,7 +797,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 patched on Dec 15, 2026 with security and stability improvements. It also fixed Explosive Headshot on invulnerable targets and the itemtest freeze when adding a cosmetic.",
+    "why": "Team Fortress 2 patched Dec 15 with security and stability improvements. It fixes Explosive Headshot on invulnerable targets, an itemtest freeze, and several cosmetic and weapon bugs.",
     "facts": [
      [
       "Released",
@@ -825,7 +825,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "patch-553850-1851729137114402",
     "title": "Helldivers 2",
@@ -837,7 +837,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
     "imageAlt": "Helldivers 2 Steam header art",
-    "why": "Helldivers 2 patched to Wings of Annihilation 8.0.1 on Dec 10, 2026. It fixes a crash when switching tabs in the Control Center and an invisible hazard near the cannon in Take Down Fleet.",
+    "why": "Helldivers 2 patched Dec 10 with Wings of Annihilation 8.0.1. It fixes a crash when switching tabs in the Control Center and an invisible hazard near the cannon in Take Down Fleet.",
     "facts": [
      [
       "Released",
@@ -863,7 +863,7 @@
    "slug": "gta",
    "title": "What to Expect from GTA 6 in 2027",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T14:58:50Z",
    "lastSeen": "2026-12-17T15:35:45Z",
    "snapshot": {
@@ -896,7 +896,8 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-16T18:00:00Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "grand-theft": {
    "id": "steam-3240220",
@@ -905,19 +906,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T15:15:15Z",
-   "lastSeen": "2026-12-17T15:35:45Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
    "snapshot": {
     "id": "steam-3240220",
     "title": "Grand Theft Auto V Enhanced",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Flash deal · ends soon",
-    "deadline": "Ends today · 1 PM ET",
+    "eyebrow": "Big cut · limited time",
+    "deadline": "Ends Jan 4",
     "badge": "−50%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
     "imageAlt": "Grand Theft Auto V Enhanced Steam header art",
-    "why": "Grand Theft Auto V Enhanced is 50% off at $14.99 on Steam, down from $29.99. The flash deal ends at 1 PM ET today.",
+    "why": "Grand Theft Auto V Enhanced is 50% off at $14.99, down from $29.99. The sale ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -929,14 +930,14 @@
      ],
      [
       "Ends",
-      "today · 1 PM ET"
+      "Jan 4"
      ]
     ],
     "link": "https://store.steampowered.com/app/3240220/",
     "linkLabel": "Open on Steam",
-    "expires": "2026-12-17T18:00:00Z",
-    "date": "2026-12-17T12:39:42Z",
-    "score": 97
+    "expires": "2027-01-04T18:00:00Z",
+    "date": "2026-12-17T18:33:37Z",
+    "score": 92
    }
   },
   "crusader-kings": {
@@ -944,7 +945,7 @@
    "slug": "crusader-kings",
    "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take ",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T15:15:15Z",
    "lastSeen": "2026-12-17T15:35:45Z",
    "snapshot": {
@@ -977,14 +978,15 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-16T13:00:00Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "vampire-survivors-30fc": {
    "id": "patch-news-32ba5827fc6a",
    "slug": "vampire-survivors-30fc",
    "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like th",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T15:15:15Z",
    "lastSeen": "2026-12-17T15:35:45Z",
    "snapshot": {
@@ -1016,6 +1018,129 @@
     "link": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
     "linkLabel": "Read announcement",
     "date": "2026-12-16T13:49:23Z",
+    "score": 94
+   },
+   "expiredRendered": true
+  },
+  "mystery-game": {
+   "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2",
+   "slug": "mystery-game",
+   "title": "Mystery Game 3 — Holiday Sale 2026",
+   "category": "free",
+   "active": true,
+   "firstSeen": "2026-12-17T18:33:57Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
+   "snapshot": {
+    "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2",
+    "title": "Mystery Game 3 — Holiday Sale 2026",
+    "category": "free",
+    "source": "Epic Games Store",
+    "eyebrow": "Next up · mystery drop",
+    "deadline": "Starts tomorrow · 11 AM ET",
+    "badge": "NEXT UP",
+    "badgeTone": "amber",
+    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
+    "imageAlt": "Epic Games Store mystery giveaway teaser art",
+    "why": "Epic's next free game is still a mystery. It unlocks Fri, Dec 18 at 11 AM ET and stays free for 24 hours only.",
+    "facts": [
+     [
+      "Price",
+      "$0 · mystery title"
+     ],
+     [
+      "Unlocks",
+      "Fri, Dec 18 · 11 AM ET"
+     ],
+     [
+      "Window",
+      "24 hours only"
+     ]
+    ],
+    "link": "https://store.epicgames.com/en-US/free-games",
+    "linkLabel": "Open Epic free games",
+    "expires": "2026-12-18T16:00:00Z",
+    "date": "2026-12-18T16:00:00Z",
+    "score": 88
+   }
+  },
+  "icarus": {
+   "id": "steam-1149460",
+   "slug": "icarus",
+   "title": "ICARUS",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-17T18:33:57Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
+   "snapshot": {
+    "id": "steam-1149460",
+    "title": "ICARUS",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Big cut · limited time",
+    "deadline": "Ends Jan 4",
+    "badge": "−90%",
+    "badgeTone": "pink",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+    "imageAlt": "ICARUS Steam header art",
+    "why": "ICARUS is 90% off at $3.74, down from $37.49. The sale ends Jan 4, so it is a cheap way into a survival game.",
+    "facts": [
+     [
+      "Price",
+      "$3.74 · was $37.49"
+     ],
+     [
+      "Discount",
+      "90% off"
+     ],
+     [
+      "Ends",
+      "Jan 4"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/1149460/",
+    "linkLabel": "Open on Steam",
+    "expires": "2027-01-04T18:00:00Z",
+    "date": "2026-12-17T18:33:37Z",
+    "score": 97
+   }
+  },
+  "atomic-heart": {
+   "id": "patch-news-da7cc73254be",
+   "slug": "atomic-heart",
+   "title": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T18:33:57Z",
+   "lastSeen": "2026-12-17T18:33:57Z",
+   "snapshot": {
+    "id": "patch-news-da7cc73254be",
+    "title": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
+    "category": "patches",
+    "source": "IGN",
+    "eyebrow": "DLC & announcements",
+    "deadline": "Dlc · Dec 17",
+    "badge": "DLC",
+    "badgeTone": "amber",
+    "image": "https://assets-prd.ignimgs.com/2026/12/16/atomicheart-thecube-preview-blogroll-1797441169018.jpg",
+    "imageAlt": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Prev announcement art",
+    "why": "IGN previewed Atomic Heart: The Cube on Dec 17, calling it a compelling, solo-friendly take on Destiny. Developer Mundfish has shipped four DLC expansions and announced a sequel.",
+    "facts": [
+     [
+      "Released",
+      "Dec 17, 2026"
+     ],
+     [
+      "Source",
+      "IGN"
+     ],
+     [
+      "Focus",
+      "Atomic Heart: The Cube Is a Compelling…"
+     ]
+    ],
+    "link": "https://www.ign.com/articles/atomic-heart-the-cube-is-a-compelling-solo-friendly-take-on-destiny-ign-preview",
+    "linkLabel": "Read announcement",
+    "date": "2026-12-17T16:00:00Z",
     "score": 94
    }
   }
