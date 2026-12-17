@@ -47,6 +47,8 @@ except ImportError:
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+import playsignal_links as pl
 ASSETS = Path.home() / "Videos" / "playsignal"
 QUEUE_DIR = ASSETS / "queue"
 TRAILERS = ASSETS / "trailers"
@@ -62,7 +64,6 @@ BLACK = (0, 0, 0)
 FONT_DIR = Path(os.environ.get("WINDIR", "")) / "Fonts"
 LEAD = 0.40
 TAIL = 0.65
-SITE = "https://coda-uma.github.io/playsignal/"
 VOICE = "en-US-AvaMultilingualNeural"
 DEFAULT_MUSIC = {
     "morning": "8bit Bossa.mp3",
@@ -282,21 +283,21 @@ def default_script(card: dict) -> str:
         money = f"just {now} dollars" if now else "a lower price"
         old = f" down from {was} dollars" if was else ""
         return (f"{title} is {disc} on Steam right now — {money}{old}.{extra} "
-                f"This deal ends {deadline}. Link's in the comments.")
+                f"This deal ends {deadline}. Link's in the pinned comment.")
     if cat == "free":
         why = clean_why(card)
         deadline = spoken_dt(fm.get("claim by") or card.get("deadline") or "")
         if str(card.get("badge") or "").upper() == "NEXT UP":
-            return f"{why} Link's in the comments."
+            return f"{why} Link's in the pinned comment."
         return (f"{title} is free right now on {brand_name(card)}. Claim it before {deadline} "
-                f"and it is yours to keep forever. Link's in the comments.")
+                f"and it is yours to keep forever. Link's in the pinned comment.")
     if cat == "streaming":
         why = clean_why(card)
         when = str(card.get("badge") or "").strip().lower()
         when = "today" if when == "today" else when
-        return f"{title} is on {brand_name(card)} {when}. {why} Link's in the comments."
+        return f"{title} is on {brand_name(card)} {when}. {why} Link's in the pinned comment."
     why = clean_why(card) or str(card.get("eyebrow") or title)
-    return f"{why} Link's in the comments."
+    return f"{why} Link's in the pinned comment."
 
 
 def default_pill(card: dict) -> str:
@@ -454,11 +455,17 @@ def make_endcard(card: dict, art: Image.Image, spec: dict, out_path: Path) -> No
     f4 = fit_size("ariblk.ttf", cta, 610, 64)
     pill(d, (150, 900, 830, 1008), 54, ORANGE)
     center(d, (cx, 954), cta, load_font("ariblk.ttf", f4), BLACK)
-    f5 = fit_size("arialbd.ttf", "More free games & deals daily", 700, 36)
-    center(d, (cx, 1074), "More free games & deals daily", load_font("arialbd.ttf", f5), (235, 235, 235))
-    logo_badge(img, cx, 1200, 300)
+    # short readable link on the end card (tracking lives on the page/redirect, not in the overlay)
+    short_link = spec.get("short_link") or ""
+    if short_link:
+        f_link = fit_size("consolab.ttf", short_link, 620, 42)
+        pill(d, (150, 1030, 830, 1106), 38, None, outline=ORANGE, width=4)
+        center(d, (cx, 1068), short_link, load_font("consolab.ttf", f_link), ORANGE2)
+    f5 = fit_size("arialbd.ttf", "More free games & deals daily", 700, 32)
+    center(d, (cx, 1142), "More free games & deals daily", load_font("arialbd.ttf", f5), (235, 235, 235))
+    logo_badge(img, cx, 1226, 300)
     d = ImageDraw.Draw(img)
-    center(d, (cx, 1320), spec["date_label"], load_font("arialbd.ttf", 28), (200, 200, 206))
+    center(d, (cx, 1332), spec["date_label"], load_font("arialbd.ttf", 28), (200, 200, 206))
     img.save(out_path)
 
 
@@ -544,6 +551,7 @@ def apply_overrides(card: dict, ov: dict) -> tuple[dict, dict]:
     if pct:
         now = fm.get("price", "").split("·")[0].strip()
         main = now or main
+    link_slug = pl.resolve_slug(card, str(ov.get("short_slug") or ov.get("slug") or ""))
     spec = {
         "title": ov.get("title") or str(card.get("title") or ""),
         "pill": ov.get("pill") or default_pill(card),
@@ -552,7 +560,9 @@ def apply_overrides(card: dict, ov: dict) -> tuple[dict, dict]:
         "headline_left": ov.get("headline_left", left),
         "headline_main": ov.get("headline", main),
         "headline_right": ov.get("headline_right", right),
-        "cta": ov.get("cta") or "LINK IN COMMENTS",
+        "cta": ov.get("cta") or "LINK IN PINNED COMMENT",
+        "short_slug": link_slug,
+        "short_link": pl.short_display(link_slug),
         "date_label": ov.get("date_label") or today,
         "end_sub": ov.get("end_sub") or (
             f"{str(card.get('source') or '').strip()} · {dl}" if card.get("source") else dl
@@ -655,6 +665,7 @@ def main() -> int:
     ap.add_argument("--rate", default="")
     ap.add_argument("--trailer", default="")
     ap.add_argument("--out-name", default="")
+    ap.add_argument("--short-slug", default="", help="override short-link slug (e.g. spyro)")
     ap.add_argument("--no-track", action="store_true", help="do not update video-built.json")
     args = ap.parse_args()
 
@@ -673,7 +684,8 @@ def main() -> int:
     if not isinstance(ov, dict):
         ov = {}
     for key, val in (("hook", args.hook), ("script", args.script), ("cta", args.cta), ("music", args.music),
-                     ("voice", args.voice), ("rate", args.rate), ("trailer", args.trailer), ("out_name", args.out_name)):
+                     ("voice", args.voice), ("rate", args.rate), ("trailer", args.trailer), ("out_name", args.out_name),
+                     ("short_slug", args.short_slug)):
         if val:
             ov[key] = val
     if args.no_music:
@@ -897,27 +909,68 @@ def main() -> int:
     srt_path.write_text("\n".join(srt_lines), encoding="utf-8", newline="\r\n")
 
     body, tags = build_caption(card, spec, ov)
+    link_slug = spec["short_slug"]
+    short_display = spec["short_link"]
+    short_url = pl.short_url(link_slug)
     campaign = f"{today.replace('-', '')}_{(slot or 'video')}"
-    deep = f"{SITE}?utm_source=tiktok&utm_medium=video&utm_campaign={campaign}#signal-{card_id}"
+    anchor = pl.card_anchor(card)
+    # Tracking lives on the short-link page and the platform entry redirects, never in displayed text.
+    tracked_yt = f"{pl.site_url()}?utm_source=youtube&utm_medium=shorts&utm_campaign={campaign}{anchor}"
+    tracked_ig = f"{pl.site_url()}?utm_source=instagram&utm_medium=reels&utm_campaign={campaign}{anchor}"
+    bio_tiktok = pl.short_url("tiktok")
+    bio_ig = pl.short_url("instagram")
+    tiktok_bio_live = (os.environ.get("PLAYSIGNAL_TIKTOK_BIO_ACTIVE") or "").strip() == "1"
+    if tiktok_bio_live:
+        tiktok_note = f"Website-in-bio is live: {bio_tiktok} — pinned comment still carries {short_display}."
+    else:
+        tiktok_note = "Website-in-bio is not clickable at 0 followers (web Edit profile has no Website field; the URL in bio is plain text): do NOT say 'link in bio' or promise a clickable comment link. Pin the comment below; the end card shows the short link."
+    first_line = body.splitlines()[0] if body else spec["title"]
+    yt_title = f"{spec['title']} — {spec.get('subline') or ''} #Shorts".replace("  ", " ").strip()
     facts_txt = "\n".join(f"- {k.title()}: {v}" for k, v in fact_map(card).items())
     kit = f"""PLAYSIGNAL — VIDEO ({slot or 'manual'}) — {spec['date_label']}
 Card: {spec['title']} ({card.get('source', '')})
 Video: {final_path.name}  (1080x1920, {total:.2f}s, 30fps)
 Extras: {srt_path.name}, frame-check-{slug}.png
+Short link: {short_display}  (page: {short_url} — tracking is handled on the page/redirect, no UTM in displayed text)
+Short slug: {link_slug}  (override with --short-slug or "short_slug" in the queue JSON)
 
 VOICEOVER SCRIPT
 ----------------
 {script}
 
-POST CAPTION
-------------
+POST CAPTION (shared body)
+--------------------------
 {body}
 {tags}
 
-PINNED COMMENT (deep link)
---------------------------
-{body.splitlines()[0]}
-{deep}
+TIKTOK (@playsignal0)
+---------------------
+Caption: use POST CAPTION above.
+Pinned comment (paste as first comment, then pin):
+{first_line}
+{short_display}
+Overlay: end card already shows {short_display}.
+Bio/story entry link: {bio_tiktok}  (redirect handles channel tracking)
+Note: {tiktok_note}
+
+YOUTUBE SHORTS
+--------------
+Title: {yt_title}  (trim to <=100 chars, keep #Shorts)
+Description (short link MUST be line 1):
+{short_url}
+{first_line}
+{tags} #Shorts
+Pinned comment:
+{short_url}
+{first_line}
+Tracked hub link (optional, for description footer): {tracked_yt}
+
+INSTAGRAM REELS
+---------------
+Caption: use POST CAPTION above (feed captions are not clickable — don't say "link in bio" unless the bio link is live).
+Bio link (profile): {bio_ig}
+Story link sticker: {short_url}  (sticker text: {short_display})
+Tracked link if needed: {tracked_ig}
 
 FACTS
 -----
@@ -929,14 +982,16 @@ MUSIC
 
 ON-THE-FLY EDIT
 ---------------
-Edit {QUEUE_DIR / (today + '-' + (slot or 'morning') + '.json')}
+Edit ~/Videos/playsignal/queue/{today}-{slot or 'morning'}.json
 then rerun: py make_video.py --auto --slot {slot or 'morning'} --force
-or pass --hook / --script / --cta / --no-music / --override <file>.
+or pass --hook / --script / --cta / --short-slug / --no-music / --override <file>.
 
 POST-PUBLISH CHECKLIST
 ----------------------
-[ ] Posted (TikTok / Shorts / Reels)
-[ ] Pinned comment posted with deep link
+[ ] Overlay / end card shows {short_display}
+[ ] TikTok: posted + pinned comment added with short link
+[ ] YouTube Shorts: description line 1 is {short_url} + pinned comment
+[ ] Instagram: Reel posted + Story link sticker ({short_display}); bio link set only if clickable
 """
     kit_path = out_dir / f"post-kit-{slug}.txt"
     kit_path.write_text(kit, encoding="utf-8")

@@ -32,6 +32,8 @@ jobs:
           DEEPSEEK_MODEL: deepseek-flash
           DEEPSEEK_BASE_URL: https://api.deepseek.com
           DEEPSEEK_THINKING: disabled
+          # Public short domain (repo Variable; defaults to https://playsignal.gg in code).
+          PLAYSIGNAL_BASE_URL: ${{ vars.PLAYSIGNAL_BASE_URL }}
           # Public affiliate IDs are repo Variables (Settings > Secrets and variables > Actions > Variables), not secrets.
           AFFILIATE_AMAZON_TAG: ${{ vars.AFFILIATE_AMAZON_TAG }}
           AFFILIATE_LINKS_JSON: ${{ vars.AFFILIATE_LINKS_JSON }}
@@ -41,15 +43,20 @@ jobs:
         run: |
           python update_data.py
           python make_calendar.py
+          python build_short_links.py
+          python build_short_links.py --check
 
-      - name: Commit updated data.json and calendar
+      - name: Commit updated data, calendar, and short links
         run: |
-          git add data.json CONTENT_CALENDAR.md
+          git add data.json CONTENT_CALENDAR.md links.json robots.txt sitemap.xml index.html
+          for d in $(python -c "import json;print(' '.join(json.load(open('links.json'))['links']))") free steam streaming patches epic tiktok youtube instagram bio privacy contact disclosure; do
+            [ -d "$d" ] && git add -- "$d"
+          done
           if git diff --cached --quiet; then
-            echo "data.json and calendar are already up to date."
+            echo "PlaySignal data, calendar, and short links are already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: refresh playsignal data"
+          git commit -m "chore: refresh playsignal data and short links"
           git push origin "HEAD:${GITHUB_REF_NAME}"

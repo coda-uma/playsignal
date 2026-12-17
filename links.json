@@ -1,0 +1,899 @@
+{
+ "updatedAt": "2026-12-17T14:43:12Z",
+ "links": {
+  "skull-and-bones": {
+   "id": "epic-641526672f1141f68b0c0d2ae293e523",
+   "slug": "skull-and-bones",
+   "title": "Skull and Bones Deluxe Edition",
+   "category": "free",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "epic-641526672f1141f68b0c0d2ae293e523",
+    "title": "Skull and Bones Deluxe Edition",
+    "category": "free",
+    "source": "Epic Games Store",
+    "eyebrow": "Free now · keep forever",
+    "deadline": "Ends today · 11 AM ET",
+    "badge": "FREE NOW",
+    "badgeTone": "lime",
+    "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+    "imageAlt": "Key art for Skull and Bones Deluxe Edition",
+    "why": "Epic Games Store is giving away Skull and Bones Deluxe Edition free until Thu, Dec 17 · 11 AM ET. Claim it once and it is yours to keep.",
+    "facts": [
+     [
+      "Price",
+      "$0 · keep forever"
+     ],
+     [
+      "Claim by",
+      "Thu, Dec 17 · 11 AM ET"
+     ],
+     [
+      "Where",
+      "Epic Games Store · PC"
+     ]
+    ],
+    "link": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+    "linkLabel": "Claim on Epic",
+    "expires": "2026-12-17T16:00:00Z",
+    "date": "2026-12-10T16:00:00Z",
+    "score": 94
+   }
+  },
+  "mystery": {
+   "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
+   "slug": "mystery",
+   "title": "Mystery Game 2 — Holiday Sale 2026",
+   "category": "free",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
+    "title": "Mystery Game 2 — Holiday Sale 2026",
+    "category": "free",
+    "source": "Epic Games Store",
+    "eyebrow": "Next up · mystery drop",
+    "deadline": "Starts today · 11 AM ET",
+    "badge": "NEXT UP",
+    "badgeTone": "amber",
+    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
+    "imageAlt": "Epic Games Store mystery giveaway teaser art",
+    "why": "Epic's next mystery giveaway unlocks Thu, Dec 17 · 11 AM ET and stays free for 24 hours only. Nobody knows the title yet.",
+    "facts": [
+     [
+      "Price",
+      "$0 · mystery title"
+     ],
+     [
+      "Unlocks",
+      "Thu, Dec 17 · 11 AM ET"
+     ],
+     [
+      "Window",
+      "24 hours only"
+     ]
+    ],
+    "link": "https://store.epicgames.com/en-US/free-games",
+    "linkLabel": "Open Epic free games",
+    "expires": "2026-12-17T16:00:00Z",
+    "date": "2026-12-17T16:00:00Z",
+    "score": 88
+   }
+  },
+  "spyro": {
+   "id": "steam-996580",
+   "slug": "spyro",
+   "title": "Spyro Reignited Trilogy",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "steam-996580",
+    "title": "Spyro Reignited Trilogy",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Flash deal · ends soon",
+    "deadline": "Ends today · 1 PM ET",
+    "badge": "−90%",
+    "badgeTone": "pink",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
+    "imageAlt": "Spyro Reignited Trilogy Steam header art",
+    "why": "Spyro Reignited Trilogy is 90% off on Steam: $3.99 instead of $39.99. Same sick burns, same smoldering attitude, now all scaled up in stunning HD, Spyro is back in the Spyro™ Reignited Trilogy! Rekindle the fire with remastered versions of the original three games, Spyro™ the Dragon, Spyro™ 2: Ripto's Rage! and Spyro™: Year of… Ends today · 1 PM ET.",
+    "facts": [
+     [
+      "Price",
+      "$3.99 · was $39.99"
+     ],
+     [
+      "Discount",
+      "90% off"
+     ],
+     [
+      "Ends",
+      "today · 1 PM ET"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/996580/",
+    "linkLabel": "Open on Steam",
+    "expires": "2026-12-17T18:00:00Z",
+    "date": "2026-12-17T14:43:12Z",
+    "score": 97
+   }
+  },
+  "red-dead": {
+   "id": "steam-2668510",
+   "slug": "red-dead",
+   "title": "Red Dead Redemption",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "steam-2668510",
+    "title": "Red Dead Redemption",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Flash deal · ends soon",
+    "deadline": "Ends today · 1 PM ET",
+    "badge": "−60%",
+    "badgeTone": "pink",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header.jpg?t=1781132266",
+    "imageAlt": "Red Dead Redemption Steam header art",
+    "why": "Red Dead Redemption is 60% off on Steam: $19.99 instead of $49.99. Experience the story of former outlaw John Marston as he tracks down the last remaining members of the notorious Van der Linde Gang in the PC debut of the critically acclaimed predecessor to Red Dead Redemption 2. Ends today · 1 PM ET.",
+    "facts": [
+     [
+      "Price",
+      "$19.99 · was $49.99"
+     ],
+     [
+      "Discount",
+      "60% off"
+     ],
+     [
+      "Ends",
+      "today · 1 PM ET"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/2668510/",
+    "linkLabel": "Open on Steam",
+    "expires": "2026-12-17T18:00:00Z",
+    "date": "2026-12-17T14:43:12Z",
+    "score": 97
+   }
+  },
+  "armored-core": {
+   "id": "steam-1888160",
+   "slug": "armored-core",
+   "title": "ARMORED CORE VI FIRES OF RUBICON",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "steam-1888160",
+    "title": "ARMORED CORE VI FIRES OF RUBICON",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Flash deal · ends soon",
+    "deadline": "Ends today · 1 PM ET",
+    "badge": "−50%",
+    "badgeTone": "pink",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+    "imageAlt": "ARMORED CORE VI FIRES OF RUBICON Steam header art",
+    "why": "ARMORED CORE VI FIRES OF RUBICON is 50% off on Steam: $29.99 instead of $59.99. A new action game based on the concept of the ARMORED CORE series that uses the knowledge gained from FromSoftware's recent action game development. Ends today · 1 PM ET.",
+    "facts": [
+     [
+      "Price",
+      "$29.99 · was $59.99"
+     ],
+     [
+      "Discount",
+      "50% off"
+     ],
+     [
+      "Ends",
+      "today · 1 PM ET"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/1888160/",
+    "linkLabel": "Open on Steam",
+    "expires": "2026-12-17T18:00:00Z",
+    "date": "2026-12-17T14:43:12Z",
+    "score": 97
+   }
+  },
+  "marathon": {
+   "id": "steam-3065800",
+   "slug": "marathon",
+   "title": "Marathon",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "steam-3065800",
+    "title": "Marathon",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Flash deal · ends soon",
+    "deadline": "Ends today · 1 PM ET",
+    "badge": "−50%",
+    "badgeTone": "pink",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
+    "imageAlt": "Marathon Steam header art",
+    "why": "Marathon is 50% off on Steam: $19.99 instead of $39.99. A world beyond life and self. Download your consciousness into a bio-cybernetic shell in Bungie’s multiplayer sci-fi shooter. Fight, explore and face the horrors of Tau Ceti IV, with a crew or solo. Every run is a chance to go further than your last body did. Ends today · 1 PM ET.",
+    "facts": [
+     [
+      "Price",
+      "$19.99 · was $39.99"
+     ],
+     [
+      "Discount",
+      "50% off"
+     ],
+     [
+      "Ends",
+      "today · 1 PM ET"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/3065800/",
+    "linkLabel": "Open on Steam",
+    "expires": "2026-12-17T18:00:00Z",
+    "date": "2026-12-17T14:43:12Z",
+    "score": 97
+   }
+  },
+  "resident-evil": {
+   "id": "steam-3764200",
+   "slug": "resident-evil",
+   "title": "Resident Evil Requiem",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "steam-3764200",
+    "title": "Resident Evil Requiem",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Flash deal · ends soon",
+    "deadline": "Ends today · 1 PM ET",
+    "badge": "−43%",
+    "badgeTone": "pink",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+    "imageAlt": "Resident Evil Requiem Steam header art",
+    "why": "Resident Evil Requiem is 43% off on Steam: $39.89 instead of $69.99. Requiem for the dead. Nightmare for the living. Prepare to escape death in a heart-stopping experience that will chill you to your core. Ends today · 1 PM ET.",
+    "facts": [
+     [
+      "Price",
+      "$39.89 · was $69.99"
+     ],
+     [
+      "Discount",
+      "43% off"
+     ],
+     [
+      "Ends",
+      "today · 1 PM ET"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/3764200/",
+    "linkLabel": "Open on Steam",
+    "expires": "2026-12-17T18:00:00Z",
+    "date": "2026-12-17T14:43:12Z",
+    "score": 97
+   }
+  },
+  "pragmata": {
+   "id": "steam-3357650",
+   "slug": "pragmata",
+   "title": "PRAGMATA",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "steam-3357650",
+    "title": "PRAGMATA",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Flash deal · ends soon",
+    "deadline": "Ends today · 1 PM ET",
+    "badge": "−34%",
+    "badgeTone": "pink",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+    "imageAlt": "PRAGMATA Steam header art",
+    "why": "PRAGMATA is 34% off on Steam: $39.59 instead of $59.99. Pragmata is a unique, sci-fi action-adventure game from Capcom. Follow Hugh, a member of an ill-fated investigation team, and Diana, a young android, as they navigate a lunar facility taken over by rogue AI in search of a way to Earth. Ends today · 1 PM ET.",
+    "facts": [
+     [
+      "Price",
+      "$39.59 · was $59.99"
+     ],
+     [
+      "Discount",
+      "34% off"
+     ],
+     [
+      "Ends",
+      "today · 1 PM ET"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/3357650/",
+    "linkLabel": "Open on Steam",
+    "expires": "2026-12-17T18:00:00Z",
+    "date": "2026-12-17T14:43:12Z",
+    "score": 93
+   }
+  },
+  "ted": {
+   "id": "tv-84576-2026-12-17",
+   "slug": "ted",
+   "title": "Ted: The Animated Series · Season 1",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "tv-84576-2026-12-17",
+    "title": "Ted: The Animated Series · Season 1",
+    "category": "streaming",
+    "source": "Peacock",
+    "eyebrow": "Upcoming · Peacock",
+    "deadline": "Streams today",
+    "badge": "TODAY",
+    "badgeTone": "pink",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/643/1609333.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "Ted: The Animated Series poster",
+    "why": "Ted: The Animated Series arrives on Peacock today. The first 8 episodes of Season 1 drop at once. Ted: The Animated Series is a sequel to the Ted and Ted 2 films. Picking up twelve years after the conclusion of the last movie, John…",
+    "facts": [
+     [
+      "Date",
+      "Today"
+     ],
+     [
+      "Platform",
+      "Peacock"
+     ],
+     [
+      "Episode",
+      "Season 1 premiere · 8 episodes"
+     ]
+    ],
+    "link": "https://www.tvmaze.com/shows/84576/ted-the-animated-series",
+    "linkLabel": "View show details",
+    "date": "2026-12-17T12:00:00Z",
+    "score": 96
+   }
+  },
+  "spidey": {
+   "id": "tv-43708-2026-12-18",
+   "slug": "spidey",
+   "title": "Spidey and His Amazing Friends · Season 5",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "tv-43708-2026-12-18",
+    "title": "Spidey and His Amazing Friends · Season 5",
+    "category": "streaming",
+    "source": "Disney+",
+    "eyebrow": "Upcoming · Disney+",
+    "deadline": "Streams tomorrow",
+    "badge": "TOMORROW",
+    "badgeTone": "pink",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283968.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "Spidey and His Amazing Friends poster",
+    "why": "Spidey and His Amazing Friends arrives on Disney+ tomorrow. S5E23–E24 drop together. Our favorite neighborhood web-slinger is used to working solo, but now Peter Parker must discover what it takes to become a truly…",
+    "facts": [
+     [
+      "Date",
+      "Tomorrow"
+     ],
+     [
+      "Platform",
+      "Disney+"
+     ],
+     [
+      "Episode",
+      "S5E23–E24"
+     ]
+    ],
+    "link": "https://www.tvmaze.com/shows/43708/spidey-and-his-amazing-friends",
+    "linkLabel": "View show details",
+    "date": "2026-12-18T12:00:00Z",
+    "score": 92
+   }
+  },
+  "only-murders": {
+   "id": "tv-48830-2026-12-22",
+   "slug": "only-murders",
+   "title": "Only Murders in the Building · S6E5",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "tv-48830-2026-12-22",
+    "title": "Only Murders in the Building · S6E5",
+    "category": "streaming",
+    "source": "Hulu",
+    "eyebrow": "Upcoming · Hulu",
+    "deadline": "Streams Tue, Dec 22",
+    "badge": "DEC 22",
+    "badgeTone": "pink",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "Only Murders in the Building poster",
+    "why": "Only Murders in the Building arrives on Hulu on Tue, Dec 22. The new episode is S6E5. Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their…",
+    "facts": [
+     [
+      "Date",
+      "Tue, Dec 22"
+     ],
+     [
+      "Platform",
+      "Hulu"
+     ],
+     [
+      "Episode",
+      "S6E5"
+     ]
+    ],
+    "link": "https://www.tvmaze.com/shows/48830/only-murders-in-the-building",
+    "linkLabel": "View show details",
+    "date": "2026-12-22T12:00:00Z",
+    "score": 91
+   }
+  },
+  "dragula": {
+   "id": "tv-33234-2026-12-22",
+   "slug": "dragula",
+   "title": "The Boulet Brothers' Dragula · S7E9",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "tv-33234-2026-12-22",
+    "title": "The Boulet Brothers' Dragula · S7E9",
+    "category": "streaming",
+    "source": "Shudder",
+    "eyebrow": "Upcoming · Shudder",
+    "deadline": "Streams Tue, Dec 22",
+    "badge": "DEC 22",
+    "badgeTone": "pink",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "The Boulet Brothers' Dragula poster",
+    "why": "The Boulet Brothers' Dragula arrives on Shudder on Tue, Dec 22. The new episode is S7E9. The Boulet Brothers host a competition of drag performers who don't just push the envelope - they chew it up and spit it out. With…",
+    "facts": [
+     [
+      "Date",
+      "Tue, Dec 22"
+     ],
+     [
+      "Platform",
+      "Shudder"
+     ],
+     [
+      "Episode",
+      "S7E9"
+     ]
+    ],
+    "link": "https://www.tvmaze.com/shows/33234/the-boulet-brothers-dragula",
+    "linkLabel": "View show details",
+    "date": "2026-12-22T12:00:00Z",
+    "score": 89
+   }
+  },
+  "rocky": {
+   "id": "movie-apple-1-i-play-rocky",
+   "slug": "rocky",
+   "title": "I Play Rocky",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "movie-apple-1-i-play-rocky",
+    "title": "I Play Rocky",
+    "category": "streaming",
+    "source": "Apple TV",
+    "eyebrow": "Trending movie · #1 on Apple TV",
+    "deadline": "Top chart · #1 movie",
+    "badge": "#1 MOVIE",
+    "badgeTone": "red",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/600x900bb.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "I Play Rocky movie poster",
+    "why": "I Play Rocky sits at No. 1 on the Apple TV top-movie chart. The electrifying true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds. It is available to rent or buy digitally.",
+    "facts": [
+     [
+      "Chart",
+      "#1 · Apple TV top movies"
+     ],
+     [
+      "Price",
+      "$24.99 · rent or buy"
+     ],
+     [
+      "Format",
+      "Movie · Digital"
+     ]
+    ],
+    "link": "https://itunes.apple.com/us/movie/i-play-rocky/id6828031084?uo=2",
+    "linkLabel": "Open on Apple TV",
+    "date": "2026-11-06T07:00:00Z",
+    "score": 92
+   }
+  },
+  "spider-man": {
+   "id": "movie-apple-2-spider-man-brand-new-day",
+   "slug": "spider-man",
+   "title": "Spider-Man: Brand New Day",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "movie-apple-2-spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "category": "streaming",
+    "source": "Apple TV",
+    "eyebrow": "Trending movie · #2 on Apple TV",
+    "deadline": "Top chart · #2 movie",
+    "badge": "#2 MOVIE",
+    "badgeTone": "amber",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "Spider-Man: Brand New Day movie poster",
+    "why": "Spider-Man: Brand New Day sits at No. 2 on the Apple TV top-movie chart. It's a BRAND NEW DAY for Peter Parker. Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old… It is available to rent or buy digitally.",
+    "facts": [
+     [
+      "Chart",
+      "#2 · Apple TV top movies"
+     ],
+     [
+      "Price",
+      "$19.99 · rent or buy"
+     ],
+     [
+      "Format",
+      "Movie · Digital"
+     ]
+    ],
+    "link": "https://itunes.apple.com/us/movie/spider-man-brand-new-day/id6793590242?uo=2",
+    "linkLabel": "Open on Apple TV",
+    "date": "2026-07-31T07:00:00Z",
+    "score": 90
+   }
+  },
+  "apex-legends": {
+   "id": "patch-1172470-1852363463725892",
+   "slug": "apex-legends",
+   "title": "Apex Legends",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "patch-1172470-1852363463725892",
+    "title": "Apex Legends",
+    "category": "patches",
+    "source": "Steam News",
+    "eyebrow": "Anti-Cheat Enforcement Update - 12/16/2026",
+    "deadline": "Patched Dec 16",
+    "badge": "UPDATE",
+    "badgeTone": "cyan",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
+    "imageAlt": "Apex Legends Steam header art",
+    "why": "Apex Legends shipped a new update on Dec 16, 2026: We are continuing to expand our anti-cheat efforts across all platforms, with a particular focus on addressing unauthorized controller hardware and software that provide…",
+    "facts": [
+     [
+      "Released",
+      "Dec 16, 2026"
+     ],
+     [
+      "Game",
+      "Apex Legends"
+     ],
+     [
+      "Focus",
+      "Anti-Cheat Enforcement Update - 12/16/2026"
+     ]
+    ],
+    "link": "https://store.steampowered.com/news/app/1172470/view/1852363463725892",
+    "linkLabel": "Read full patch notes",
+    "date": "2026-12-16T18:08:31Z",
+    "score": 94
+   }
+  },
+  "counter-strike": {
+   "id": "patch-730-1852363463726828",
+   "slug": "counter-strike",
+   "title": "Counter-Strike 2",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "patch-730-1852363463726828",
+    "title": "Counter-Strike 2",
+    "category": "patches",
+    "source": "Steam News",
+    "eyebrow": "Counter-Strike 2 Update",
+    "deadline": "Patched Dec 16",
+    "badge": "UPDATE",
+    "badgeTone": "cyan",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
+    "imageAlt": "Counter-Strike 2 Steam header art",
+    "why": "Counter-Strike 2 shipped a new update on Dec 16, 2026: \\Champions Autograph Stickers are now available for purchase in the Major Shop, congratulations to FURIA!All stickers in the Major Shop are now on sale.\\CacheFixed a pixel…",
+    "facts": [
+     [
+      "Released",
+      "Dec 16, 2026"
+     ],
+     [
+      "Game",
+      "Counter-Strike 2"
+     ],
+     [
+      "Focus",
+      "Counter-Strike 2 Update"
+     ]
+    ],
+    "link": "https://store.steampowered.com/news/app/730/view/1852363463726828",
+    "linkLabel": "Read full patch notes",
+    "date": "2026-12-16T23:09:53Z",
+    "score": 94
+   }
+  },
+  "vampire-survivors": {
+   "id": "patch-news-3a9a5773fc52",
+   "slug": "vampire-survivors",
+   "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "patch-news-3a9a5773fc52",
+    "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu",
+    "category": "patches",
+    "source": "Eurogamer",
+    "eyebrow": "DLC & announcements",
+    "deadline": "Dlc · Dec 17",
+    "badge": "DLC",
+    "badgeTone": "amber",
+    "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
+    "imageAlt": "Vampire Survivors announces Final Update that's not actually its final update be announcement art",
+    "why": "Eurogamer reports: Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stuff throughout 2027. Vampire Survivors is embarking on the path to end its years of support, starting with one final expansion called Final Update. This is actually not the last piece of content in…",
+    "facts": [
+     [
+      "Released",
+      "Dec 17, 2026"
+     ],
+     [
+      "Source",
+      "Eurogamer"
+     ],
+     [
+      "Focus",
+      "Vampire Survivors announces Final Update…"
+     ]
+    ],
+    "link": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+    "linkLabel": "Read announcement",
+    "date": "2026-12-17T09:48:30Z",
+    "score": 94
+   }
+  },
+  "methodical-games": {
+   "id": "patch-news-541b4f8fe85a",
+   "slug": "methodical-games",
+   "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "patch-news-541b4f8fe85a",
+    "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see",
+    "category": "patches",
+    "source": "Eurogamer",
+    "eyebrow": "DLC & announcements",
+    "deadline": "Dlc · Dec 17",
+    "badge": "DLC",
+    "badgeTone": "amber",
+    "image": "https://assetsio.gnwcdn.com/Halo-2-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "imageAlt": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to le announcement art",
+    "why": "Eurogamer reports: Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios sees leadership shake-up. CJ Cowan, a Bungie veteran, and key figure in Halo history, has joined the Methodical Games team as narrative design director on its as-yet-unrevealed Halo game. Cowan is a…",
+    "facts": [
+     [
+      "Released",
+      "Dec 17, 2026"
+     ],
+     [
+      "Source",
+      "Eurogamer"
+     ],
+     [
+      "Focus",
+      "Methodical Games, the new Halo stewards…"
+     ]
+    ],
+    "link": "https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran",
+    "linkLabel": "Read announcement",
+    "date": "2026-12-17T13:16:30Z",
+    "score": 94
+   }
+  },
+  "dota": {
+   "id": "patch-570-1851729137112094",
+   "slug": "dota",
+   "title": "Dota 2",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "patch-570-1851729137112094",
+    "title": "Dota 2",
+    "category": "patches",
+    "source": "Steam News",
+    "eyebrow": "NEW HERO: BEX & BOGG",
+    "deadline": "Patched Dec 9",
+    "badge": "MAJOR UPDATE",
+    "badgeTone": "cyan",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
+    "imageAlt": "Dota 2 Steam header art",
+    "why": "Dota 2 shipped a new update on Dec 9, 2026: {STEAM_CLAN_LOC_IMAGE}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png Her whole life, everyone's told Bex (junior witch second class) not to summon Bogg Shuggoth (the…",
+    "facts": [
+     [
+      "Released",
+      "Dec 9, 2026"
+     ],
+     [
+      "Game",
+      "Dota 2"
+     ],
+     [
+      "Focus",
+      "NEW HERO: BEX & BOGG"
+     ]
+    ],
+    "link": "https://store.steampowered.com/news/app/570/view/1851729137112094",
+    "linkLabel": "Read full patch notes",
+    "date": "2026-12-09T22:08:52Z",
+    "score": 93
+   }
+  },
+  "team-fortress": {
+   "id": "patch-440-1852363463722683",
+   "slug": "team-fortress",
+   "title": "Team Fortress 2",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "patch-440-1852363463722683",
+    "title": "Team Fortress 2",
+    "category": "patches",
+    "source": "Steam News",
+    "eyebrow": "Team Fortress 2 Update Released",
+    "deadline": "Patched Dec 15",
+    "badge": "UPDATE",
+    "badgeTone": "cyan",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
+    "imageAlt": "Team Fortress 2 Steam header art",
+    "why": "Team Fortress 2 shipped a new update on Dec 15, 2026: Security and stability improvements Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding) Fixed missing BLU team normal map for Mr…",
+    "facts": [
+     [
+      "Released",
+      "Dec 15, 2026"
+     ],
+     [
+      "Game",
+      "Team Fortress 2"
+     ],
+     [
+      "Focus",
+      "Team Fortress 2 Update Released"
+     ]
+    ],
+    "link": "https://store.steampowered.com/news/app/440/view/1852363463722683",
+    "linkLabel": "Read full patch notes",
+    "date": "2026-12-16T01:40:15Z",
+    "score": 90
+   }
+  },
+  "helldivers": {
+   "id": "patch-553850-1851729137114402",
+   "slug": "helldivers",
+   "title": "Helldivers 2",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "patch-553850-1851729137114402",
+    "title": "Helldivers 2",
+    "category": "patches",
+    "source": "Steam News",
+    "eyebrow": "Wings of Annihilation: 8.0.1",
+    "deadline": "Patched Dec 10",
+    "badge": "UPDATE",
+    "badgeTone": "cyan",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
+    "imageAlt": "Helldivers 2 Steam header art",
+    "why": "Helldivers 2 shipped a new update on Dec 10, 2026: Release Captain Morris here to report that Managed Democracy is tenuously restored on Marfark but our megacities on Vernen Wells and Bekvam III still burn! Citizens under…",
+    "facts": [
+     [
+      "Released",
+      "Dec 10, 2026"
+     ],
+     [
+      "Game",
+      "Helldivers 2"
+     ],
+     [
+      "Focus",
+      "Wings of Annihilation: 8.0.1"
+     ]
+    ],
+    "link": "https://store.steampowered.com/news/app/553850/view/1851729137114402",
+    "linkLabel": "Read full patch notes",
+    "date": "2026-12-10T13:00:43Z",
+    "score": 89
+   }
+  },
+  "gta": {
+   "id": "patch-news-ff12ac5aecb9",
+   "slug": "gta",
+   "title": "What to Expect from GTA 6 in 2027",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-17T14:58:50Z",
+   "lastSeen": "2026-12-17T15:01:18Z",
+   "snapshot": {
+    "id": "patch-news-ff12ac5aecb9",
+    "title": "What to Expect from GTA 6 in 2027",
+    "category": "patches",
+    "source": "IGN",
+    "eyebrow": "DLC & announcements",
+    "deadline": "Dlc · Dec 16",
+    "badge": "DLC",
+    "badgeTone": "amber",
+    "image": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-gta6-blogroll-1797342625891.jpg",
+    "imageAlt": "What to Expect from GTA 6 in 2027 announcement art",
+    "why": "IGN reports: What to Expect from GTA 6 in 2027. Grand Theft Auto 6 may have already launched on console, but there's still plenty more to come from Rockstar's latest. From \"sideways expansion\", story DLC, a PC version, and…",
+    "facts": [
+     [
+      "Released",
+      "Dec 16, 2026"
+     ],
+     [
+      "Source",
+      "IGN"
+     ],
+     [
+      "Focus",
+      "What to Expect from GTA 6 in 2027"
+     ]
+    ],
+    "link": "https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027",
+    "linkLabel": "Read announcement",
+    "date": "2026-12-16T18:00:00Z",
+    "score": 94
+   }
+  }
+ }
+}

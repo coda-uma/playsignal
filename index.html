@@ -7,24 +7,24 @@
 <meta name="theme-color" content="#171d25">
 <title>PlaySignal — Discounts &amp; Events | Steam Deals, Epic Free Games, Movies &amp; TV</title>
 <meta name="description" content="PlaySignal tracks Steam deals, Epic free games, trending movies, and TV shows &amp; anime from official sources — direct store links, last-checked timestamps, no account needed.">
-<link rel="canonical" href="https://coda-uma.github.io/playsignal/">
+<link rel="canonical" href="https://playsignal.gg/">
 <meta name="robots" content="index,follow">
 <meta name="author" content="PlaySignal">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PlaySignal">
 <meta property="og:title" content="PlaySignal — Discounts &amp; Events">
 <meta property="og:description" content="Steam deals, Epic free games, and the movies &amp; shows worth watching — checked against official sources, linked straight to the store.">
-<meta property="og:url" content="https://coda-uma.github.io/playsignal/">
-<meta property="og:image" content="https://coda-uma.github.io/playsignal/og-image-v2.png">
+<meta property="og:url" content="https://playsignal.gg/">
+<meta property="og:image" content="https://playsignal.gg/og-image-v2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PlaySignal — free games, real deals, checked every 6 hours">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="PlaySignal — Discounts &amp; Events">
 <meta name="twitter:description" content="Steam deals, Epic free games, and streaming picks — pulled from official sources, checked every 6 hours, linked straight to the store.">
-<meta name="twitter:image" content="https://coda-uma.github.io/playsignal/og-image-v2.png">
+<meta name="twitter:image" content="https://playsignal.gg/og-image-v2.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"PlaySignal","url":"https://coda-uma.github.io/playsignal/","description":"PlaySignal tracks Steam deals, Epic free games, movies, TV shows and anime from official sources, with direct links and last-checked timestamps.","inLanguage":"en"}
+{"@context":"https://schema.org","@type":"WebSite","name":"PlaySignal","url":"https://playsignal.gg/","description":"PlaySignal tracks Steam deals, Epic free games, movies, TV shows and anime from official sources, with direct links and last-checked timestamps.","inLanguage":"en"}
 </script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23171d25'/%3E%3Ccircle cx='30' cy='10' r='3.5' fill='%23ff6d00'/%3E%3Cpath d='M14 11.5 29 20 14 28.5z' fill='%23ff6d00'/%3E%3C/svg%3E">
 <style>
@@ -443,6 +443,29 @@ main{display:block}
   .deal-facts .fact{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
   .deal-facts .fk{margin:0}
 }
+/* Mobile deep-link landing: deal card + big store CTA must be visible at the top, immediately. */
+@media (max-width:860px){
+  body.deal-focus .deal-spotlight{padding:8px 0 72px}
+  body.deal-focus .deal-wrap{width:calc(100% - 20px)}
+  body.deal-focus .deal-nav{margin-bottom:6px}
+  body.deal-focus .deal-back{position:static;min-height:36px;padding:6px 11px;border-color:rgba(102,192,244,.32);background:rgba(102,192,244,.12);color:var(--link);box-shadow:none;font-size:.76rem}
+  body.deal-focus .deal-top{margin-bottom:8px;font-size:.7rem;gap:4px 10px}
+  body.deal-focus .deal-card{grid-template-columns:1fr}
+  body.deal-focus .deal-media{min-height:0;height:132px;max-height:132px;aspect-ratio:auto}
+  body.deal-focus .deal-media.is-poster{min-height:0;height:132px;max-height:132px}
+  body.deal-focus .deal-media #deal-image,body.deal-focus .deal-media.is-poster #deal-image{height:132px;max-height:132px;padding:0;object-fit:cover}
+  body.deal-focus .deal-info{display:flex;flex-direction:column;padding:14px 14px 18px}
+  body.deal-focus .deal-kicker{order:1}
+  body.deal-focus .deal-info h1{order:2;margin:8px 0 3px;font-size:1.45rem}
+  body.deal-focus .deal-deadline{order:3;font-size:.84rem}
+  body.deal-focus .deal-cta{order:4;width:100%;min-height:60px;margin-top:12px;padding:14px 18px;border-radius:7px;font-size:1.14rem;box-shadow:0 12px 26px -12px rgba(var(--accent-rgb),.85)}
+  body.deal-focus .deal-cta-note{order:5;margin-top:6px;font-size:.74rem}
+  body.deal-focus .deal-why{order:6;margin-top:10px;font-size:.89rem;line-height:1.5}
+  body.deal-focus .deal-price{order:7;margin-top:10px}
+  body.deal-focus .deal-facts{order:8;margin-top:10px;grid-template-columns:1fr 1fr}
+  body.deal-focus .deal-trust{order:9;margin-top:12px;padding-top:12px}
+  body.deal-focus .deal-browse{order:10;margin-top:12px}
+}
 
 /* ==========================================================================
    12. FOOTER
@@ -457,6 +480,9 @@ main{display:block}
 .affiliate-disclosure{margin:0 0 10px;font-size:.75rem;line-height:1.6;color:var(--muted)}
 .affiliate-disclosure b{color:#d6e0ea;font-weight:700}
 .affiliate-disclosure:empty{display:none}
+.footer-links{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 10px;font-size:.76rem;font-weight:600}
+.footer-links a{color:var(--ink-soft);text-decoration:none}
+.footer-links a:hover{color:#fff;text-decoration:underline}
 .footer-support{display:inline-flex;align-items:center;gap:7px;margin-top:2px;padding:7px 14px;border:1px solid rgba(var(--accent-rgb),.45);border-radius:999px;background:rgba(var(--accent-rgb),.1);color:#ffd0a6;font-size:.76rem;font-weight:700;text-decoration:none}
 .footer-support:hover{background:rgba(var(--accent-rgb),.22);color:#fff}
 .footer-side{flex:0 1 340px;display:grid;gap:7px;font-size:.75rem;line-height:1.5;color:var(--muted)}
@@ -899,6 +925,14 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
       <div class="footer-brand"><i aria-hidden="true"></i> PlaySignal</div>
       <p class="footer-copy"><b>Last checked:</b> <span id="footer-snapshot">Loading snapshot…</span>. Prices are USD; deadlines are shown in Eastern Time. Deals and giveaways move fast — the official store page is always the final word. Every button opens the official store or source page in a new tab. <b>Sources:</b> <span id="footer-sources">Steam, Epic Games Store, Apple TV, TVmaze, Steam News.</span> PlaySignal is an independent roundup and is not affiliated with Steam, Epic Games, Apple, TVmaze, Hulu, Disney+, Peacock, or the publishers listed.</p>
       <p class="affiliate-disclosure" id="affiliate-disclosure"><b>Disclosure:</b> Some outbound links may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you — and affiliate links are always labeled.</p>
+      <nav class="footer-links" aria-label="PlaySignal links">
+        <a href="steam/">Steam deals</a>
+        <a href="free/">Free games</a>
+        <a href="streaming/">Streaming picks</a>
+        <a href="disclosure/">Affiliate disclosure</a>
+        <a href="privacy/">Privacy</a>
+        <a href="contact/">Contact</a>
+      </nav>
       <a class="footer-support" id="footer-support" href="#" target="_blank" rel="noopener noreferrer" hidden>☕ <span id="footer-support-label">Support PlaySignal</span></a>
     </div>
     <div class="footer-side">

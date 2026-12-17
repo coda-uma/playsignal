@@ -32,6 +32,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+try:
+    import playsignal_links as pl
+except ImportError:  # pragma: no cover - keeps update_data standalone if module removed
+    pl = None
 DATA_FILE = ROOT / "data.json"
 
 STEAM_FEATURED = "https://store.steampowered.com/api/featuredcategories?cc=us&l=en"
@@ -49,7 +54,7 @@ NEWS_FEEDS = [
     ("Eurogamer", "https://www.eurogamer.net/feed"),
     ("Rock Paper Shotgun", "https://www.rockpapershotgun.com/feed"),
 ]
-NEWS_FALLBACK_IMAGE = "https://coda-uma.github.io/playsignal/og-image.png"
+NEWS_FALLBACK_IMAGE = (pl.site_url() + "og-image.png") if pl else "https://playsignal.gg/og-image.png"
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "

@@ -24,6 +24,9 @@ except ImportError:
     sys.exit("Pillow is required: py -m pip install --user pillow")
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+import playsignal_links as pl
+
 W, H = 1080, 1920
 BG = (11, 17, 24)
 BG2 = (18, 29, 41)
@@ -34,7 +37,6 @@ ACCENT = (255, 109, 0)
 ACCENT2 = (255, 154, 46)
 AMBER = (255, 209, 102)
 LIME = (182, 255, 59)
-SITE_HOST = "coda-uma.github.io/playsignal"
 FONT_DIR = Path(os.environ.get("WINDIR", "")) / "Fonts"
 
 
@@ -305,7 +307,7 @@ CATEGORY_TAGS = {
 }
 
 
-def build_caption(card: dict) -> str:
+def build_caption(card: dict, short_link: str = "") -> str:
     title = str(card.get("title") or "").strip()
     source = str(card.get("source") or "store").strip()
     brand = source.split()[0]
@@ -336,7 +338,8 @@ def build_caption(card: dict) -> str:
     for tag in (title_tag, source_tag, *CATEGORY_TAGS.get(cat, ("#GamingDeals", "#Gaming"))):
         if tag not in tags and len(tag) > 2 and len(tags) < 6:
             tags.append(tag)
-    return f"{sentence}\n{' '.join(tags)}"
+    link_line = f"{short_link}\n" if short_link else ""
+    return f"{sentence}\n{link_line}{' '.join(tags)}"
 
 
 # ---- slides ----------------------------------------------------------------
@@ -432,7 +435,7 @@ def make_slide_2(card: dict, art: Image.Image | None) -> Image.Image:
     return canvas.convert("RGB")
 
 
-def make_slide_3(card: dict, cta: str = "FOLLOW FOR DAILY DEALS") -> Image.Image:
+def make_slide_3(card: dict, cta: str = "FOLLOW FOR DAILY DEALS", short_link: str = "") -> Image.Image:
     grad = Image.new("RGB", (1, H))
     grad.putdata([tuple(int(BG2[c] + (BG[c] - BG2[c]) * i / (H - 1)) for c in range(3)) for i in range(H)])
     canvas = grad.resize((W, H)).convert("RGBA")
@@ -462,7 +465,9 @@ def make_slide_3(card: dict, cta: str = "FOLLOW FOR DAILY DEALS") -> Image.Image
     d.text((x0 + 56, y0 + pill_h / 2 - 2), cta, font=cf, fill=BG, anchor="lm")
     draw_arrow(d, x0 + 56 + int(tw) + 18, y0 + pill_h // 2, 46, ACCENT)
 
-    d.text((cx, y0 + pill_h + 62), SITE_HOST, font=load_font("consolab.ttf", 32), fill=SOFT, anchor="ma")
+    display_link = short_link or pl.short_display(pl.resolve_slug(card))
+    lf = fit_single(display_link, "consolab.ttf", W - 120, 40, 24)
+    d.text((cx, y0 + pill_h + 58), display_link, font=lf, fill=(255, 255, 255), anchor="ma")
     d.text((cx, y0 + pill_h + 118), "Free drops · Steam deals · Streaming picks", font=load_font("bahnschrift.ttf", 34), fill=(199, 213, 224, 170), anchor="ma")
 
     title = str(card.get("title") or "").strip()
@@ -480,6 +485,7 @@ def main() -> int:
     ap.add_argument("--out", default="carousel", help="output directory")
     ap.add_argument("--hook", default="", help="override slide 1 hook")
     ap.add_argument("--cta", default="", help="override slide 3 call-to-action pill text")
+    ap.add_argument("--short-slug", default="", help="override short-link slug (e.g. spyro)")
     args = ap.parse_args()
 
     try:
@@ -497,14 +503,17 @@ def main() -> int:
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 
-    slides = [make_slide_1(card, art, hook), make_slide_2(card, art), make_slide_3(card, args.cta)]
+    link_slug = pl.resolve_slug(card, args.short_slug)
+    short_link = pl.short_display(link_slug)
+    slides = [make_slide_1(card, art, hook), make_slide_2(card, art), make_slide_3(card, args.cta, short_link)]
     for i, img in enumerate(slides, 1):
         img.save(out / f"slide-{i}.png", "PNG", optimize=True)
-    caption = build_caption(card)
+    caption = build_caption(card, short_link)
     (out / "caption.txt").write_text(caption + "\n", encoding="utf-8")
 
     print(f"Card: {card['title']} ({card.get('source', '')})")
     print(f"Hook: {hook}")
+    print(f"Short link: {short_link}  (page: {pl.short_url(link_slug)})")
     print(f"Caption:\n{caption}")
     print(f"Wrote 3 slides + caption.txt to {out}")
     return 0

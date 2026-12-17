@@ -10,8 +10,16 @@ playsignal/
 ├── data.json                   # Content snapshot rendered by index.html
 ├── update_data.py              # Stdlib-only Python refresh script
 ├── make_calendar.py            # Builds the 7-day posting calendar from data.json
-├── CONTENT_CALENDAR.md         # Auto-generated 7-day post plan with hooks + links
-├── .github/workflows/refresh.yml  # Runs every 6h, commits data.json + calendar
+├── CONTENT_CALENDAR.md         # Auto-generated 7-day post plan with hooks + short links
+├── playsignal_links.py         # Shared short-domain config + slug registry helpers
+├── build_short_links.py        # Generates /<slug> landing pages, category hubs, redirects, sitemap
+├── links.json                  # Stable slug registry (card id -> short path, active/ended)
+├── index.html                  # HUD + cards + mobile-first deal spotlight
+├── /<slug>/                    # Generated deal landing pages (e.g. spyro/, ted/, mystery/)
+├── /steam/ /free/ /streaming/ /patches/  # Generated category hubs (/epic aliases /free)
+├── /tiktok/ /youtube/ /instagram/ /bio/  # Platform entry redirects (UTMs on redirect)
+├── /privacy/ /contact/ /disclosure/      # Trust pages
+├── .github/workflows/refresh.yml  # Runs every 6h, commits data.json, calendar, short links
 ├── .env.example                # Local configuration template
 ├── .gitignore
 ├── .nojekyll                   # Serve files as-is on GitHub Pages
@@ -95,6 +103,9 @@ You can also copy `.env.example` to `.env` and fill in `DEEPSEEK_API_KEY`; the s
 | `AFFILIATE_LINKS_JSON` | _(none)_ | Optional JSON list of extra affiliate offer templates (see below). |
 | `SUPPORT_URL` | _(none)_ | Optional public tip-jar link (e.g. Ko-fi). Shows a support button in the site footer and is included in the posting calendar. |
 | `SUPPORT_LABEL` | `Support PlaySignal on Ko-fi` | Button text for `SUPPORT_URL`. |
+| `PLAYSIGNAL_BASE_URL` | `https://playsignal.gg` | **Single switch for the public short domain.** Used for overlays, captions, post kits, calendar, landing pages, canonical/OG URLs, sitemap and robots. Set it as a repo Variable (and locally) to change domains. |
+| `PLAYSIGNAL_SITE_URL` | same as base | Optional main hub URL if the hub lives on a different host than the short domain. |
+| `PLAYSIGNAL_TIKTOK_BIO_ACTIVE` | `0` | Set to `1` only after TikTok website-in-bio is visibly clickable; switches the note in generated post kits to the live bio link. |
 
 ## Monetization, analytics, and disclosure
 
@@ -134,34 +145,42 @@ The link is stored in `data.json` under `support`, rendered as a footer button (
 - **Custom endpoint:** set `<meta name="eh-analytics-endpoint" content="https://your-collector.example/events">` in `index.html`; events are sent with `navigator.sendBeacon`.
 - Without a provider, the last 100 events are kept only in the visitor's browser (`localStorage` key `eh_clicks_v1`).
 
-### Sharing and UTM attribution
-- Every card has a share button; the Quick Pitch modal has one too, wired to the current pitch variation.
-- Uses the native share sheet when available, otherwise copies `title — hook + deep link` to the clipboard.
-- Share links automatically include `utm_source=share&utm_medium=social&utm_campaign=signal_<card-id>`.
-- Deep links look like `#signal-<card-id>` and scroll/highlight the matching card on load.
-- For bio links, add `?utm_source=tiktok`, `?utm_source=youtube`, or `?utm_source=instagram`; `page_view` events include `utm_*` parameters when analytics is configured.
+### Short links, sharing, and attribution
+- Public links use the short domain configured by `PLAYSIGNAL_BASE_URL` (default `https://playsignal.gg`), e.g. `playsignal.gg/spyro`, `playsignal.gg/ted`, `playsignal.gg/mystery`, or category hubs like `playsignal.gg/steam`.
+- `build_short_links.py` reads `data.json`, assigns stable slugs via `links.json` + `playsignal_links.py`, and writes:
+  - `/<slug>/index.html` — per-deal landing page with its own title/OG/Twitter metadata, PlaySignal branding, one-line "what this is", the deal card, and a large official-store CTA at the top on mobile (no popups, no redirect chains).
+  - `/steam/`, `/free/` (`/epic/` alias), `/streaming/`, `/patches/` — category hub pages.
+  - `/tiktok/`, `/youtube/`, `/instagram/`, `/bio/` — one-hop entry redirects to the hub with UTM parameters (channel tracking stays on the redirect path).
+  - `/privacy/`, `/contact/`, `/disclosure/` — trust pages linked from the hub footer and every landing page.
+- Tracking runs on the short-link page: `page_view`, `outbound_click`, and `internal_click` events go to Plausible/gtag/dataLayer/`<meta name="eh-analytics-endpoint">` when configured and are otherwise kept in localStorage (`eh_clicks_v1`). Outbound store links get UTM tags on click (Amazon links are left untouched to protect affiliate tags).
+- `make_video.py`, `make_carousel.py`, `make_calendar.py`, and `daily_video.py` import `playsignal_links.py`, so overlays, post kits, captions, and the calendar always show the readable short link (`playsignal.gg/spyro`) while UTMs stay on the redirect/page. Override a slug per build with `--short-slug` or `"short_slug"` in the queue JSON.
+- `make_video.py` write-ups include platform-ready sections: TikTok pinned comment + overlay, YouTube Shorts description line 1 + pinned comment, Instagram bio link + Story link sticker instructions.
+- The main hub's deep-link view (`#signal-<card-id>`) now reorders the mobile layout so the card title and big "Claim on Epic" / "Open on Steam" button are visible at the top of the screen immediately.
 
 ### 7-day posting calendar
-- `make_calendar.py` builds `CONTENT_CALENDAR.md` from `data.json`: two post ideas per day, each with hook/context/payoff/CTA, source link, and a UTM-tagged deep link.
-- The refresh workflow regenerates and commits `CONTENT_CALENDAR.md` alongside `data.json` every 6 hours.
-- Run it locally anytime with `python make_calendar.py` (or `py make_calendar.py` on Windows).
+- `make_calendar.py` builds `CONTENT_CALENDAR.md` from `data.json`: two post ideas per day, each with hook/context/payoff/CTA, source link, short link, and platform link placement notes.
+- The refresh workflow regenerates and commits `CONTENT_CALENDAR.md` + `links.json` + generated short-link pages alongside `data.json` every 6 hours.
+- Run it locally anytime with `python make_calendar.py` (or `py make_calendar.py` on Windows), then `python build_short_links.py --check`.
 
 ### SEO and social cards
-- `index.html` includes canonical, meta description, Open Graph, Twitter Card, and JSON-LD (`WebSite`) tags.
-- `robots.txt`, `sitemap.xml`, and `og-image-v2.png` (the current share card; `og-image.png` is kept so old fallback links keep working) live at the repo root.
-- When you switch to a custom domain, update the absolute URLs in `index.html`, `robots.txt`, and `sitemap.xml`.
+- `index.html` includes canonical, meta description, Open Graph, Twitter Card, and JSON-LD (`WebSite`) tags; `build_short_links.py` syncs those site URLs, `robots.txt`, and `sitemap.xml` to `PLAYSIGNAL_BASE_URL`.
+- Each deal/category page carries its own canonical, title, description, OG/Twitter tags, and JSON-LD.
+- `og-image-v2.png` (1200x630) is the default share image (`og-image.png` is kept so old fallback links keep working), served over HTTPS.
 
-## Custom domain setup (GitHub Pages)
+## Short-domain setup (GitHub Pages custom domain)
 
-1. Buy a domain (or use a subdomain you control).
-2. In **Settings → Pages → Custom domain**, enter `your-domain.com` and save. GitHub creates a `CNAME` file in the repo.
-3. At your DNS provider add:
+1. Buy/point the domain chosen for PlaySignal (default config: `playsignal.gg`).
+2. At the DNS provider add:
    - **Apex/root** `A` records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - **`www`** `CNAME` record: `coda-uma.github.io`
    - Optional `AAAA` records: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
-4. Wait for DNS to verify in **Settings → Pages**, then enable **Enforce HTTPS**.
-5. Replace `https://coda-uma.github.io/playsignal/` in `index.html` (canonical/OG/Twitter/JSON-LD), `robots.txt`, and `sitemap.xml` with your custom domain.
-6. Re-run the refresh workflow so the deploy picks up the change; no CNAME file is needed for the default `github.io` URL.
+3. Wait for DNS to verify, then in **Settings → Pages → Custom domain** enter the domain and enable **Enforce HTTPS**.
+4. Set `PLAYSIGNAL_BASE_URL` (local env and GitHub Actions repo Variable) to your domain, then run:
+   ```bash
+   python build_short_links.py --write-cname
+   ```
+   This writes `CNAME`, syncs `index.html` meta, `robots.txt`, `sitemap.xml`, and rebuilds every short-link page. Only commit `CNAME` once DNS is live — otherwise GitHub Pages redirects the old `github.io` URL to the unconfigured domain.
+5. No `_redirects` file is needed: static `/<slug>/` pages work on GitHub Pages and Cloudflare Pages alike. If hosting later moves to Cloudflare Pages, add the domain there and keep the same generated folder.
 
 ## data.json shape
 

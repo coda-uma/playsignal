@@ -12,9 +12,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT))
+import playsignal_links as pl
+
 DATA_FILE = ROOT / "data.json"
 CALENDAR_FILE = ROOT / "CONTENT_CALENDAR.md"
-SITE_URL = "https://coda-uma.github.io/playsignal/"
 CATEGORY_LABEL = {
     "free": "Free Games",
     "steam": "Steam Deals",
@@ -100,7 +102,7 @@ def build_markdown(signals: list[dict], updated: str, support: dict | None = Non
         "",
         f"_Generated from `data.json` (snapshot {updated or 'unknown'}). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._",
         "",
-        "**How to use:** open a card on the site → Quick Pitch → Copy script → film/record with voiceover → post with the deep link below. Deep links carry `utm_source=calendar` so analytics shows which day drove traffic.",
+        f"**How to use:** open a card on the site → Quick Pitch → Copy script → film/record with voiceover → post with the short link below (`{pl.display_base()}/<deal>`). Displayed links stay clean; tracking runs on the short-link page and platform entry redirects.",
         "",
     ]
     for day_index, day_cards in enumerate(week):
@@ -111,8 +113,9 @@ def build_markdown(signals: list[dict], updated: str, support: dict | None = Non
             category = str(card.get("category") or "")
             label = CATEGORY_LABEL.get(category, category.title() or "Signal")
             parts = pitch_of(card)
-            campaign = f"calendar_day{day_index + 1}_{slot_index + 1}"
-            deep_link = f"{SITE_URL}?utm_source=calendar&utm_medium=content&utm_campaign={campaign}#signal-{card['id']}"
+            link_slug = pl.resolve_slug(card)
+            short_url = pl.short_url(link_slug)
+            short_display = pl.short_display(link_slug)
             lines.extend([
                 f"### {label}: {card.get('title', 'Untitled')}",
                 f"- **Status:** {card.get('badge', '')} — {card.get('deadline', '')}",
@@ -121,19 +124,24 @@ def build_markdown(signals: list[dict], updated: str, support: dict | None = Non
                 f"- **Context:** {parts['context']}",
                 f"- **Payoff:** {parts['payoff']}",
                 f"- **CTA:** {parts['cta']}",
-                f"- **Deep link:** {deep_link}",
+                f"- **Short link:** {short_url}  ({short_display})",
+                f"- **YouTube Shorts:** description line 1 = {short_url}; pinned comment = same link",
+                f"- **TikTok:** pinned comment = {short_display}; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live",
+                f"- **Instagram:** Story link sticker = {short_url}; bio link = {pl.short_url('instagram')}",
                 f"- **Source:** {card.get('link', '')}",
                 *offer_lines(card),
                 "- [ ] Script copied",
                 "- [ ] Clip filmed / edited",
                 "- [ ] Posted (TikTok / Shorts / Reels)",
-                "- [ ] Pinned comment: deep link + support link",
+                "- [ ] Pinned comment: short link + support link",
                 "",
             ])
     lines.extend([
         "---",
         "",
-        "**Tip:** use your own bio link with `?utm_source=tiktok`, `?utm_source=youtube`, or `?utm_source=instagram` so analytics separates channels.",
+        f"**Tip:** use the platform entry links in bios so tracking separates channels without UTM soup: {pl.short_url('tiktok')}, {pl.short_url('youtube')}, {pl.short_url('instagram')}.",
+        "",
+        f"_Short-link base: `{pl.base_url()}` (set `PLAYSIGNAL_BASE_URL` to switch domains; pages are rebuilt by `build_short_links.py`)._",
         "",
     ])
     if isinstance(support, dict) and support.get("url"):

@@ -4,6 +4,9 @@
 Scheduled by the three PlaySignal video automations (morning/midday/evening).
 Never crashes the schedule on a network hiccup: stale or unchanged data still
 lets make_video.py pick the best live card (expired cards are filtered out).
+
+Also regenerates the posting calendar, short-link pages, and link registry so
+the built video/post kit always uses the current short domain and slugs.
 """
 from __future__ import annotations
 
@@ -36,21 +39,35 @@ def data_age_hours() -> float:
 
 
 def main() -> int:
+    argv = list(sys.argv[1:])
     slot = "midday"
-    for i, a in enumerate(sys.argv[1:]):
-        if a == "--slot" and i + 2 <= len(sys.argv[1:]):
-            slot = sys.argv[1:][i + 1]
+    passthrough: list[str] = []
+    i = 0
+    while i < len(argv):
+        if argv[i] == "--slot" and i + 1 < len(argv):
+            slot = argv[i + 1]
+            i += 2
+            continue
+        passthrough.append(argv[i])
+        i += 1
     # 1) pull fresh data/calendar if a remote is configured (best effort)
     pull = run(["git", "pull", "--ff-only"], timeout=60)
     if pull is not None and pull.returncode != 0:
         print("[daily] git pull unavailable; using local data")
     # 2) if local data is stale, refresh directly (best effort)
+    refreshed = False
     if data_age_hours() > 5.0:
         r = run([sys.executable, str(ROOT / "update_data.py")], timeout=240)
+        refreshed = r is not None and r.returncode == 0
         if r is not None and r.returncode != 0:
             print("[daily] data refresh failed; continuing with existing data.json")
-    # 3) build the slot video (respects queue overrides + tracker)
-    r = run([sys.executable, str(ROOT / "make_video.py"), "--auto", "--slot", slot], timeout=600)
+    # 3) keep calendar + short-link pages/registry in sync (best effort)
+    for script in ("make_calendar.py", "build_short_links.py"):
+        r = run([sys.executable, str(ROOT / script)], timeout=120)
+        if r is not None and r.returncode != 0:
+            print(f"[daily] {script} failed; continuing with existing pages")
+    # 4) build the slot video (respects queue overrides + tracker; extra flags forwarded e.g. --force)
+    r = run([sys.executable, str(ROOT / "make_video.py"), "--auto", "--slot", slot, *passthrough], timeout=600)
     if r is not None:
         sys.stdout.write(r.stdout or "")
         sys.stderr.write(r.stderr or "")
