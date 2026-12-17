@@ -182,7 +182,7 @@ def draw_header(canvas: Image.Image, card: dict, page: str | None = None) -> Non
     for ch in "PLAYSIGNAL":
         d.text((tx, y), ch, font=fnt, fill=INK)
         tx += fnt.getlength(ch) + 3
-    badge = str(card.get("badge") or "").strip().upper()
+    badge = str(card.get("badge") or "").strip().replace("−", "-").replace("–", "-").upper()
     if badge and page is None:
         bf = load_font("bahnschrift.ttf", 32, bold=True)
         tw = bf.getlength(badge)
@@ -214,9 +214,13 @@ def deadline_display(card: dict) -> str:
     return dl or "soon"
 
 
-def short_title(title: str, max_words: int = 4) -> str:
-    """Compact a game title for a punchy hook (drop subtitles, keep roman numeral)."""
-    head = re.split(r"\s*[:—]\s*|\s+-\s+", str(title or "").strip())[0]
+def short_title(title: str, max_words: int = 4, split_colon: bool = True) -> str:
+    """Compact a title for a punchy hook (drop subtitle/season tags, keep roman numeral)."""
+    head = re.split(r"\s*[·•]\s*", str(title or "").strip())[0]
+    if split_colon:
+        head = re.split(r"\s*[:—]\s*|\s+-\s+", head)[0]
+    else:
+        head = re.sub(r"\s+[-—]\s+S\d+.*$", "", head)
     head = re.sub(r"\bGrand Theft Auto\s+(V|VI|IV)\b", r"GTA \1", head, flags=re.I)
     words = head.split()
     roman = re.compile(r"^(II|III|IV|V|VI|VII|VIII|IX|X)$", re.I)
@@ -226,30 +230,79 @@ def short_title(title: str, max_words: int = 4) -> str:
             break
     else:
         words = words[:max_words]
-    return " ".join(words).upper()
+    return " ".join(words).upper().rstrip(":")
+
+
+def fact_map(card: dict) -> dict:
+    return {label.strip().lower(): value.strip() for label, value in facts(card)}
 
 
 def build_hook(card: dict) -> str:
     cat = str(card.get("category") or "").lower()
-    if cat == "free":
-        return f"FREE UNTIL {deadline_display(card).upper()}"
+    title = str(card.get("title") or "")
     badge = str(card.get("badge") or "")
+    if cat == "free":
+        name = short_title(title)
+        return f"{name} IS FREE" if name else "FREE GAME ALERT"
     if cat == "steam":
         m = re.search(r"(\d+)\s*%", badge.replace("−", "-"))
-        name = short_title(card.get("title") or "")
+        name = short_title(title)
         if m and name:
-            return f"{name} {m.group(1)}% OFF NOW"
+            return f"{name} {m.group(1)}% OFF"
         if m:
             return f"{m.group(1)}% OFF RIGHT NOW"
+    if cat == "streaming":
+        name = short_title(title, max_words=6, split_colon=False)
+        if name:
+            return name
     return badge.strip().upper() or "WORTH A LOOK"
 
 
+def build_subline(card: dict) -> str:
+    """Second-line detail under the slide-1 hook (deadline, price, or where/when)."""
+    cat = str(card.get("category") or "").lower()
+    fm = fact_map(card)
+    if cat == "free":
+        return f"FREE UNTIL {deadline_display(card).upper()}"
+    if cat == "steam":
+        price = fm.get("price", "").split("·")[0].strip()
+        ends = deadline_display(card).upper()
+        parts = [p for p in (price, f"ENDS {ends}" if ends else "") if p]
+        return "  ·  ".join(parts)
+    if cat == "streaming":
+        badge = str(card.get("badge") or "").strip().upper()
+        brand = str(card.get("source") or "").strip().upper()
+        if badge and brand:
+            return f"{badge} ON {brand}"
+    eyebrow = str(card.get("eyebrow") or "").strip()
+    return eyebrow.upper() if eyebrow else ""
+
+
 def short_line(card: dict) -> str:
+    why = str(card.get("why") or "").strip()
+    if why:
+        return re.split(r"(?<=[.!?])\s", why)[0]
     eyebrow = str(card.get("eyebrow") or "").strip()
     if eyebrow:
         return " — ".join(p.strip() for p in eyebrow.split("·") if p.strip())
-    why = str(card.get("why") or "").strip()
-    return re.split(r"(?<=[.!?])\s", why)[0] if why else ""
+    return ""
+
+
+SOURCE_TAGS = {
+    "epic games store": "#EpicGames",
+    "steam": "#Steam",
+    "peacock": "#Peacock",
+    "hulu": "#Hulu",
+    "disney+": "#DisneyPlus",
+    "apple tv": "#AppleTV",
+}
+
+CATEGORY_TAGS = {
+    "free": ("#FreeGames", "#FreeGame", "#EpicFreeGames", "#PCGaming"),
+    "steam": ("#SteamDeals", "#SteamSale", "#PCGaming", "#GamingDeals"),
+    "streaming": ("#Streaming", "#TVShows", "#Movies", "#WhatToWatch"),
+    "patches": ("#PatchNotes", "#GamingNews", "#Gaming"),
+}
 
 
 def build_caption(card: dict) -> str:
@@ -257,31 +310,33 @@ def build_caption(card: dict) -> str:
     source = str(card.get("source") or "store").strip()
     brand = source.split()[0]
     cat = str(card.get("category") or "").lower()
-    if cat == "free":
-        sentence = f"{title} is free on {brand} until {deadline_display(card)}."
-    elif cat == "steam":
-        m = re.search(r"(\d+)\s*%", str(card.get("badge") or "").replace("−", "-"))
-        if m:
-            sentence = f"{title} is {m.group(1)}% off on {brand} right now."
-        else:
-            sentence = f"{title} is on sale on {brand} right now."
-    else:
-        sentence = f"{title} is worth a look on {brand} right now."
+    fm = fact_map(card)
+    ends = deadline_display(card)
 
-    words = re.findall(r"[A-Za-z0-9]+", title)
-    title_tag = "#" + "".join(w[0].upper() + w[1:] for w in words[:3]) if words else "#Gaming"
-    source_tag = "#" + "".join(w[0].upper() + w[1:] for w in re.findall(r"[A-Za-z0-9]+", source)[:2])
-    third = {"free": "#FreeGames", "steam": "#SteamDeals", "streaming": "#Streaming"}.get(cat, "#GamingDeals")
+    if cat == "free":
+        sentence = f"{title} is FREE on {brand} until {ends} — claim it once and it's yours to keep. 🎮"
+    elif cat == "steam":
+        pct = re.search(r"(\d+)\s*%", str(card.get("badge") or "").replace("−", "-"))
+        price = ", ".join(p.strip() for p in fm.get("price", "").split("·") if p.strip())
+        deal = f"{pct.group(1)}% off" if pct else "on sale"
+        sentence = f"{title} is {deal} on Steam right now — {price}. Ends {ends}. 🎮" if price else f"{title} is {deal} on Steam right now. Ends {ends}. 🎮"
+    else:
+        why = str(card.get("why") or "").strip()
+        if why:
+            sentence = why if why[-1] in ".!?" else why + "."
+        else:
+            sentence = f"{title} is worth a look on {brand} right now."
+
+    tag_title = re.split(r"\s*[·•]\s*", title)[0]
+    stop = {"the", "of", "a", "an", "in", "on", "to", "for"}
+    words = [w for w in re.findall(r"[A-Za-z0-9]+", tag_title) if w.lower() not in stop][:4]
+    title_tag = "#" + "".join(w[0].upper() + w[1:] for w in words) if words else "#Gaming"
+    source_tag = SOURCE_TAGS.get(source.lower()) or ("#" + "".join(w[0].upper() + w[1:] for w in re.findall(r"[A-Za-z0-9]+", source)[:2]))
     tags = []
-    for tag in (title_tag, source_tag, third):
-        if tag not in tags and len(tag) > 1:
+    for tag in (title_tag, source_tag, *CATEGORY_TAGS.get(cat, ("#GamingDeals", "#Gaming"))):
+        if tag not in tags and len(tag) > 2 and len(tags) < 6:
             tags.append(tag)
-    for pad in ("#Gaming", "#Deals"):
-        if len(tags) >= 3:
-            break
-        if pad not in tags:
-            tags.append(pad)
-    return f"{sentence}\n{' '.join(tags[:3])}"
+    return f"{sentence}\n{' '.join(tags)}"
 
 
 # ---- slides ----------------------------------------------------------------
@@ -301,9 +356,12 @@ def make_slide_1(card: dict, art: Image.Image | None, hook: str) -> Image.Image:
     title_f = load_font("bahnschrift.ttf", 58, bold=True)
     title_lines = wrap_text(str(card.get("title") or ""), title_f, max_w)[:2]
     title_h = len(title_lines) * int(title_f.size * 1.25)
+    sub = build_subline(card)
+    sub_f = load_font("bahnschrift.ttf", 46, bold=True)
+    sub_h = int(sub_f.size * 1.5) if sub else 0
     gap = 46
     block_h = len(lines) * line_h
-    y = max(700, 1650 - title_h - gap - block_h)
+    y = max(680, 1650 - title_h - gap - block_h - sub_h)
 
     d = ImageDraw.Draw(canvas)
     d.rectangle([64, y - 52, 64 + 130, y - 38], fill=ACCENT)
@@ -315,6 +373,9 @@ def make_slide_1(card: dict, art: Image.Image | None, hook: str) -> Image.Image:
     for line in title_lines:
         d.text((66, y), line, font=title_f, fill=SOFT)
         y += int(title_f.size * 1.25)
+    if sub:
+        y += 10
+        d.text((66, y), sub, font=sub_f, fill=AMBER)
 
     d.text((64, H - 92), "1 / 3", font=load_font("consolab.ttf", 32), fill=(199, 213, 224, 200))
     swipe_f = load_font("consolab.ttf", 34)
@@ -371,7 +432,7 @@ def make_slide_2(card: dict, art: Image.Image | None) -> Image.Image:
     return canvas.convert("RGB")
 
 
-def make_slide_3(card: dict) -> Image.Image:
+def make_slide_3(card: dict, cta: str = "FOLLOW FOR DAILY DEALS") -> Image.Image:
     grad = Image.new("RGB", (1, H))
     grad.putdata([tuple(int(BG2[c] + (BG[c] - BG2[c]) * i / (H - 1)) for c in range(3)) for i in range(H)])
     canvas = grad.resize((W, H)).convert("RGBA")
@@ -390,8 +451,10 @@ def make_slide_3(card: dict) -> Image.Image:
     d = ImageDraw.Draw(canvas)
     d.rectangle([cx - 90, 980, cx + 90, 990], fill=ACCENT2)
 
-    cta = "LINK IN BIO"
+    cta = cta.strip().upper() or "FOLLOW FOR DAILY DEALS"
     cf = load_font("impact.ttf", 74)
+    while cf.getlength(cta) + 150 > W - 110 and cf.size > 36:
+        cf = load_font("impact.ttf", cf.size - 2)
     tw = cf.getlength(cta)
     pill_w, pill_h = int(tw + 150), 132
     x0, y0 = cx - pill_w // 2, 1110
@@ -416,6 +479,7 @@ def main() -> int:
     ap.add_argument("--index", type=int, default=0, help="card index in signals (default 0 = top card)")
     ap.add_argument("--out", default="carousel", help="output directory")
     ap.add_argument("--hook", default="", help="override slide 1 hook")
+    ap.add_argument("--cta", default="", help="override slide 3 call-to-action pill text")
     args = ap.parse_args()
 
     try:
@@ -433,7 +497,7 @@ def main() -> int:
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
 
-    slides = [make_slide_1(card, art, hook), make_slide_2(card, art), make_slide_3(card)]
+    slides = [make_slide_1(card, art, hook), make_slide_2(card, art), make_slide_3(card, args.cta)]
     for i, img in enumerate(slides, 1):
         img.save(out / f"slide-{i}.png", "PNG", optimize=True)
     caption = build_caption(card)
