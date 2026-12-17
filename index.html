@@ -184,6 +184,27 @@ body.retro-crt #hub-content,body.retro-crt .deal-spotlight,body.retro-crt .site-
 .btn-chime.ring .ic{transform-origin:50% 15%;animation:bellRing .5s ease}
 @keyframes bellRing{0%,100%{transform:rotate(0)}25%{transform:rotate(-14deg)}55%{transform:rotate(11deg)}80%{transform:rotate(-5deg)}}
 body.reduce-motion .btn-chime.ring .ic{animation:none}
+.btn-chime.wobble{animation:chimeWobble .24s ease}
+@keyframes chimeWobble{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(-2px,1px) rotate(-1.8deg)}60%{transform:translate(2px,-1px) rotate(1.4deg)}}
+.btn-chime.boom{border-color:rgba(255,157,61,.7);background:rgba(64,26,8,.85);color:#ffd166;text-shadow:0 0 10px rgba(255,140,40,.5);cursor:default}
+/* Yamcha crater overlay — the "Get email alerts" button's final form */
+.yamcha-burst{position:fixed;inset:0;z-index:140;display:flex;align-items:center;justify-content:center;padding:18px;background:radial-gradient(circle at 50% 45%,rgba(255,214,102,.26),rgba(8,5,2,.84) 68%);opacity:0;pointer-events:none;transition:opacity .25s ease;-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);overflow:hidden}
+.yamcha-burst.open{opacity:1;pointer-events:auto}
+.yamcha-burst::before{content:'';position:absolute;width:130vmax;height:130vmax;border-radius:50%;background:radial-gradient(circle,rgba(255,235,160,.9) 0%,rgba(255,150,40,.55) 26%,rgba(255,90,20,0) 60%);transform:scale(0);opacity:0;pointer-events:none}
+.yamcha-burst.open::before{animation:yamchaRing .8s cubic-bezier(.15,.75,.3,1) forwards}
+@keyframes yamchaRing{0%{transform:scale(.04);opacity:1}100%{transform:scale(1);opacity:0}}
+.yamcha-card{position:relative;z-index:1;width:min(640px,100%);max-height:100%;overflow:hidden;border-radius:10px;border:2px solid rgba(255,170,70,.85);background:#1a0f06;box-shadow:0 0 0 6px rgba(255,140,40,.16),0 0 70px 18px rgba(255,120,20,.5),0 30px 80px rgba(0,0,0,.8);transform:scale(.82) rotate(-1.5deg);transition:transform .3s cubic-bezier(.2,1.5,.4,1)}
+.yamcha-burst.open .yamcha-card{transform:scale(1) rotate(-1.5deg)}
+.yamcha-card.flash::after{content:'';position:absolute;inset:0;background:#fff7d6;animation:yamchaFlash .55s ease-out forwards;pointer-events:none}
+@keyframes yamchaFlash{0%{opacity:1}100%{opacity:0}}
+.yamcha-card.fizzle{animation:yamchaFizzle 1.05s ease}
+@keyframes yamchaFizzle{0%{transform:scale(1) rotate(-1.5deg)}12%{transform:scale(1.018) rotate(-2.6deg)}28%{transform:scale(.986) rotate(-.7deg)}45%{transform:scale(1.008) rotate(-2deg)}65%{transform:scale(.997) rotate(-1.1deg)}100%{transform:scale(1) rotate(-1.5deg)}}
+.yamcha-card img{display:block;width:100%;height:auto}
+.yamcha-caption{display:flex;flex-direction:column;gap:3px;padding:12px 16px 14px;background:linear-gradient(180deg,#241207,#120a04);border-top:1px solid rgba(255,170,70,.35);font-family:var(--font-mono);text-align:center}
+.yamcha-caption b{font-size:.92rem;letter-spacing:.08em;text-transform:uppercase;color:#ffd166}
+.yamcha-caption span{font-size:.72rem;color:#d8b98f}
+body.reduce-motion .btn-chime.wobble,body.reduce-motion .yamcha-card.fizzle,body.reduce-motion .yamcha-card.flash::after,body.reduce-motion .yamcha-burst.open::before{animation:none !important}
+body.reduce-motion .yamcha-burst,body.reduce-motion .yamcha-card{transition:none}
 .hero-hot{position:relative;min-width:0;padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(30,49,72,.95) 0%,rgba(14,20,27,.97) 100%);border:1px solid rgba(102,192,244,.32);box-shadow:0 26px 54px -24px rgba(0,0,0,.92),inset 0 1px 0 rgba(255,255,255,.05);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .hero-hot::before{content:'';position:absolute;inset:-1px;z-index:0;border-radius:inherit;pointer-events:none;background:radial-gradient(480px 180px at 88% 0%,rgba(var(--accent-rgb),.2),transparent 70%)}
 .hero-hot > *{position:relative;z-index:1}
@@ -638,7 +659,7 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
   .ticker-track,.live-dot,.bg-aurora::before,.bg-aurora::after,.bg-grid{animation:none !important}
   .ticker{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
   .ticker-group[aria-hidden="true"]{display:none}
-  .card,.pick,.patch-card,.btn-hero,.btn-store,.deal-cta,.theme-card,.switch,.drawer,.btn-chime .ic{transition:none !important;animation:none !important}
+  .card,.pick,.patch-card,.btn-hero,.btn-store,.deal-cta,.theme-card,.switch,.drawer,.btn-chime .ic,.yamcha-burst,.yamcha-card{transition:none !important;animation:none !important}
   .card:hover,.pick:hover,.patch-card:hover{transform:none}
   .card:hover .media img.cover,.pick:hover .media img.cover,.card:hover .media img.poster-img{transform:none}
 }
@@ -1040,6 +1061,15 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
   </div>
 </aside>
 <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+<div class="yamcha-burst" id="yamcha-burst" role="dialog" aria-modal="true" aria-label="Email alerts exploded" aria-hidden="true">
+  <div class="yamcha-card" id="yamcha-card">
+    <img src="yamcha-crater.jpg" alt="Yamcha knocked out in a crater" width="640" height="361" loading="lazy" decoding="async">
+    <div class="yamcha-caption">
+      <b>Ding! ...too much ding.</b>
+      <span>Email alerts fizzled out. Click anywhere to let them respawn.</span>
+    </div>
+  </div>
+</div>
 <script>
 'use strict';
 
@@ -2454,47 +2484,151 @@ let SUPPORT = null;
   }
   function openCustomizer() { openDrawer($('#customizer')); }
 
-  /* "Get email alerts" dud button — plays a cute chime and says coming soon */
+  /* "Get email alerts" dud button — plays a cute chime, says coming soon, and explodes into a Yamcha crater if you keep poking it */
   let chimeCtx = null;
-  function playCuteChime() {
+  function ensureAudio() {
     const AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) return false;
+    if (!AC) return null;
     try {
       if (!chimeCtx) chimeCtx = new AC();
       if (chimeCtx.state === 'suspended') chimeCtx.resume();
-      const now = chimeCtx.currentTime + 0.02;
+      return chimeCtx;
+    } catch { return null; }
+  }
+  function playCuteChime(step = 0) {
+    const ctx = ensureAudio();
+    if (!ctx) return false;
+    try {
+      const now = ctx.currentTime + 0.02;
+      const shift = Math.pow(2, Math.min(step, 6) / 12);
       const notes = [[1318.51, 0], [1567.98, 0.09], [2093.0, 0.18]];
       notes.forEach(([freq, offset]) => {
-        const osc = chimeCtx.createOscillator();
-        const gain = chimeCtx.createGain();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
         osc.type = 'triangle';
-        osc.frequency.setValueAtTime(freq, now + offset);
+        osc.frequency.setValueAtTime(freq * shift, now + offset);
         gain.gain.setValueAtTime(0.0001, now + offset);
         gain.gain.exponentialRampToValueAtTime(0.16, now + offset + 0.015);
         gain.gain.exponentialRampToValueAtTime(0.0001, now + offset + 0.32);
-        osc.connect(gain); gain.connect(chimeCtx.destination);
+        osc.connect(gain); gain.connect(ctx.destination);
         osc.start(now + offset); osc.stop(now + offset + 0.34);
       });
+      return true;
+    } catch { return false; }
+  }
+  function playBoomFizzle() {
+    const ctx = ensureAudio();
+    if (!ctx) return false;
+    try {
+      const now = ctx.currentTime + 0.02;
+      const rate = ctx.sampleRate;
+      /* boom: muffled noise burst */
+      const blen = Math.floor(rate * 0.85);
+      const bbuf = ctx.createBuffer(1, blen, rate);
+      const bd = bbuf.getChannelData(0);
+      for (let i = 0; i < blen; i++) { const t = i / blen; bd[i] = (Math.random() * 2 - 1) * Math.pow(1 - t, 2.4); }
+      const bsrc = ctx.createBufferSource(); bsrc.buffer = bbuf;
+      const lp = ctx.createBiquadFilter(); lp.type = 'lowpass';
+      lp.frequency.setValueAtTime(2400, now); lp.frequency.exponentialRampToValueAtTime(160, now + 0.6);
+      const bg = ctx.createGain(); bg.gain.setValueAtTime(0.55, now); bg.gain.exponentialRampToValueAtTime(0.0001, now + 0.8);
+      bsrc.connect(lp); lp.connect(bg); bg.connect(ctx.destination); bsrc.start(now);
+      /* sub thump underneath */
+      const thump = ctx.createOscillator(); const tg = ctx.createGain();
+      thump.type = 'sine';
+      thump.frequency.setValueAtTime(150, now); thump.frequency.exponentialRampToValueAtTime(36, now + 0.45);
+      tg.gain.setValueAtTime(0.5, now); tg.gain.exponentialRampToValueAtTime(0.0001, now + 0.62);
+      thump.connect(tg); tg.connect(ctx.destination); thump.start(now); thump.stop(now + 0.64);
+      /* fizzle: bandpassed hiss trailing off into nothing */
+      const flen = Math.floor(rate * 1.35);
+      const fbuf = ctx.createBuffer(1, flen, rate);
+      const fd = fbuf.getChannelData(0);
+      let last = 0;
+      for (let i = 0; i < flen; i++) { const t = i / flen; last = last * 0.62 + (Math.random() * 2 - 1) * 0.38; fd[i] = last * Math.pow(1 - t, 1.6); }
+      const fsrc = ctx.createBufferSource(); fsrc.buffer = fbuf;
+      const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.Q.value = 0.9;
+      bp.frequency.setValueAtTime(4200, now + 0.12); bp.frequency.exponentialRampToValueAtTime(700, now + 1.35);
+      const fg = ctx.createGain();
+      fg.gain.setValueAtTime(0.0001, now); fg.gain.exponentialRampToValueAtTime(0.22, now + 0.16); fg.gain.exponentialRampToValueAtTime(0.0001, now + 1.5);
+      fsrc.connect(bp); bp.connect(fg); fg.connect(ctx.destination); fsrc.start(now + 0.1);
       return true;
     } catch { return false; }
   }
   function initAlertChime() {
     const triggers = $$('#alert-chime, [data-alert-chime]');
     if (!triggers.length) return;
+    const BOOM_AT = 5;       // rapid pokes before it goes boom
+    const STREAK_MS = 3500;  // pause longer than this and the streak resets
+    const LINES = [
+      'Ding! Email alerts are coming soon.',
+      'Ding! Email alerts are coming soon.',
+      'Ding ding! Okay, that is enough.',
+      'Careful... it is starting to smoke.'
+    ];
+    const btn = $('#alert-chime');
+    const burst = $('#yamcha-burst');
+    const card = $('#yamcha-card');
+    const btnHTML = btn ? btn.innerHTML : '';
+    let streak = 0, lastClick = 0, exploded = false, closeTimer = 0, focusBeforeBoom = null;
+    function closeBurst(restoreFocus = true) {
+      if (!burst || !burst.classList.contains('open')) return;
+      clearTimeout(closeTimer);
+      burst.classList.remove('open');
+      burst.setAttribute('aria-hidden', 'true');
+      exploded = false; streak = 0;
+      if (btn) { btn.innerHTML = btnHTML; btn.classList.remove('boom', 'wobble', 'ring'); btn.disabled = false; }
+      if (card) card.classList.remove('fizzle', 'flash');
+      if (restoreFocus && focusBeforeBoom && typeof focusBeforeBoom.focus === 'function') {
+        try { focusBeforeBoom.focus({ preventScroll: true }); } catch { /* element gone */ }
+      }
+      focusBeforeBoom = null;
+      toast('Email alerts respawned. Still just a chime.');
+    }
+    function boom(trigger) {
+      exploded = true; streak = 0;
+      focusBeforeBoom = trigger || btn;
+      if (btn) {
+        btn.disabled = true;
+        btn.classList.remove('ring', 'wobble');
+        btn.classList.add('boom');
+        btn.innerHTML = '<span aria-hidden="true">&#128165;</span> Yamcha&rsquo;d';
+      }
+      playBoomFizzle();
+      if (burst && card) {
+        card.classList.remove('fizzle', 'flash');
+        void card.offsetWidth;
+        card.classList.add('flash');
+        burst.classList.add('open');
+        burst.setAttribute('aria-hidden', 'false');
+        setTimeout(() => { if (burst.classList.contains('open')) card.classList.add('fizzle'); }, 900);
+        closeTimer = setTimeout(() => closeBurst(false), 5200);
+      }
+    }
     triggers.forEach(el => {
       el.addEventListener('click', (e) => {
         e.preventDefault();
-        const played = playCuteChime();
-        const btn = $('#alert-chime');
+        if (exploded) return;
+        const now = Date.now();
+        if (now - lastClick > STREAK_MS) streak = 0;
+        lastClick = now;
+        streak++;
+        if (streak >= BOOM_AT) { boom(el); return; }
+        const played = playCuteChime(streak - 1);
         if (btn) {
-          btn.classList.remove('ring');
+          btn.classList.remove('ring', 'wobble');
           void btn.offsetWidth;
           btn.classList.add('ring');
-          setTimeout(() => btn.classList.remove('ring'), 520);
+          if (streak >= 3 && !document.body.classList.contains('reduce-motion')) btn.classList.add('wobble');
+          setTimeout(() => btn.classList.remove('ring', 'wobble'), 520);
         }
-        toast(played ? 'Ding! Email alerts are coming soon.' : 'Email alerts are coming soon.');
+        toast(played ? LINES[Math.min(streak - 1, LINES.length - 1)] : 'Email alerts are coming soon.');
       });
     });
+    if (burst) {
+      burst.addEventListener('click', () => closeBurst());
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && burst.classList.contains('open')) { e.preventDefault(); closeBurst(); }
+      });
+    }
   }
 
   function bindCustomizerEvents() {
