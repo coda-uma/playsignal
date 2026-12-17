@@ -87,7 +87,7 @@ svg{display:block}
 main,.site-footer{position:relative;z-index:2}
 
 /* ==========================================================================
-   2. ATMOSPHERE (canvas, aurora, grid, scanlines)
+   2. ATMOSPHERE (signal radar canvas, aurora, grid, scanlines)
    ========================================================================== */
 #starfield{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .bg-aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:.85}
@@ -95,13 +95,15 @@ main,.site-footer{position:relative;z-index:2}
 .bg-aurora::before{width:52vw;height:52vw;max-width:760px;max-height:760px;right:-14vw;top:-22vw;background:radial-gradient(circle,rgba(var(--accent-rgb),.2),transparent 65%);animation:driftA 22s ease-in-out infinite alternate}
 .bg-aurora::after{width:44vw;height:44vw;max-width:620px;max-height:620px;left:-12vw;top:36vh;background:radial-gradient(circle,rgba(var(--accent-2-rgb),.15),transparent 66%);animation:driftB 26s ease-in-out infinite alternate}
 .bg-grid{position:fixed;left:-10vw;right:-10vw;bottom:-10vh;height:52vh;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(var(--accent-rgb),.13) 1px,transparent 1px),linear-gradient(90deg,rgba(var(--accent-rgb),.13) 1px,transparent 1px);background-size:64px 48px;transform:perspective(520px) rotateX(64deg);transform-origin:50% 100%;mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.32) 38%,rgba(0,0,0,.82) 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,rgba(0,0,0,.32) 38%,rgba(0,0,0,.82) 100%);opacity:.65;animation:gridPulse 9s ease-in-out infinite alternate}
-.scanlines{position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.055;background:repeating-linear-gradient(to bottom,#fff 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
-body.no-scanlines .scanlines{display:none}
-/* Retro CRT mode: warm sepia grade + chromatic fringe + bold scanlines + vignette */
+/* Scanlines live only on the card artwork (.media-scan), never the page chrome. */
+.media-scan{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.08;background:repeating-linear-gradient(to bottom,#fff 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
+body.no-scanlines .media-scan{display:none}
+/* Retro CRT mode: warm sepia grade + chromatic fringe + bold scanlines on card art + vignette */
 .retro-lines{position:fixed;inset:0;z-index:70;pointer-events:none;display:none}
 .retro-lines::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 52%,rgba(24,12,0,.45) 100%)}
-.retro-lines::after{content:'';position:absolute;inset:0;opacity:.22;background:repeating-linear-gradient(to bottom,rgba(0,0,0,.55) 0px,rgba(0,0,0,.55) 1px,rgba(255,255,255,.04) 1px,rgba(255,255,255,.04) 3px);mix-blend-mode:multiply}
+.retro-lines::after{display:none}
 body.retro-crt .retro-lines{display:block}
+body.retro-crt .media-scan{opacity:.22;background:repeating-linear-gradient(to bottom,rgba(0,0,0,.55) 0px,rgba(0,0,0,.55) 1px,rgba(255,255,255,.04) 1px,rgba(255,255,255,.04) 3px);mix-blend-mode:multiply}
 body.retro-crt #hub-content,body.retro-crt .deal-spotlight,body.retro-crt .site-header,body.retro-crt .site-footer{filter:sepia(.18) saturate(.9) contrast(1.05);text-shadow:.4px 0 rgba(255,0,80,.25),-.4px 0 rgba(0,220,255,.2)}
 @keyframes driftA{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-5vw,4vh,0) scale(1.12)}}
 @keyframes driftB{from{transform:translate3d(0,0,0) scale(1.06)}to{transform:translate3d(4vw,-5vh,0) scale(.94)}}
@@ -690,7 +692,6 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
 <canvas id="starfield" aria-hidden="true"></canvas>
 <div class="bg-aurora" aria-hidden="true"></div>
 <div class="bg-grid" aria-hidden="true"></div>
-<div class="scanlines" aria-hidden="true"></div>
 <div class="retro-lines" aria-hidden="true"></div>
 <a class="skip-link" href="#hub-content">Skip to deals</a>
 
@@ -1029,15 +1030,15 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
       <div class="panel-label" id="atmos-label">Atmosphere <span>live preview</span></div>
       <div class="settings-card">
         <div class="setting-row">
-          <div><span class="setting-title">Particle storm</span><span class="setting-desc">The 3D starfield and constellation web behind the hub.</span></div>
-          <button class="switch" type="button" role="switch" aria-checked="true" aria-label="Particle storm" data-setting="particles"></button>
+          <div><span class="setting-title">Signal radar</span><span class="setting-desc">A live radar sweep with pinging deal signals behind the hub.</span></div>
+          <button class="switch" type="button" role="switch" aria-checked="true" aria-label="Signal radar" data-setting="particles"></button>
         </div>
         <div class="setting-row">
-          <div><span class="setting-title">Scanlines</span><span class="setting-desc">A subtle CRT texture over the HUD.</span></div>
+          <div><span class="setting-title">Scanlines</span><span class="setting-desc">A subtle CRT texture on card artwork only.</span></div>
           <button class="switch" type="button" role="switch" aria-checked="true" aria-label="Scanlines" data-setting="scanlines"></button>
         </div>
         <div class="setting-row">
-          <div><span class="setting-title">Retro CRT</span><span class="setting-desc">Warm sepia grade, red/cyan fringe, bold scanlines, and a soft vignette.</span></div>
+          <div><span class="setting-title">Retro CRT</span><span class="setting-desc">Warm sepia grade, red/cyan fringe, bold scanlines on card art, and a soft vignette.</span></div>
           <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Retro CRT" data-setting="retro"></button>
         </div>
         <div class="setting-row">
@@ -1049,12 +1050,12 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
           <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Reduce motion" data-setting="reduceMotion"></button>
         </div>
         <div class="slider-row">
-          <div class="slider-head"><span class="setting-title">Star density</span><b id="density-value">150</b></div>
-          <input id="density-slider" type="range" min="40" max="220" step="10" value="150" aria-label="Star density">
+          <div class="slider-head"><span class="setting-title">Signal density</span><b id="density-value">150</b></div>
+          <input id="density-slider" type="range" min="40" max="220" step="10" value="150" aria-label="Signal density">
         </div>
         <div class="slider-row">
-          <div class="slider-head"><span class="setting-title">Orbit speed</span><b id="speed-value">1.0×</b></div>
-          <input id="speed-slider" type="range" min="0.2" max="2" step="0.1" value="1" aria-label="Starfield orbit speed">
+          <div class="slider-head"><span class="setting-title">Sweep speed</span><b id="speed-value">1.0×</b></div>
+          <input id="speed-slider" type="range" min="0.2" max="2" step="0.1" value="1" aria-label="Radar sweep speed">
         </div>
       </div>
     </section>
@@ -1333,7 +1334,7 @@ let SUPPORT = null;
       }
     }
     const cls = poster && crop ? 'media crop' : poster ? 'media poster' : 'media';
-    return `<div class="${cls}">${inner}${badgesHTML(card, kind, opts)}</div>`;
+    return `<div class="${cls}">${inner}<span class="media-scan" aria-hidden="true"></span>${badgesHTML(card, kind, opts)}</div>`;
   }
 
   function badgesHTML(card, kind, opts = {}) {
@@ -2139,31 +2140,33 @@ let SUPPORT = null;
   }
 
   /* ------------------------------------------------------------------------
-     Canvas — 3D perspective starfield + constellation web
+     Canvas — Signal radar: rotating sweep, range rings, pinging signals
      ------------------------------------------------------------------------ */
   const canvas = $('#starfield');
   const ctx = canvas ? canvas.getContext('2d') : null;
+  const TAU = Math.PI * 2;
   let W = 1, H = 1, DPR = 1;
-  let stars = [];
-  let rot = 0, tilt = 0, targetTilt = 0;
-  let pointerNX = 0, pointerNY = 0;
+  let blips = [];
+  let sweep = 0;
+  let pointerNX = 0, pointerNY = 0, targetNX = 0, targetNY = 0;
   let canvasBuiltDensity = -1;
   let canvasOn = true;
 
-  function makeStar(randomZ = true) {
+  function makeBlip() {
     return {
-      x: (Math.random() * 2 - 1) * 1.75,
-      y: (Math.random() * 2 - 1) * 1.15,
-      z: randomZ ? Math.random() * 2.05 + 0.15 : 2.2,
-      size: Math.random() * 1.5 + 0.4,
-      phase: Math.random() * Math.PI * 2,
-      tint: Math.random(),
-      bright: Math.random()
+      angle: Math.random() * TAU,
+      radius: 0.12 + Math.sqrt(Math.random()) * 0.8,
+      size: Math.random() * 1.5 + 0.8,
+      phase: Math.random() * TAU,
+      tint: Math.random()
     };
   }
-  function rebuildStars(count) {
-    stars = Array.from({ length: count }, () => makeStar());
-    canvasBuiltDensity = count;
+  function blipCount(density) {
+    return Math.round(12 + clamp((density - 40) / 180, 0, 1) * 46);
+  }
+  function rebuildBlips(density) {
+    blips = Array.from({ length: blipCount(density) }, () => makeBlip());
+    canvasBuiltDensity = density;
   }
   function resizeCanvas() {
     if (!canvas || !ctx) return;
@@ -2178,34 +2181,18 @@ let SUPPORT = null;
     if (!canvas || !ctx) return;
     canvasOn = Boolean(settings.particles);
     if (!canvasOn) ctx.clearRect(0, 0, W, H);
-    if (canvasOn && canvasBuiltDensity !== settings.density) rebuildStars(settings.density);
+    if (canvasOn && canvasBuiltDensity !== settings.density) rebuildBlips(settings.density);
   }
   function initCanvas() {
     if (!canvas || !ctx) return;
     resizeCanvas();
-    rebuildStars(settings.density);
+    rebuildBlips(settings.density);
     window.addEventListener('resize', resizeCanvas, { passive: true });
     window.addEventListener('pointermove', (e) => {
-      pointerNX = (e.clientX / Math.max(1, W) - 0.5) * 2;
-      pointerNY = (e.clientY / Math.max(1, H) - 0.5) * 2;
-      targetTilt = -pointerNY * 0.14;
+      targetNX = (e.clientX / Math.max(1, W) - 0.5) * 2;
+      targetNY = (e.clientY / Math.max(1, H) - 0.5) * 2;
     }, { passive: true });
     requestAnimationFrame(drawCanvas);
-  }
-  function projectStar(s, sinY, cosY, sinX, cosX) {
-    const x1 = s.x * cosY - s.z * sinY;
-    const z1 = s.x * sinY + s.z * cosY;
-    const y1 = s.y * cosX - z1 * sinX;
-    const z2 = s.y * sinX + z1 * cosX;
-    const pz = z2 + 2.9;
-    if (pz < 0.35) return null;
-    const f = Math.min(W, H) * 0.95;
-    return {
-      x: W / 2 + (x1 + pointerNX * 0.16) * f / pz,
-      y: H / 2 + (y1 + pointerNY * 0.11) * f / pz,
-      z: pz,
-      scale: f / pz
-    };
   }
   function drawCanvas(time) {
     requestAnimationFrame(drawCanvas);
@@ -2217,74 +2204,151 @@ let SUPPORT = null;
     ctx.clearRect(0, 0, W, H);
     const pal = activePalette();
     const c1 = pal.accent, c2 = pal.accent2, c3 = pal.accent3;
+    const a1 = rgbTriplet(c1), a2 = rgbTriplet(c2), a3 = rgbTriplet(c3);
     const speed = settings.speed;
-    const motion = settings.reduceMotion ? 0.08 : 1;
+    const motion = settings.reduceMotion ? 0 : 1;
 
-    const nebX = W * 0.72 + pointerNX * 26;
-    const nebY = H * 0.26 + pointerNY * 18;
-    const nebR = Math.max(W, H) * 0.62;
-    const neb = ctx.createRadialGradient(nebX, nebY, 0, nebX, nebY, nebR);
-    neb.addColorStop(0, `rgba(${rgbTriplet(c1)},0.085)`);
-    neb.addColorStop(0.42, `rgba(${rgbTriplet(c2)},0.035)`);
-    neb.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.fillStyle = neb;
-    ctx.fillRect(0, 0, W, H);
-
-    tilt += (targetTilt - tilt) * 0.035;
     if (!drawCanvas._last) drawCanvas._last = time;
     const dt = Math.min(48, time - drawCanvas._last) || 16;
     drawCanvas._last = time;
-    rot += 0.00021 * speed * motion * (dt / 16);
+    sweep = (sweep + 0.00033 * speed * motion * dt) % TAU;
+    pointerNX += (targetNX - pointerNX) * 0.045;
+    pointerNY += (targetNY - pointerNY) * 0.045;
 
-    const sinY = Math.sin(rot), cosY = Math.cos(rot), sinX = Math.sin(tilt), cosX = Math.cos(tilt);
-    const projections = new Array(stars.length);
-    for (let i = 0; i < stars.length; i++) {
-      const s = stars[i];
-      let p = projectStar(s, sinY, cosY, sinX, cosX);
-      if (!p) {
-        stars[i] = makeStar(false);
-        p = projectStar(stars[i], sinY, cosY, sinX, cosX);
-      }
-      projections[i] = p;
-      if (!p) continue;
-      const depth = clamp(1.25 - p.z / 3.8, 0.08, 0.95);
-      const twinkle = settings.reduceMotion ? 0.85 : 0.72 + 0.28 * Math.sin(time * 0.0011 * (0.5 + s.bright) + s.phase);
-      const alpha = clamp(depth * twinkle, 0.04, 0.95);
-      const tint = s.tint < 0.62 ? c1 : s.tint < 0.86 ? c2 : c3;
-      const r = Math.max(0.55, s.size * clamp(p.scale / 520, 0.55, 1.7));
+    const ox = W * 0.78 + pointerNX * 16;
+    const oy = H * 0.30 + pointerNY * 12;
+    const R = Math.max(W, H) * 0.74;
+    const rim = R * 0.88;
+
+    // Soft radar glow
+    const glow = ctx.createRadialGradient(ox, oy, 0, ox, oy, R);
+    glow.addColorStop(0, `rgba(${a1},0.085)`);
+    glow.addColorStop(0.45, `rgba(${a2},0.03)`);
+    glow.addColorStop(1, 'rgba(0,0,0,0)');
+    ctx.fillStyle = glow;
+    ctx.fillRect(0, 0, W, H);
+
+    // Range rings + crosshair
+    for (let i = 1; i <= 4; i++) {
       ctx.beginPath();
-      ctx.fillStyle = `rgba(${rgbTriplet(tint)},${alpha.toFixed(3)})`;
-      ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
-      ctx.fill();
-      if (s.bright > 0.88 && r > 1.35) {
+      ctx.arc(ox, oy, rim * (i / 4), 0, TAU);
+      ctx.strokeStyle = `rgba(${a1},${i === 4 ? 0.1 : 0.055})`;
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+    ctx.beginPath();
+    ctx.moveTo(ox - rim, oy); ctx.lineTo(ox + rim, oy);
+    ctx.moveTo(ox, oy - rim); ctx.lineTo(ox, oy + rim);
+    ctx.strokeStyle = `rgba(${a1},0.045)`;
+    ctx.stroke();
+
+    // Compass ticks around the rim
+    for (let i = 0; i < 72; i++) {
+      const a = (i / 72) * TAU;
+      const long = i % 6 === 0;
+      const r0 = rim + 5, r1 = rim + (long ? 15 : 10);
+      ctx.beginPath();
+      ctx.moveTo(ox + Math.cos(a) * r0, oy + Math.sin(a) * r0);
+      ctx.lineTo(ox + Math.cos(a) * r1, oy + Math.sin(a) * r1);
+      ctx.strokeStyle = `rgba(${a1},${long ? 0.14 : 0.07})`;
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+
+    // Expanding sonar pulses
+    if (motion) {
+      for (let k = 0; k < 2; k++) {
+        const p = ((time * 0.00007 * speed) + k * 0.5) % 1;
+        const pr = rim * p;
+        const pa = (1 - p) * (1 - p) * 0.075;
         ctx.beginPath();
-        ctx.fillStyle = `rgba(${rgbTriplet(tint)},${(alpha * 0.16).toFixed(3)})`;
-        ctx.arc(p.x, p.y, r * 3.4, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.arc(ox, oy, pr, 0, TAU);
+        ctx.strokeStyle = `rgba(${a2},${pa.toFixed(3)})`;
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
       }
     }
-    if (stars.length <= 230) {
-      const linkLimit = Math.min(W, H) * 0.155;
-      const linkLimit2 = linkLimit * linkLimit;
-      ctx.lineWidth = 0.65;
-      for (let i = 0; i < projections.length; i++) {
-        const a = projections[i];
-        if (!a) continue;
-        for (let j = i + 1; j < projections.length; j++) {
-          const b = projections[j];
-          if (!b) continue;
-          if (Math.abs(a.z - b.z) > 0.62) continue;
-          const dx = a.x - b.x, dy = a.y - b.y;
-          const d2 = dx * dx + dy * dy;
-          if (d2 > linkLimit2) continue;
-          const strength = (1 - Math.sqrt(d2) / linkLimit) * (1 - Math.abs(a.z - b.z) / 0.62);
-          if (strength < 0.16) continue;
-          ctx.strokeStyle = `rgba(${rgbTriplet(c1)},${(strength * 0.2).toFixed(3)})`;
-          ctx.beginPath();
-          ctx.moveTo(a.x, a.y);
-          ctx.lineTo(b.x, b.y);
-          ctx.stroke();
-        }
+
+    // Rotating sweep wedge, clipped to the radar rim
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(ox, oy, rim, 0, TAU);
+    ctx.clip();
+    const tail = 0.95;
+    if (typeof ctx.createConicGradient === 'function') {
+      const cg = ctx.createConicGradient(sweep - tail, ox, oy);
+      cg.addColorStop(0, `rgba(${a1},0)`);
+      cg.addColorStop(0.45, `rgba(${a1},0.025)`);
+      cg.addColorStop(0.88, `rgba(${a1},0.11)`);
+      cg.addColorStop(0.985, `rgba(${a1},0.2)`);
+      cg.addColorStop(1, `rgba(${a1},0)`);
+      ctx.fillStyle = cg;
+      ctx.fillRect(ox - rim, oy - rim, rim * 2, rim * 2);
+    } else {
+      const slices = 26;
+      for (let i = 0; i < slices; i++) {
+        const a = sweep - (i / slices) * tail;
+        const al = Math.pow(1 - i / slices, 2) * 0.18;
+        ctx.beginPath();
+        ctx.moveTo(ox, oy);
+        ctx.lineTo(ox + Math.cos(a) * rim, oy + Math.sin(a) * rim);
+        ctx.strokeStyle = `rgba(${a1},${al.toFixed(3)})`;
+        ctx.lineWidth = (tail * rim) / slices + 1;
+        ctx.stroke();
+      }
+    }
+    ctx.beginPath();
+    ctx.moveTo(ox, oy);
+    ctx.lineTo(ox + Math.cos(sweep) * rim, oy + Math.sin(sweep) * rim);
+    ctx.strokeStyle = `rgba(${a3},0.32)`;
+    ctx.lineWidth = 1.2;
+    ctx.stroke();
+    ctx.restore();
+
+    // Pinging signals: glow spikes as the sweep passes, then rings ripple out
+    for (let i = 0; i < blips.length; i++) {
+      const b = blips[i];
+      const px = ox + Math.cos(b.angle) * b.radius * rim + pointerNX * b.radius * 9;
+      const py = oy + Math.sin(b.angle) * b.radius * rim + pointerNY * b.radius * 7;
+      let delta = (sweep - b.angle) % TAU;
+      if (delta < 0) delta += TAU;
+      const ping = Math.exp(-delta * 2.1);
+      const breathe = motion ? 0.5 + 0.5 * Math.sin(time * 0.0012 + b.phase) : 0.5;
+      const tintRgb = b.tint < 0.62 ? a1 : b.tint < 0.86 ? a2 : a3;
+      const alpha = clamp(0.18 + ping * 0.78 + breathe * 0.12, 0, 0.95);
+      const r = Math.max(0.7, b.size * (0.75 + b.radius * 0.55));
+
+      ctx.beginPath();
+      ctx.fillStyle = `rgba(${tintRgb},${(alpha * 0.16).toFixed(3)})`;
+      ctx.arc(px, py, r * 4.2 + ping * 7, 0, TAU);
+      ctx.fill();
+
+      if (delta < 1.5) {
+        const ringR = r + delta * 30;
+        const ringA = Math.max(0, 1 - delta / 1.5) * 0.42;
+        ctx.beginPath();
+        ctx.arc(px, py, ringR, 0, TAU);
+        ctx.strokeStyle = `rgba(${tintRgb},${ringA.toFixed(3)})`;
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+
+      ctx.beginPath();
+      ctx.fillStyle = `rgba(${tintRgb},${alpha.toFixed(3)})`;
+      ctx.arc(px, py, r + ping * 0.6, 0, TAU);
+      ctx.fill();
+
+      if (b.size > 1.9 && ping > 0.35) {
+        const d = r + 5 + ping * 3;
+        const arm = 3;
+        ctx.beginPath();
+        ctx.moveTo(px - d, py - arm); ctx.lineTo(px - d, py + arm);
+        ctx.moveTo(px + d, py - arm); ctx.lineTo(px + d, py + arm);
+        ctx.moveTo(px - arm, py - d); ctx.lineTo(px + arm, py - d);
+        ctx.moveTo(px - arm, py + d); ctx.lineTo(px + arm, py + d);
+        ctx.strokeStyle = `rgba(${tintRgb},${(ping * 0.55).toFixed(3)})`;
+        ctx.lineWidth = 1;
+        ctx.stroke();
       }
     }
   }
