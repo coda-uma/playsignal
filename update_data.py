@@ -41,6 +41,16 @@ DATA_FILE = ROOT / "data.json"
 
 STEAM_FEATURED = "https://store.steampowered.com/api/featuredcategories?cc=us&l=en"
 STEAM_APPDETAILS = "https://store.steampowered.com/api/appdetails?appids={appid}&cc=us&l=en"
+STEAM_STORE_PAGE = "https://store.steampowered.com/app/{appid}/?cc=us&l=english"
+STEAM_STORE_COOKIE = "birthtime=283996801; wants_mature_content=1; lastagecheckage=1-0-1990"
+STEAM_REVIEW_ROW_RE = re.compile(
+    r'data-tooltip-html="(\d+)% of the ([\d,]+) user reviews[^"]*"\s+itemprop="aggregateRating"[^>]*>.*?itemprop="description">([^<]+)<',
+    re.S,
+)
+REVIEW_SCORE_BY_DESC = {
+    "Overwhelmingly Positive": 9, "Very Positive": 8, "Positive": 7, "Mostly Positive": 6,
+    "Mixed": 5, "Mostly Negative": 4, "Negative": 3, "Very Negative": 2, "Overwhelmingly Negative": 1,
+}
 STEAM_NEWS = "https://api.steampowered.com/ISteamNews/GetNewsForApp/v0002/?appid={appid}&count=6&maxlength=1400&format=json"
 STEAM_NEWS_LINK = "https://store.steampowered.com/news/app/{appid}/view/{gid}"
 STEAM_HEADER = "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/{appid}/header.jpg"
@@ -338,6 +348,70 @@ def steam_app_details(appid: int) -> dict:
         return {"description": "", "genres": []}
 
 
+def steam_reviews(appid: int) -> dict:
+    """Steam store-page review summary (English reviews, no key needed). Empty dict on failure."""
+    try:
+        page = http_request(STEAM_STORE_PAGE.format(appid=appid), timeout=20, headers={"Cookie": STEAM_STORE_COOKIE})
+        match = STEAM_REVIEW_ROW_RE.search(page)
+        if not match:
+            return {}
+        pct = int(match.group(1))
+        total = int(match.group(2).replace(",", ""))
+        desc = clean_text(match.group(3))
+        if not desc or total <= 0:
+            return {}
+        return {
+            "desc": desc,
+            "score": REVIEW_SCORE_BY_DESC.get(desc, 6),
+            "total": total,
+            "positivePct": pct,
+            "scope": "English reviews",
+        }
+    except Exception:
+        return {}
+
+
+def compact_count(n: int) -> str:
+    if n >= 1_000_000:
+        return f"{n / 1_000_000:.1f}".rstrip("0").rstrip(".") + "M"
+    if n >= 1_000:
+        return f"{n / 1_000:.1f}".rstrip("0").rstrip(".") + "K"
+    return str(n)
+
+
+def review_fact(reviews: dict) -> str:
+    desc = reviews.get("desc") or ""
+    total = int(reviews.get("total") or 0)
+    pct = reviews.get("positivePct")
+    if not desc:
+        return ""
+    if total and pct is not None:
+        return f"{desc} · {pct}% of {compact_count(total)} English reviews"
+    return desc
+
+
+def deal_verdict(discount: int, reviews: dict) -> str:
+    """Plain-language deal check built only from real data: discount + Steam review summary."""
+    desc = reviews.get("desc") or ""
+    score = int(reviews.get("score") or 0)
+    if not desc:
+        if discount >= 75:
+            return f"Steep cut: {discount}% off"
+        if discount >= 50:
+            return f"Solid discount: {discount}% off"
+        return f"Live discount: {discount}% off"
+    article = "an" if desc[:1].lower() in "aeiou" else "a"
+    if score >= 8 and discount >= 70:
+        return f"Great deal: {discount}% off {article} {desc} game"
+    if score >= 8 and discount >= 40:
+        return f"Good deal: {discount}% off {article} {desc} game"
+    if score >= 7 and discount >= 50:
+        return f"Solid deal: {discount}% off {article} {desc} game"
+    if score <= 5 and discount >= 50:
+        return f"Cheap, but reviews are {desc.lower()}: {discount}% off"
+    return f"{discount}% off {article} {desc} game"
+
+
 def fetch_steam_deals(now: dt.datetime, limit: int) -> list[dict]:
     if limit <= 0:
         return []
@@ -371,11 +445,11 @@ def fetch_steam_deals(now: dt.datetime, limit: int) -> list[dict]:
     if not picked:
         return []
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=min(6, len(picked))) as pool:
-        details_list = list(pool.map(lambda c: steam_app_details(c["appid"]), picked))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(8, len(picked))) as pool:
+        details_list = list(pool.map(lambda c: (steam_app_details(c["appid"]), steam_reviews(c["appid"])), picked))
 
     cards = []
-    for pick, details in zip(picked, details_list):
+    for pick, (details, reviews) in zip(picked, details_list):
         item, appid, discount = pick["item"], pick["appid"], pick["discount"]
         expiration, hours_left = pick["expiration"], pick["hours_left"]
         title = display_title(item.get("name"))
@@ -394,11 +468,17 @@ def fetch_steam_deals(now: dt.datetime, limit: int) -> list[dict]:
         score = clamp(66 + discount * 0.45 + (6 if pick["original"] >= 5999 else 3 if pick["original"] >= 3999 else 0)
                       + urgency + (3 if pick["final"] <= 1999 else 0), 70, 97)
         raw_desc = " ".join(x for x in [desc, "Genres: " + ", ".join(details["genres"]) + "." if details["genres"] else ""] if x)
+        facts = [["Price", f"{final_label} · was {original_label}"], ["Discount", f"{discount}% off"], ["Ends", ending_fact]]
+        review_line = review_fact(reviews)
+        if review_line:
+            facts.append(["Reviews", review_line])
         cards.append({
             "id": f"steam-{appid}", "category": "steam", "title": title, "source": "Steam",
             "eyebrow": eyebrow, "deadline": deadline, "badge": f"−{discount}%", "badgeTone": tone,
             "image": image, "imageAlt": f"{title} Steam header art", "why": why,
-            "facts": [["Price", f"{final_label} · was {original_label}"], ["Discount", f"{discount}% off"], ["Ends", ending_fact]],
+            "facts": facts,
+            "verdict": deal_verdict(discount, reviews),
+            "reviews": reviews,
             "link": f"https://store.steampowered.com/app/{appid}/", "linkLabel": "Open on Steam",
             "score": score, "date": iso_utc(now), "expires": iso_utc(expiration),
             "tags": " ".join([title, "steam", "deal", "discount", " ".join(details["genres"]), desc]).lower(),

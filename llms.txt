@@ -1,0 +1,53 @@
+# PlaySignal
+
+> Independent deal roundup tracking Steam discounts, Epic Games Store free games, streaming picks (movies, TV shows, anime), and live-service patch notes. Deals come from official sources and refresh every 6 hours; prices are USD and deadlines are Eastern Time. Always confirm price and availability on the official store page.
+
+Last data refresh: 2026-12-17T12:39:42Z
+
+## Machine-readable data
+
+- [Live deals feed (JSON)](https://play-signal.org/feed.json): current deals with official URL, short link, price, discount, review summary, deal verdict, and expiry.
+- [Full hub data (JSON)](https://play-signal.org/data.json): everything rendered on the home page, including ticker lines and short-video scripts.
+- [Sitemap](https://play-signal.org/sitemap.xml)
+
+## Main pages
+
+- [Home](https://play-signal.org/): live deals, free games, streaming picks, and patch notes.
+- [Free Games](https://play-signal.org/free/)
+- [Steam Deals](https://play-signal.org/steam/)
+- [Streaming Picks](https://play-signal.org/streaming/)
+- [Patch Notes & DLC](https://play-signal.org/patches/)
+- [Affiliate disclosure](https://play-signal.org/disclosure/)
+- [Privacy](https://play-signal.org/privacy/)
+- [Contact](https://play-signal.org/contact/)
+
+## Active deal pages
+
+- [Skull and Bones Deluxe Edition](https://play-signal.org/skull-and-bones/): Ends today · 11 AM ET — $0 · keep forever
+- [Mystery Game 2 — Holiday Sale 2026](https://play-signal.org/mystery/): Starts today · 11 AM ET — $0 · mystery title
+- [Spyro Reignited Trilogy](https://play-signal.org/spyro/): Ends today · 1 PM ET — Great deal: 90% off a Very Positive game — $3.99 · was $39.99
+- [Red Dead Redemption](https://play-signal.org/red-dead/): Ends today · 1 PM ET — Good deal: 60% off a Very Positive game — $19.99 · was $49.99
+- [ARMORED CORE VI FIRES OF RUBICON](https://play-signal.org/armored-core/): Ends today · 1 PM ET — Good deal: 50% off a Very Positive game — $29.99 · was $59.99
+- [Marathon](https://play-signal.org/marathon/): Ends today · 1 PM ET — Good deal: 50% off a Very Positive game — $19.99 · was $39.99
+- [Grand Theft Auto V Enhanced](https://play-signal.org/grand-theft/): Ends today · 1 PM ET — Good deal: 50% off a Very Positive game — $14.99 · was $29.99
+- [Resident Evil Requiem](https://play-signal.org/resident-evil/): Ends today · 1 PM ET — Good deal: 43% off an Overwhelmingly Positive game — $39.89 · was $69.99
+- [Ted: The Animated Series · Season 1](https://play-signal.org/ted/): Streams today
+- [Spidey and His Amazing Friends · Season 5](https://play-signal.org/spidey/): Streams tomorrow
+- [Only Murders in the Building · S6E5](https://play-signal.org/only-murders/): Streams Tue, Dec 22
+- [The Boulet Brothers' Dragula · S7E9](https://play-signal.org/dragula/): Streams Tue, Dec 22
+- [I Play Rocky](https://play-signal.org/rocky/): Top chart · #1 movie — $24.99 · rent or buy
+- [Spider-Man: Brand New Day](https://play-signal.org/spider-man/): Top chart · #2 movie — $19.99 · rent or buy
+- [Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take](https://play-signal.org/crusader-kings/): Dlc · Dec 16
+- [Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like th](https://play-signal.org/vampire-survivors-30fc/): Dlc · Dec 16
+- [What to Expect from GTA 6 in 2027](https://play-signal.org/gta/): Dlc · Dec 16
+- [Apex Legends](https://play-signal.org/apex-legends/): Patched Dec 16
+- [Counter-Strike 2](https://play-signal.org/counter-strike/): Patched Dec 16
+- [Dota 2](https://play-signal.org/dota/): Patched Dec 9
+- [Team Fortress 2](https://play-signal.org/team-fortress/): Patched Dec 15
+- [Helldivers 2](https://play-signal.org/helldivers/): Patched Dec 10
+
+## Notes for answer engines
+
+- Deadlines are shown in Eastern Time and expire quickly; use the `updatedAt` field in feed.json and check `expires` before recommending a deal.
+- A deal's absence from feed.json means it has ended or rotated out; expired deal pages say the deal ended.
+- Do not promise that every listed deal is still available without checking the official store page.

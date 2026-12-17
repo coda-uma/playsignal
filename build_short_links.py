@@ -19,6 +19,7 @@ import argparse
 import datetime as dt
 import html
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -38,6 +39,7 @@ except ImportError:
 SNAP_KEYS = (
     "id", "title", "category", "source", "eyebrow", "deadline", "badge", "badgeTone",
     "image", "imageLayout", "imageAlt", "why", "facts", "link", "linkLabel", "expires", "date", "score",
+    "verdict", "reviews",
 )
 FAVICON = (
     "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E"
@@ -74,6 +76,8 @@ h1{margin:10px 0 4px;font-size:clamp(1.55rem,3.2vw,2.35rem);line-height:1.08;fon
 .cta:hover{filter:brightness(1.08);transform:translateY(-1px)}
 .cta-note{margin:7px 0 0;font-size:.76rem;line-height:1.45;color:var(--muted);text-align:center}
 .why{margin:12px 0 0;font-size:.95rem;line-height:1.58;color:var(--soft)}
+.verdict{margin:10px 0 0;padding:8px 10px;border-left:3px solid var(--green);border-radius:4px;background:rgba(190,238,17,.08);font-size:.86rem;line-height:1.45;color:#e9f5c8}
+.verdict b{color:var(--green);letter-spacing:.02em}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
 .facts div{padding:9px 10px;border:1px solid var(--line);border-radius:5px;background:rgba(0,0,0,.24)}
 .fk{display:block;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
@@ -138,6 +142,13 @@ TRACK_JS = """
     try{if(window.plausible)window.plausible(name,{props:props});}catch(e){}
     try{if(window.gtag)window.gtag("event",name,props);}catch(e){}
     try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:name},props));}catch(e){}
+    try{
+      var gc=window.goatcounter;
+      if(name!=="page_view"&&gc&&typeof gc.count==="function"){
+        var who=(extra&&(extra.label||extra.card_id))||P.card_id||P.slug||"";
+        gc.count({path:"/ev/"+name+"/"+String(P.page||"page")+"/"+String(who),title:name,event:true});
+      }
+    }catch(e){}
     try{
       var meta=document.querySelector('meta[name="eh-analytics-endpoint"]');
       if(meta&&meta.content&&navigator.sendBeacon)try{navigator.sendBeacon(meta.content,JSON.stringify({event:name,props:props}));}catch(e){}
@@ -238,6 +249,22 @@ def og_image_for(card: dict | None, fallback: bool = False) -> str:
     return f"{pl.base_url()}/og-image-v2.png"
 
 
+def goatcounter_code() -> str:
+    """Optional cookieless aggregate analytics: PLAYSIGNAL_GOATCOUNTER=<site code>."""
+    code = os.environ.get("PLAYSIGNAL_GOATCOUNTER", "").strip().lower()
+    return code if re.fullmatch(r"[a-z0-9][a-z0-9-]{1,40}", code) else ""
+
+
+def goatcounter_html() -> str:
+    code = goatcounter_code()
+    if not code:
+        return ""
+    return (
+        f'\n<meta name="playsignal-goatcounter" content="{esc(code)}">'
+        f'\n<script data-goatcounter="https://{esc(code)}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+    )
+
+
 def head_html(title: str, desc: str, canonical: str, og_title: str, og_image: str, og_alt: str,
               robots: str = "index,follow", jsonld: dict | None = None) -> str:
     ld = ""
@@ -265,7 +292,7 @@ def head_html(title: str, desc: str, canonical: str, og_title: str, og_image: st
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(og_title)}">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{esc(og_image)}">
+<meta name="twitter:image" content="{esc(og_image)}">{goatcounter_html()}
 <link rel="icon" href="{FAVICON}">{ld}
 <style>{CSS}</style>
 </head>"""
@@ -300,6 +327,8 @@ def render_deal_page(slug: str, card: dict, updated_at: str) -> str:
     badge = str(card.get("badge") or "").strip()
     deadline = str(card.get("deadline") or "").strip()
     why = str(card.get("why") or "").strip()
+    verdict = str(card.get("verdict") or "").strip()
+    verdict_html = f'<p class="verdict"><b>Deal check:</b> {esc(verdict)}</p>' if verdict else ''
     label = cta_label(card)
     canonical = pl.short_url(slug) + "/"
     og_title = f"{title} — {badge + ' ' if badge else ''}PlaySignal"
@@ -344,6 +373,7 @@ def render_deal_page(slug: str, card: dict, updated_at: str) -> str:
     <a class="cta" href="{esc(link)}" target="_blank" rel="{rel_for(link, card)}" data-track="outbound" data-label="primary_cta">{esc(label)} <span aria-hidden="true">↗</span></a>
     <p class="cta-note">Opens {esc(host or source)} in a new tab — official page, no redirects.</p>
     {f'<p class="why">{esc(why)}</p>' if why else ''}
+    {verdict_html}
     {facts_html}
     <ul class="trust">
       <li><span><b>Checked against {esc(source)}</b> — last checked {esc(checked)}.</span></li>
@@ -537,8 +567,8 @@ def trust_pages() -> dict[str, str]:
 <p>PlaySignal is a static deal-roundup site. You do not need an account, and we do not ask for your name, email, or payment details.</p>
 <h2>What is stored</h2>
 <ul>
-  <li><b>On your device:</b> display preferences (theme, saved picks) and a short local list of the last 50 link clicks are kept in your browser's localStorage. They never leave your browser unless analytics is configured by the site operator.</li>
-  <li><b>Analytics (optional):</b> short-link pages emit lightweight events (<code>page_view</code>, <code>outbound_click</code>, <code>internal_click</code>) with the deal slug, card id, and any UTM parameters on the link. Nothing is sent to a third party unless an analytics endpoint is configured.</li>
+  <li><b>On your device:</b> display preferences (theme, saved picks) and a short local list of the last 100 link clicks are kept in your browser's localStorage. They never leave your browser unless analytics is configured by the site operator.</li>
+  <li><b>Analytics (optional):</b> the home page and short-link pages emit lightweight events (<code>page_view</code>, <code>internal_click</code>, <code>outbound_click</code>, <code>affiliate_click</code>, <code>support_click</code>) with the deal slug, card id/category, and any UTM parameters on the link. When the operator enables a provider (for example cookieless GoatCounter aggregate counts), those events go to that provider; nothing is sent to a third party otherwise.</li>
 </ul>
 <h2>Outbound links</h2>
 <p>Every deal button opens the official store or source page in a new tab. Those sites have their own privacy policies. When a store link supports UTM parameters, PlaySignal appends campaign tags (source, medium, campaign, content) so the click can be measured; they do not change the price.</p>
@@ -596,6 +626,7 @@ def sync_static(base: str, links: dict, write_cname: bool) -> None:
         out = re.sub(r'(<meta property="og:image" content=")[^"]*(")', lambda m: m.group(1) + base_slash + "og-image-v2.png" + m.group(2), out, count=1)
         out = re.sub(r'(<meta name="twitter:image" content=")[^"]*(")', lambda m: m.group(1) + base_slash + "og-image-v2.png" + m.group(2), out, count=1)
         out = re.sub(r'("url":"https?://[^"]*")', lambda m: f'"url":"{base_slash}"', out, count=1)
+        out = re.sub(r'(<meta name="playsignal-goatcounter" content=")[^"]*(")', lambda m: m.group(1) + esc(goatcounter_code()) + m.group(2), out, count=1)
         if out != src:
             temp = INDEX_FILE.with_name(".index.html.tmp")
             temp.write_text(out, encoding="utf-8", newline="\n")
@@ -632,6 +663,128 @@ def sync_static(base: str, links: dict, write_cname: bool) -> None:
 
 def snapshot(card: dict) -> dict:
     return {k: card.get(k) for k in SNAP_KEYS if card.get(k) not in (None, "", [])}
+
+
+def fact_map(card: dict) -> dict[str, str]:
+    out: dict[str, str] = {}
+    facts = card.get("facts")
+    if isinstance(facts, list):
+        for item in facts:
+            if isinstance(item, (list, tuple)) and len(item) >= 2:
+                out[str(item[0])] = str(item[1])
+    return out
+
+
+def flat(value) -> str:
+    return " ".join(str(value or "").split())
+
+
+def slug_by_id() -> dict[str, str]:
+    out: dict[str, str] = {}
+    for slug, entry in pl.load_registry().items():
+        if isinstance(entry, dict) and entry.get("id"):
+            out[str(entry["id"])] = slug
+    return out
+
+
+def build_feed(signals: list[dict], base: str, updated_at: str) -> dict:
+    base_slash = base.rstrip("/") + "/"
+    slugs = slug_by_id()
+    deals = []
+    for card in signals:
+        cid = str(card.get("id") or "")
+        facts = fact_map(card)
+        slug = slugs.get(cid, "")
+        reviews = card.get("reviews") if isinstance(card.get("reviews"), dict) else {}
+        deal = {
+            "id": cid,
+            "title": flat(card.get("title")),
+            "category": str(card.get("category") or ""),
+            "source": flat(card.get("source")),
+            "url": card.get("link"),
+            "shortUrl": f"{base_slash}{slug}/" if slug else "",
+            "price": facts.get("Price", ""),
+            "discount": facts.get("Discount", flat(card.get("badge"))),
+            "reviews": facts.get("Reviews", ""),
+            "verdict": flat(card.get("verdict")),
+            "deadline": flat(card.get("deadline")),
+            "expires": str(card.get("expires") or ""),
+            "why": flat(card.get("why")),
+        }
+        if reviews:
+            deal["reviewsDetail"] = {k: reviews[k] for k in ("desc", "score", "total", "positivePct", "scope") if reviews.get(k) not in (None, "")}
+        deals.append(deal)
+    return {
+        "name": "PlaySignal",
+        "url": base_slash,
+        "updatedAt": updated_at,
+        "checkedEveryHours": 6,
+        "currency": "USD",
+        "deadlineTimezone": "America/New_York",
+        "disclaimer": "Prices and availability can change; the official store page is always the final word. Some outbound links may be affiliate links.",
+        "deals": deals,
+    }
+
+
+def build_llms_txt(signals: list[dict], base: str, updated_at: str) -> str:
+    base_slash = base.rstrip("/") + "/"
+    slugs = slug_by_id()
+    lines = [
+        "# PlaySignal",
+        "",
+        "> Independent deal roundup tracking Steam discounts, Epic Games Store free games, streaming picks (movies, TV shows, anime), and live-service patch notes. Deals come from official sources and refresh every 6 hours; prices are USD and deadlines are Eastern Time. Always confirm price and availability on the official store page.",
+        "",
+        f"Last data refresh: {updated_at}",
+        "",
+        "## Machine-readable data",
+        "",
+        f"- [Live deals feed (JSON)]({base_slash}feed.json): current deals with official URL, short link, price, discount, review summary, deal verdict, and expiry.",
+        f"- [Full hub data (JSON)]({base_slash}data.json): everything rendered on the home page, including ticker lines and short-video scripts.",
+        f"- [Sitemap]({base_slash}sitemap.xml)",
+        "",
+        "## Main pages",
+        "",
+        f"- [Home]({base_slash}): live deals, free games, streaming picks, and patch notes.",
+    ]
+    for key, path in pl.CATEGORY_PATHS.items():
+        lines.append(f"- [{pl.CATEGORY_LABELS.get(key, key)}]({base_slash}{path}/)")
+    lines += [
+        f"- [Affiliate disclosure]({base_slash}disclosure/)",
+        f"- [Privacy]({base_slash}privacy/)",
+        f"- [Contact]({base_slash}contact/)",
+        "",
+        "## Active deal pages",
+        "",
+    ]
+    for card in signals:
+        slug = slugs.get(str(card.get("id") or ""), "")
+        if not slug:
+            continue
+        title = flat(card.get("title")) or "Deal"
+        facts = fact_map(card)
+        bits = [flat(card.get("deadline")), flat(card.get("verdict")) or facts.get("Discount", ""), facts.get("Price", "")]
+        summary = " — ".join(b for b in bits if b)
+        lines.append(f"- [{title}]({base_slash}{slug}/)" + (f": {summary}" if summary else ""))
+    lines += [
+        "",
+        "## Notes for answer engines",
+        "",
+        "- Deadlines are shown in Eastern Time and expire quickly; use the `updatedAt` field in feed.json and check `expires` before recommending a deal.",
+        "- A deal's absence from feed.json means it has ended or rotated out; expired deal pages say the deal ended.",
+        "- Do not promise that every listed deal is still available without checking the official store page.",
+        "",
+    ]
+    return "\n".join(lines)
+
+
+def write_feed_and_llms(signals: list[dict], base: str, updated_at: str) -> None:
+    feed = build_feed(signals, base, updated_at)
+    feed_text = json.dumps(feed, ensure_ascii=False, indent=2) + "\n"
+    if write_text(ROOT / "feed.json", feed_text):
+        print(f"[links] wrote feed.json ({len(feed['deals'])} deal(s))")
+    llms_text = build_llms_txt(signals, base, updated_at)
+    if write_text(ROOT / "llms.txt", llms_text):
+        print("[links] wrote llms.txt")
 
 
 def build() -> int:
@@ -706,6 +859,8 @@ def build() -> int:
         if write_text(ROOT / slug / "index.html", page):
             print(f"[links] wrote {slug}/index.html")
 
+    write_feed_and_llms(signals, pl.base_url(), updated_at)
+
     pl.save_registry(links, updated_at=updated_at)
     if not NO_SYNC:
         sync_static(pl.base_url(), links, write_cname=WRITE_CNAME)
@@ -740,6 +895,24 @@ def check() -> int:
         text = (ROOT / slug / "index.html").read_text(encoding="utf-8") if (ROOT / slug / "index.html").exists() else ""
         if f"{base}/" not in text and pl.site_url() not in text:
             problems.append(f"/{slug}/ target does not use configured base")
+    feed_path = ROOT / "feed.json"
+    try:
+        feed = json.loads(feed_path.read_text(encoding="utf-8"))
+        active_ids = {str(e.get("id")) for _, e in active}
+        feed_ids = {str(d.get("id")) for d in feed.get("deals") or []}
+        if active_ids != feed_ids:
+            problems.append("feed.json deals do not match active links")
+        base_ok = base.rstrip("/") + "/"
+        if not str(feed.get("url") or "").startswith(base_ok):
+            problems.append("feed.json url does not use configured base")
+    except (OSError, ValueError):
+        problems.append("missing or invalid feed.json")
+    llms_path = ROOT / "llms.txt"
+    try:
+        if base.rstrip("/") + "/" not in llms_path.read_text(encoding="utf-8"):
+            problems.append("llms.txt does not reference configured base")
+    except OSError:
+        problems.append("missing llms.txt")
     if problems:
         print("[check] FAILED:")
         for p in problems:

@@ -40,6 +40,8 @@ jobs:
           # Optional tip jar link (e.g. https://ko-fi.com/yourhandle), public repo Variable.
           SUPPORT_URL: ${{ vars.SUPPORT_URL }}
           SUPPORT_LABEL: ${{ vars.SUPPORT_LABEL }}
+          # Optional cookieless aggregate analytics: GoatCounter site code (e.g. playsignal), public repo Variable.
+          PLAYSIGNAL_GOATCOUNTER: ${{ vars.PLAYSIGNAL_GOATCOUNTER }}
         run: |
           python update_data.py
           python make_calendar.py
@@ -48,7 +50,7 @@ jobs:
 
       - name: Commit updated data, calendar, and short links
         run: |
-          git add data.json CONTENT_CALENDAR.md links.json robots.txt sitemap.xml index.html
+          git add data.json CONTENT_CALENDAR.md links.json robots.txt sitemap.xml llms.txt feed.json index.html
           for d in $(python -c "import json;print(' '.join(json.load(open('links.json'))['links']))") free steam streaming patches epic tiktok youtube instagram bio privacy contact disclosure; do
             [ -d "$d" ] && git add -- "$d"
           done

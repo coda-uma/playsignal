@@ -23,6 +23,8 @@
 <meta name="twitter:title" content="PlaySignal — Discounts &amp; Events">
 <meta name="twitter:description" content="Steam deals, Epic free games, and streaming picks — pulled from official sources, checked every 6 hours, linked straight to the store.">
 <meta name="twitter:image" content="https://play-signal.org/og-image-v2.png">
+<meta name="playsignal-goatcounter" content="">
+<link rel="alternate" type="application/json" title="PlaySignal live deals feed" href="feed.json">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"PlaySignal","url":"https://play-signal.org/","description":"PlaySignal tracks Steam deals, Epic free games, movies, TV shows and anime from official sources, with direct links and last-checked timestamps.","inLanguage":"en"}
 </script>
@@ -369,6 +371,9 @@ main{display:block}
 .card-meta .sep{width:3px;height:3px;border-radius:50%;background:var(--dim)}
 .card-meta .dl{color:#e3bd7a;font-weight:600}
 .card-why{margin:0;font-size:.84rem;line-height:1.52;color:#b9c6d2;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card-verdict,.hot-verdict{margin:7px 0 0;font-size:.78rem;line-height:1.42;font-weight:600;color:#c9ec92}
+.hot-verdict{font-size:.82rem;margin-top:6px}
+.card-verdict b,.hot-verdict b{font-family:var(--font-mono);font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#9fd8ff;margin-right:4px}
 .pick .card-why{font-size:.87rem}
 .facts{display:grid;gap:0;margin:2px 0 0;padding:8px 0 0;border-top:1px solid var(--line)}
 .fact{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:3px 0;font-size:.76rem;line-height:1.4}
@@ -975,7 +980,7 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
       <div class="trust-item"><span><b>Checked against official sources</b> every 6 hours — direct links only, no redirects.</span></div>
       <div class="trust-item"><span><b>Human-approved picks:</b> no negative-review filler here — we only list deals on good games that pass human review, so every discount is worth your time.</span></div>
       <div class="trust-item"><span><b>Data:</b> <span id="footer-data">Loading live feed…</span></span></div>
-      <div class="trust-item"><span><b>Independent:</b> no account needed, and no analytics or tracking pixels are configured by default.</span></div>
+      <div class="trust-item"><span><b>Independent:</b> no account needed, no ad trackers; only optional cookieless aggregate counts when enabled.</span></div>
     </div>
   </div>
 </footer>
@@ -1204,6 +1209,7 @@ let SUPPORT = null;
       imageLayout: raw.imageLayout === 'poster' ? 'poster' : 'wide',
       why: str(raw.why),
       facts,
+      verdict: str(raw.verdict),
       link: safeUrl(raw.link),
       linkLabel: str(raw.linkLabel),
       score: Number.isFinite(Number(raw.score)) ? Number(raw.score) : 0,
@@ -1216,7 +1222,7 @@ let SUPPORT = null;
     };
     card._hay = [
       card.title, card.source, card.eyebrow, card.deadline, card.why, card.badge,
-      card.tags, card.facts.map(f => f.join(' ')).join(' '), card.linkLabel
+      card.tags, card.facts.map(f => f.join(' ')).join(' '), card.linkLabel, card.verdict
     ].join(' ').toLowerCase();
     return card;
   }
@@ -1373,6 +1379,7 @@ let SUPPORT = null;
         ${metaHTML(card, kind)}
         <h3 class="card-title" id="title-${esc(card.id)}"><a class="title-link" href="${esc(detailsHref(card))}">${esc(card.title)}</a></h3>
         ${card.why ? `<p class="card-why">${esc(card.why)}</p>` : ''}
+        ${card.verdict ? `<p class="card-verdict"><b>Deal check</b>${esc(card.verdict)}</p>` : ''}
         ${kind === 'steam' ? '' : factsHTML(card)}
       </div>
       ${priceBarHTML(card, kind)}
@@ -1393,6 +1400,7 @@ let SUPPORT = null;
         <h3 class="card-title" id="pick-title-${esc(card.id)}"><a class="title-link" href="${esc(detailsHref(card))}">${esc(card.title)}</a></h3>
         ${metaHTML(card, kind)}
         ${card.why ? `<p class="card-why">${esc(card.why)}</p>` : ''}
+        ${card.verdict ? `<p class="card-verdict"><b>Deal check</b>${esc(card.verdict)}</p>` : ''}
       </div>
       ${priceBarHTML(card, kind)}
       <div class="card-actions">
@@ -1458,6 +1466,7 @@ let SUPPORT = null;
       ${kicker}
       <h2 class="hot-title"><a href="${esc(href)}">${esc(hot.title)}</a></h2>
       <p class="hot-meta">${esc(hot.deadline || hot.source || 'Steam deal')}${price.now ? ` · ${esc(price.now)}` : ''}${price.was ? ` <s>${esc(price.was)}</s>` : ''}</p>
+      ${hot.verdict ? `<p class="hot-verdict"><b>Deal check</b>${esc(hot.verdict)}</p>` : ''}
       ${hot.why ? `<p class="hot-why">${esc(hot.why)}</p>` : ''}
       <div class="hot-actions">
         <a class="btn-hot primary" href="${esc(href)}">Why you should buy</a>
@@ -1506,7 +1515,7 @@ let SUPPORT = null;
         ? `<button class="hot-nav prev" type="button" data-hot-nav="-1" aria-label="Previous hot deal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
            <button class="hot-nav next" type="button" data-hot-nav="1" aria-label="Next hot deal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>`
         : '';
-      box.innerHTML = `<div class="hot-stage${animate ? ' in' : ''}">
+      box.innerHTML = `<div class="hot-stage${animate ? ' in' : ''}" data-id="${esc(hot.id)}">
         <div class="hot-media-wrap">${hotMediaHTML(hot)}${nav}</div>
         ${hotBodyHTML(hot, hotList, i)}
       </div>`;
@@ -1888,7 +1897,8 @@ let SUPPORT = null;
     set('#deal-why', card.why || '');
     const factsEl = $('#deal-facts');
     if (factsEl) {
-      factsEl.innerHTML = card.facts.map(([k, v]) => `<div class="fact"><span class="fk">${esc(k)}</span><span class="fv">${esc(v)}</span></div>`).join('');
+      const spotFacts = card.verdict ? [['Deal check', card.verdict]].concat(card.facts) : card.facts;
+      factsEl.innerHTML = spotFacts.map(([k, v]) => `<div class="fact"><span class="fk">${esc(k)}</span><span class="fv">${esc(v)}</span></div>`).join('');
     }
     const priceEl = $('#deal-price');
     if (priceEl) priceEl.innerHTML = priceBarHTML(card, kind);
@@ -1898,6 +1908,10 @@ let SUPPORT = null;
     if (cta) {
       cta.href = url;
       cta.rel = externalRel(card);
+      cta.dataset.cardId = card.id;
+      cta.dataset.category = card.category;
+      cta.dataset.dealTitle = card.title;
+      cta.dataset.label = 'spotlight_cta';
       cta.setAttribute('aria-label', `${ctaLabel} — opens ${host || 'the official page'} in a new tab`);
     }
     set('#deal-cta-label', ctaLabel);
@@ -1906,7 +1920,7 @@ let SUPPORT = null;
     const trust = [
       [isStore ? 'Official store link' : 'Official source link', isStore ? 'We link straight to the store listing — no redirects, no downloads, no accounts.' : 'We link straight to the original listing or source page — no redirects, no downloads, no accounts.'],
       ['Checked against ' + source, `Details come from ${source} and refresh every 6 hours. The destination page is always the final word on price and availability.`],
-      ['Independent & transparent', 'PlaySignal is not affiliated with Steam, Epic Games, Apple, TVmaze, or the publishers listed. No sign-up and no trackers are configured by default. Affiliate links, if any, are always labeled.']
+      ['Independent & transparent', 'PlaySignal is not affiliated with Steam, Epic Games, Apple, TVmaze, or the publishers listed. No sign-up, no ad trackers; only optional cookieless aggregate counts when enabled. Affiliate links, if any, are always labeled.']
     ];
     const trustEl = $('#deal-trust');
     if (trustEl) trustEl.innerHTML = trust.map(([b, t]) => `<div>${IC.check}<span><b>${esc(b)}</b> — ${esc(t)}</span></div>`).join('');
@@ -2890,6 +2904,7 @@ let SUPPORT = null;
     setFallback(false, '', '');
     showLoadedSections();
     renderHero();
+    injectDealsJsonLd();
     renderCalendar();
     renderTicker();
     renderSupport();
@@ -2971,7 +2986,108 @@ let SUPPORT = null;
     window.addEventListener('popstate', handlePopState);
   }
 
+  /* ------------------------------------------------------------------------
+     Lightweight event tracking (no backend required)
+     Events go to whichever optional provider is configured (GoatCounter,
+     Plausible, gtag, custom beacon endpoint) and stay in localStorage.
+     ------------------------------------------------------------------------ */
+  const TRACK_KEY = 'eh_clicks_v1';
+  const trackDefaults = (() => {
+    const props = { page: 'hub' };
+    try {
+      const q = new URLSearchParams(location.search);
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(k => { if (q.get(k)) props[k] = q.get(k); });
+    } catch { /* ignore */ }
+    return props;
+  })();
+  function trackEvent(name, extra) {
+    const props = Object.assign({}, trackDefaults, extra || {});
+    try { if (typeof window.plausible === 'function') window.plausible(name, { props }); } catch { /* ignore */ }
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, props); } catch { /* ignore */ }
+    try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: name }, props)); } catch { /* ignore */ }
+    try {
+      const gc = window.goatcounter;
+      if (name !== 'page_view' && gc && typeof gc.count === 'function') {
+        const who = props.card_id || props.label || props.slug || '';
+        gc.count({ path: `/ev/${encodeURIComponent(name)}/${encodeURIComponent(props.page || 'hub')}/${encodeURIComponent(String(who))}`, title: name, event: true });
+      }
+    } catch { /* ignore */ }
+    try {
+      const meta = document.querySelector('meta[name="eh-analytics-endpoint"]');
+      if (meta && meta.content && navigator.sendBeacon) navigator.sendBeacon(meta.content, JSON.stringify({ event: name, props }));
+    } catch { /* ignore */ }
+    try {
+      const arr = JSON.parse(localStorage.getItem(TRACK_KEY) || '[]');
+      arr.push({ event: name, props, t: Date.now() });
+      localStorage.setItem(TRACK_KEY, JSON.stringify(arr.slice(-100)));
+    } catch { /* ignore */ }
+  }
+  function initAnalytics() {
+    const meta = document.querySelector('meta[name="playsignal-goatcounter"]');
+    const code = meta ? meta.content.trim().toLowerCase() : '';
+    if (code && /^[a-z0-9][a-z0-9-]{1,40}$/.test(code) && !window.goatcounter) {
+      window.goatcounter = window.goatcounter || {};
+      const s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://gc.zgo.at/count.js';
+      s.setAttribute('data-goatcounter', `https://${code}.goatcounter.com/count`);
+      document.head.appendChild(s);
+    }
+    window.PlaySignalTrack = trackEvent;
+    trackEvent('page_view');
+    document.addEventListener('click', (e) => {
+      const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      const rawHref = a.getAttribute('href') || '';
+      if (!rawHref || rawHref.startsWith('#')) return;
+      let url;
+      try { url = new URL(a.href, location.href); } catch { return; }
+      if (!/^https?:$/.test(url.protocol)) return;
+      const sameSite = url.origin === location.origin;
+      const cardEl = a.closest('[data-id]');
+      const cardId = a.dataset.cardId || (cardEl ? cardEl.dataset.id : '');
+      const card = cardId ? SIGNALS.find(s => s.id === cardId) : null;
+      const category = a.dataset.category || (card ? card.category : '');
+      const props = { label: a.dataset.label || a.id || '', target: url.href };
+      if (cardId) props.card_id = cardId;
+      if (category) props.category = category;
+      if (a.id === 'footer-support') { trackEvent('support_click', props); return; }
+      if (sameSite) { trackEvent('internal_click', props); return; }
+      const amazon = /(^|\.)amazon\./i.test(url.hostname);
+      const sponsored = amazon || /\bsponsored\b/.test(a.rel || '') || Boolean(card && card.affiliate);
+      trackEvent(sponsored ? 'affiliate_click' : 'outbound_click', props);
+      if (amazon) return;
+      try {
+        if (!url.searchParams.has('utm_source')) url.searchParams.set('utm_source', 'playsignal');
+        if (!url.searchParams.has('utm_medium')) url.searchParams.set('utm_medium', 'hub');
+        if (!url.searchParams.has('utm_campaign')) url.searchParams.set('utm_campaign', category || 'deal');
+        if (!url.searchParams.has('utm_content')) url.searchParams.set('utm_content', cardId || props.label || 'link');
+        a.href = url.toString();
+      } catch { /* leave link untouched */ }
+    }, true);
+  }
+  function injectDealsJsonLd() {
+    if (!SIGNALS.length) return;
+    let el = document.getElementById('playsignal-deals-jsonld');
+    if (!el) {
+      el = document.createElement('script');
+      el.type = 'application/ld+json';
+      el.id = 'playsignal-deals-jsonld';
+      document.head.appendChild(el);
+    }
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const base = canonical && canonical.href ? canonical.href : location.origin + '/';
+    const items = SIGNALS.slice(0, 30).map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.title,
+      url: `${base}#signal-${encodeURIComponent(c.id)}`
+    }));
+    el.textContent = JSON.stringify({ '@context': 'https://schema.org', '@type': 'ItemList', name: 'PlaySignal live deals', itemListElement: items });
+  }
+
   async function init() {
+    initAnalytics();
     initAlertChime();
     bindEvents();
     await loadHubData();
@@ -2995,7 +3111,8 @@ let SUPPORT = null;
       query, tvFilter, loadError,
       counts: { steam: STATE.steam.length, epic: STATE.epic.length, movies: STATE.movies.length, tv: STATE.tv.length, patches: STATE.patches.length, picks: STATE.picks.length }
     }),
-    getSignals: () => SIGNALS.map(s => ({ id: s.id, kind: s._kind, title: s.title, score: s.score }))
+    getSignals: () => SIGNALS.map(s => ({ id: s.id, kind: s._kind, title: s.title, score: s.score })),
+    trackEvent
   };
 })();
 </script>

@@ -163,6 +163,10 @@
         [
           "Ends",
           "today · 1 PM ET"
+        ],
+        [
+          "Reviews",
+          "Very Positive · 91% of 9.4K English reviews"
         ]
       ],
       "link": "https://store.steampowered.com/app/996580/",
@@ -184,7 +188,15 @@
           "Head to Steam and buy it before the 1 PM ET cutoff.",
           "Grab the trilogy on Steam now while it is still $3.99."
         ]
-      }
+      },
+      "reviews": {
+        "desc": "Very Positive",
+        "score": 8,
+        "total": 9402,
+        "positivePct": 91,
+        "scope": "English reviews"
+      },
+      "verdict": "Great deal: 90% off a Very Positive game"
     },
     {
       "id": "steam-2668510",
@@ -210,6 +222,10 @@
         [
           "Ends",
           "today · 1 PM ET"
+        ],
+        [
+          "Reviews",
+          "Very Positive · 92% of 12.8K English reviews"
         ]
       ],
       "link": "https://store.steampowered.com/app/2668510/",
@@ -231,7 +247,15 @@
           "Buy it on Steam now before the 1 PM ET deadline.",
           "Head to Steam and lock in the $19.99 price today."
         ]
-      }
+      },
+      "reviews": {
+        "desc": "Very Positive",
+        "score": 8,
+        "total": 12829,
+        "positivePct": 92,
+        "scope": "English reviews"
+      },
+      "verdict": "Good deal: 60% off a Very Positive game"
     },
     {
       "id": "steam-1888160",
@@ -257,6 +281,10 @@
         [
           "Ends",
           "today · 1 PM ET"
+        ],
+        [
+          "Reviews",
+          "Very Positive · 93% of 41.7K English reviews"
         ]
       ],
       "link": "https://store.steampowered.com/app/1888160/",
@@ -278,7 +306,15 @@
           "Head to Steam and buy it before the 1 PM ET cutoff.",
           "Grab the 50% discount on Steam while it lasts today."
         ]
-      }
+      },
+      "reviews": {
+        "desc": "Very Positive",
+        "score": 8,
+        "total": 41653,
+        "positivePct": 93,
+        "scope": "English reviews"
+      },
+      "verdict": "Good deal: 50% off a Very Positive game"
     },
     {
       "id": "steam-3065800",
@@ -304,6 +340,10 @@
         [
           "Ends",
           "today · 1 PM ET"
+        ],
+        [
+          "Reviews",
+          "Very Positive · 84% of 38.7K English reviews"
         ]
       ],
       "link": "https://store.steampowered.com/app/3065800/",
@@ -325,7 +365,15 @@
           "Head to Steam and buy Marathon before the 1 PM ET deadline.",
           "Grab the 50% discount on Steam now while it is live."
         ]
-      }
+      },
+      "reviews": {
+        "desc": "Very Positive",
+        "score": 8,
+        "total": 38730,
+        "positivePct": 84,
+        "scope": "English reviews"
+      },
+      "verdict": "Good deal: 50% off a Very Positive game"
     },
     {
       "id": "steam-3240220",
@@ -351,6 +399,10 @@
         [
           "Ends",
           "today · 1 PM ET"
+        ],
+        [
+          "Reviews",
+          "Very Positive · 82% of 88.1K English reviews"
         ]
       ],
       "link": "https://store.steampowered.com/app/3240220/",
@@ -372,7 +424,15 @@
           "Head to Steam and buy it before the 1 PM ET cutoff.",
           "Lock in the $14.99 price on Steam while it lasts today."
         ]
-      }
+      },
+      "reviews": {
+        "desc": "Very Positive",
+        "score": 8,
+        "total": 88067,
+        "positivePct": 82,
+        "scope": "English reviews"
+      },
+      "verdict": "Good deal: 50% off a Very Positive game"
     },
     {
       "id": "steam-3764200",
@@ -398,6 +458,10 @@
         [
           "Ends",
           "today · 1 PM ET"
+        ],
+        [
+          "Reviews",
+          "Overwhelmingly Positive · 96% of 59.4K English reviews"
         ]
       ],
       "link": "https://store.steampowered.com/app/3764200/",
@@ -419,7 +483,15 @@
           "Head to Steam and buy it before the 1 PM ET deadline.",
           "Grab the 43% discount on Steam now while it is live."
         ]
-      }
+      },
+      "reviews": {
+        "desc": "Overwhelmingly Positive",
+        "score": 9,
+        "total": 59422,
+        "positivePct": 96,
+        "scope": "English reviews"
+      },
+      "verdict": "Good deal: 43% off an Overwhelmingly Positive game"
     },
     {
       "id": "tv-84576-2026-12-17",

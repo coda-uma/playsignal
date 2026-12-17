@@ -106,6 +106,7 @@ You can also copy `.env.example` to `.env` and fill in `DEEPSEEK_API_KEY`; the s
 | `PLAYSIGNAL_BASE_URL` | `https://play-signal.org` | **Single switch for the public short domain.** Used for overlays, captions, post kits, calendar, landing pages, canonical/OG URLs, sitemap and robots. Set it as a repo Variable (and locally) to change domains. |
 | `PLAYSIGNAL_SITE_URL` | same as base | Optional main hub URL if the hub lives on a different host than the short domain. |
 | `PLAYSIGNAL_TIKTOK_BIO_ACTIVE` | `0` | Set to `1` only after TikTok website-in-bio is visibly clickable; switches the note in generated post kits to the live bio link. |
+| `PLAYSIGNAL_GOATCOUNTER` | _(none)_ | Optional GoatCounter site code (e.g. `playsignal`) for cookieless aggregate analytics. When set, the hub and short-link pages load GoatCounter and send click events as GoatCounter events. |
 
 ## Monetization, analytics, and disclosure
 
@@ -139,11 +140,19 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 The link is stored in `data.json` under `support`, rendered as a footer button (hidden until configured), tracked as a `support_click` event, and listed at the bottom of `CONTENT_CALENDAR.md` with a reminder to pin it in comments.
 
 ### Click tracking (optional analytics provider)
-`index.html` emits events: `page_view`, `outbound_click`, `affiliate_click`, `support_click`, and `share_click`.
+Both the hub (`index.html`) and generated short-link pages emit the same lightweight events: `page_view`, `internal_click`, `outbound_click`, `affiliate_click`, and `support_click`, with props such as `card_id`, `category`, `label`, `target`, and any UTM parameters.
+- **GoatCounter (easiest, no backend, cookieless):** create a free GoatCounter site (e.g. `playsignal` → `https://playsignal.goatcounter.com`), then add the repo Variable `PLAYSIGNAL_GOATCOUNTER=playsignal`. `build_short_links.py` injects the GoatCounter script into generated pages and sets `<meta name="playsignal-goatcounter">` in `index.html`; clicks show up as GoatCounter events under `/ev/<event>/<page>/<card-or-label>`. Leave the variable unset to turn it off.
 - **Plausible:** add your Plausible script tag; events call `window.plausible(name, { props })` automatically.
 - **Google Analytics / GTM:** add your gtag or GTM snippet; events call `window.gtag('event', name, props)` or push to `window.dataLayer`.
 - **Custom endpoint:** set `<meta name="eh-analytics-endpoint" content="https://your-collector.example/events">` in `index.html`; events are sent with `navigator.sendBeacon`.
-- Without a provider, the last 100 events are kept only in the visitor's browser (`localStorage` key `eh_clicks_v1`).
+- Outbound store links (except Amazon) get `utm_source=playsignal`, `utm_medium=hub` (or `short_link`), `utm_campaign=<category or slug>`, and `utm_content=<card id>` on click.
+- Without a provider, the last 100 events are kept only in the visitor's browser (`localStorage` key `eh_clicks_v1`). The privacy page documents the optional analytics.
+
+### Feeds for answer engines and deal verdicts
+- `feed.json` — compact machine-readable list of current deals (official URL, short URL, price, discount, review summary, verdict, deadline/expiry, updatedAt). Linked from `index.html` via `<link rel="alternate" type="application/json">`.
+- `llms.txt` — plain-text guide for AI answer engines: what PlaySignal is, refresh cadence, feed/sitemap URLs, hub pages, and active deal pages with verdicts.
+- Steam cards get a **Deal check** verdict built only from real data (discount % + Steam store-page English review summary, e.g. "Great deal: 90% off a Very Positive game") plus a `Reviews` fact row. `update_data.py` fetches the review summary from each game's Steam store page and fails soft (falls back to a discount-only verdict) when unavailable.
+- The hub also injects a JSON-LD `ItemList` of current deals at runtime; generated deal pages carry static `WebPage` JSON-LD plus the verdict.
 
 ### Short links, sharing, and attribution
 - Public links use the short domain configured by `PLAYSIGNAL_BASE_URL` (default `https://play-signal.org`), e.g. `play-signal.org/spyro`, `play-signal.org/ted`, `play-signal.org/mystery`, or category hubs like `play-signal.org/steam`.
@@ -205,6 +214,8 @@ The link is stored in `data.json` under `support`, rendered as a footer button (
       "facts": [["Price", "$39.99 · was $79.99"], ["Discount", "50% off"], ["Ends", "…"]],
       "link": "https://…",
       "linkLabel": "Open on Steam",
+      "verdict": "Great deal: 90% off a Very Positive game",
+      "reviews": { "desc": "Very Positive", "score": 8, "total": 9402, "positivePct": 91, "scope": "English reviews" },
       "score": 97,
       "date": "2026-12-16T12:00:00Z",
       "expires": "2026-12-16T18:00:00Z",
