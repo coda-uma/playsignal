@@ -103,7 +103,7 @@ You can also copy `.env.example` to `.env` and fill in `DEEPSEEK_API_KEY`; the s
 | `AFFILIATE_LINKS_JSON` | _(none)_ | Optional JSON list of extra affiliate offer templates (see below). |
 | `SUPPORT_URL` | _(none)_ | Optional public tip-jar link (e.g. Ko-fi). Shows a support button in the site footer and is included in the posting calendar. |
 | `SUPPORT_LABEL` | `Support PlaySignal on Ko-fi` | Button text for `SUPPORT_URL`. |
-| `PLAYSIGNAL_BASE_URL` | `https://playsignal.gg` | **Single switch for the public short domain.** Used for overlays, captions, post kits, calendar, landing pages, canonical/OG URLs, sitemap and robots. Set it as a repo Variable (and locally) to change domains. |
+| `PLAYSIGNAL_BASE_URL` | `https://play-signal.org` | **Single switch for the public short domain.** Used for overlays, captions, post kits, calendar, landing pages, canonical/OG URLs, sitemap and robots. Set it as a repo Variable (and locally) to change domains. |
 | `PLAYSIGNAL_SITE_URL` | same as base | Optional main hub URL if the hub lives on a different host than the short domain. |
 | `PLAYSIGNAL_TIKTOK_BIO_ACTIVE` | `0` | Set to `1` only after TikTok website-in-bio is visibly clickable; switches the note in generated post kits to the live bio link. |
 
@@ -146,14 +146,14 @@ The link is stored in `data.json` under `support`, rendered as a footer button (
 - Without a provider, the last 100 events are kept only in the visitor's browser (`localStorage` key `eh_clicks_v1`).
 
 ### Short links, sharing, and attribution
-- Public links use the short domain configured by `PLAYSIGNAL_BASE_URL` (default `https://playsignal.gg`), e.g. `playsignal.gg/spyro`, `playsignal.gg/ted`, `playsignal.gg/mystery`, or category hubs like `playsignal.gg/steam`.
+- Public links use the short domain configured by `PLAYSIGNAL_BASE_URL` (default `https://play-signal.org`), e.g. `play-signal.org/spyro`, `play-signal.org/ted`, `play-signal.org/mystery`, or category hubs like `play-signal.org/steam`.
 - `build_short_links.py` reads `data.json`, assigns stable slugs via `links.json` + `playsignal_links.py`, and writes:
   - `/<slug>/index.html` — per-deal landing page with its own title/OG/Twitter metadata, PlaySignal branding, one-line "what this is", the deal card, and a large official-store CTA at the top on mobile (no popups, no redirect chains).
   - `/steam/`, `/free/` (`/epic/` alias), `/streaming/`, `/patches/` — category hub pages.
   - `/tiktok/`, `/youtube/`, `/instagram/`, `/bio/` — one-hop entry redirects to the hub with UTM parameters (channel tracking stays on the redirect path).
   - `/privacy/`, `/contact/`, `/disclosure/` — trust pages linked from the hub footer and every landing page.
 - Tracking runs on the short-link page: `page_view`, `outbound_click`, and `internal_click` events go to Plausible/gtag/dataLayer/`<meta name="eh-analytics-endpoint">` when configured and are otherwise kept in localStorage (`eh_clicks_v1`). Outbound store links get UTM tags on click (Amazon links are left untouched to protect affiliate tags).
-- `make_video.py`, `make_carousel.py`, `make_calendar.py`, and `daily_video.py` import `playsignal_links.py`, so overlays, post kits, captions, and the calendar always show the readable short link (`playsignal.gg/spyro`) while UTMs stay on the redirect/page. Override a slug per build with `--short-slug` or `"short_slug"` in the queue JSON.
+- `make_video.py`, `make_carousel.py`, `make_calendar.py`, and `daily_video.py` import `playsignal_links.py`, so overlays, post kits, captions, and the calendar always show the readable short link (`play-signal.org/spyro`) while UTMs stay on the redirect/page. Override a slug per build with `--short-slug` or `"short_slug"` in the queue JSON.
 - `make_video.py` write-ups include platform-ready sections: TikTok pinned comment + overlay, YouTube Shorts description line 1 + pinned comment, Instagram bio link + Story link sticker instructions.
 - The main hub's deep-link view (`#signal-<card-id>`) now reorders the mobile layout so the card title and big "Claim on Epic" / "Open on Steam" button are visible at the top of the screen immediately.
 
@@ -169,7 +169,7 @@ The link is stored in `data.json` under `support`, rendered as a footer button (
 
 ## Short-domain setup (GitHub Pages custom domain)
 
-1. Buy/point the domain chosen for PlaySignal (default config: `playsignal.gg`).
+1. Buy/point the domain chosen for PlaySignal (default config: `play-signal.org`).
 2. At the DNS provider add:
    - **Apex/root** `A` records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - **`www`** `CNAME` record: `coda-uma.github.io`

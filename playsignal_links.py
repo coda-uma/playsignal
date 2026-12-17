@@ -2,9 +2,9 @@
 """Shared short-link config, slug registry, and URL helpers for PlaySignal.
 
 One switch changes the public short domain everywhere:
-    PLAYSIGNAL_BASE_URL=https://playsignal.gg   (default)
+    PLAYSIGNAL_BASE_URL=https://play-signal.org   (default)
 Optional:
-    PLAYSIGNAL_SITE_URL=https://playsignal.gg/  (main hub URL if hosted elsewhere)
+    PLAYSIGNAL_SITE_URL=https://play-signal.org/  (main hub URL if hosted elsewhere)
 
 Stdlib only, no secrets, no machine-specific paths. Imported by make_video.py,
 make_carousel.py, make_calendar.py, build_short_links.py and update_data.py.
@@ -21,7 +21,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 REGISTRY_FILE = ROOT / "links.json"
-DEFAULT_BASE_URL = "https://playsignal.gg"
+DEFAULT_BASE_URL = "https://play-signal.org"
 
 # Category hub pages: /steam, /free, /streaming, /patches (+ /epic alias of /free)
 CATEGORY_PATHS = {"free": "free", "steam": "steam", "streaming": "streaming", "patches": "patches"}
@@ -33,7 +33,7 @@ CATEGORY_LABELS = {
     "patches": "Patch Notes & DLC",
 }
 
-# Clean platform entry paths: playsignal.gg/tiktok -> hub with ?utm_source=tiktok
+# Clean platform entry paths: play-signal.org/tiktok -> hub with ?utm_source=tiktok
 PLATFORM_REDIRECTS = {
     "tiktok": ("tiktok", "bio"),
     "youtube": ("youtube", "bio"),
@@ -78,7 +78,7 @@ def _env(name: str, default: str = "") -> str:
 
 
 def base_url() -> str:
-    """Public short-link base, e.g. https://playsignal.gg (no trailing slash)."""
+    """Public short-link base, e.g. https://play-signal.org (no trailing slash)."""
     raw = _env("PLAYSIGNAL_BASE_URL", DEFAULT_BASE_URL).rstrip("/")
     if not re.match(r"^https?://", raw, re.I):
         raw = "https://" + raw
@@ -90,7 +90,7 @@ def base_host() -> str:
 
 
 def display_base() -> str:
-    """Host (+ optional path) shown in overlays and captions: playsignal.gg."""
+    """Host (+ optional path) shown in overlays and captions: play-signal.org."""
     parts = urlsplit(base_url())
     return parts.netloc + parts.path.rstrip("/")
 

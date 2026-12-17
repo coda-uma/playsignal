@@ -10,7 +10,7 @@ Run after update_data.py (and locally after editing links/pages):
     python build_short_links.py --write-cname   # when DNS for the custom domain is ready
     python build_short_links.py --check         # verify generated pages/links
 
-Config: PLAYSIGNAL_BASE_URL (default https://playsignal.gg), optional PLAYSIGNAL_SITE_URL.
+Config: PLAYSIGNAL_BASE_URL (default https://play-signal.org), optional PLAYSIGNAL_SITE_URL.
 Stdlib only. Generated files carry a marker comment; safe to commit.
 """
 from __future__ import annotations
@@ -563,7 +563,7 @@ def trust_pages() -> dict[str, str]:
   <li><b>Privacy:</b> <a href="../privacy/">How PlaySignal handles data</a></li>
   <li><b>Affiliate disclosure:</b> <a href="../disclosure/">How PlaySignal makes money</a></li>
 </ul>
-<p>We aim to reply within a few business days. For a wrong or expired deal, include the short link (for example <code>playsignal.gg/spyro</code>) so we can trace it quickly.</p>
+<p>We aim to reply within a few business days. For a wrong or expired deal, include the short link (for example <code>play-signal.org/spyro</code>) so we can trace it quickly.</p>
 """
     return {
         "privacy": render_simple_page("privacy", "Privacy", privacy),

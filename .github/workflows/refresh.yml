@@ -32,7 +32,7 @@ jobs:
           DEEPSEEK_MODEL: deepseek-flash
           DEEPSEEK_BASE_URL: https://api.deepseek.com
           DEEPSEEK_THINKING: disabled
-          # Public short domain (repo Variable; defaults to https://playsignal.gg in code).
+          # Public short domain (repo Variable; defaults to https://play-signal.org in code).
           PLAYSIGNAL_BASE_URL: ${{ vars.PLAYSIGNAL_BASE_URL }}
           # Public affiliate IDs are repo Variables (Settings > Secrets and variables > Actions > Variables), not secrets.
           AFFILIATE_AMAZON_TAG: ${{ vars.AFFILIATE_AMAZON_TAG }}

@@ -54,7 +54,7 @@ NEWS_FEEDS = [
     ("Eurogamer", "https://www.eurogamer.net/feed"),
     ("Rock Paper Shotgun", "https://www.rockpapershotgun.com/feed"),
 ]
-NEWS_FALLBACK_IMAGE = (pl.site_url() + "og-image.png") if pl else "https://playsignal.gg/og-image.png"
+NEWS_FALLBACK_IMAGE = (pl.site_url() + "og-image.png") if pl else "https://play-signal.org/og-image.png"
 
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
