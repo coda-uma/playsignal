@@ -378,7 +378,7 @@ def render_expired_page(slug: str, entry: dict) -> str:
         original = (f'<a class="more" href="{esc(link)}" target="_blank" rel="{rel_for(link, card)}" '
                     f'data-track="outbound" data-label="original_listing">View the original listing (deal may have ended) →</a>')
     jsonld = {"@context": "https://schema.org", "@type": "WebPage", "name": og_title, "description": desc, "url": canonical}
-    return f"""{head_html(f"{title} — deal ended | PlaySignal", desc, canonical, og_title, img, "PlaySignal — live game deals", jsonld=jsonld)}
+    return f"""{head_html(f"{title} — deal ended | PlaySignal", desc, canonical, og_title, img, "PlaySignal — live game deals", robots="noindex,follow", jsonld=jsonld)}
 <body>
 <header class="top"><div class="wrap top-in">
   <a class="brand" href="{esc(home)}" data-track="internal" data-label="brand">Play<span>Signal</span></a>
@@ -500,6 +500,46 @@ def render_redirect_page(slug: str, target: str, source: str) -> str:
   <p style="font-size:1.3rem;font-weight:800;color:#fff;margin:0 0 8px">Play<span style="color:#ff6d00">Signal</span></p>
   <p style="margin:0 0 14px">Taking you to today's live deals…</p>
   <p style="margin:0"><a href="{esc(target)}" style="color:#66c0f4;font-weight:700">Continue to PlaySignal</a></p>
+</div>
+</body>
+</html>
+"""
+
+
+def render_alias_page(new_slug: str, entry: dict) -> str:
+    """Retired short link: one-hop redirect to the deal's current slug. Never indexed."""
+    card = entry.get("snapshot") if isinstance(entry.get("snapshot"), dict) else {}
+    title = str(entry.get("title") or card.get("title") or "Deal")
+    target = pl.short_url(new_slug) + "/"
+    og_title = f"{title} — PlaySignal"
+    desc = trim(str(card.get("why") or f"{title} on PlaySignal"), 190)
+    og = og_image_for(card, fallback=True)
+    return f"""<!DOCTYPE html>
+{MARKER}
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>{esc(og_title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{esc(target)}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlaySignal">
+<meta property="og:title" content="{esc(og_title)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{esc(target)}">
+<meta property="og:image" content="{esc(og)}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{FAVICON}">
+<meta http-equiv="refresh" content="0;url={esc(target)}">
+<script>location.replace({js(target)});</script>
+</head>
+<body style="margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:#0b1118;color:#c7d5e0;display:grid;place-items:center;min-height:100vh;text-align:center;padding:24px">
+<div>
+  <p style="font-size:1.3rem;font-weight:800;color:#fff;margin:0 0 8px">Play<span style="color:#ff6d00">Signal</span></p>
+  <p style="margin:0 0 14px">This link moved — taking you to {esc(title)}…</p>
+  <p style="margin:0"><a href="{esc(target)}" style="color:#66c0f4;font-weight:700">Continue to {esc(title)}</a></p>
 </div>
 </body>
 </html>
@@ -674,10 +714,17 @@ def build() -> int:
 
     for slug, entry in links.items():
         if isinstance(entry, dict) and not entry.get("active") and entry.get("slug"):
-            if not (ROOT / slug / "index.html").exists() or entry.get("expiredRendered") is not True:
-                write_text(ROOT / slug / "index.html", render_expired_page(slug, entry))
-                entry["expiredRendered"] = True
+            if write_text(ROOT / slug / "index.html", render_expired_page(slug, entry)):
                 print(f"[links] wrote {slug}/index.html (ended)")
+            entry["expiredRendered"] = True
+
+    # Retired slugs: permanent one-hop redirects to the renamed deal page (noindex)
+    for old_slug, new_slug in pl.SLUG_ALIASES.items():
+        entry = links.get(new_slug) if isinstance(links.get(new_slug), dict) else None
+        if not entry:
+            continue
+        if write_text(ROOT / old_slug / "index.html", render_alias_page(new_slug, entry)):
+            print(f"[links] wrote {old_slug}/index.html -> /{new_slug}/")
 
     # Category hubs
     by_cat: dict[str, list[tuple[str, dict]]] = {}
@@ -732,6 +779,27 @@ def check() -> int:
             problems.append(f"/{slug}/ has no outbound CTA")
         if 'property="og:title"' not in text or 'property="og:image"' not in text:
             problems.append(f"/{slug}/ missing OG metadata")
+    for slug, entry in links.items():
+        if not (isinstance(entry, dict) and entry.get("slug") and not entry.get("active")) or slug in pl.SLUG_ALIASES:
+            continue
+        page = ROOT / slug / "index.html"
+        if not page.exists():
+            problems.append(f"missing ended page for /{slug}/")
+            continue
+        if 'content="noindex,follow"' not in page.read_text(encoding="utf-8"):
+            problems.append(f"/{slug}/ ended page should be noindex,follow")
+    for old_slug, new_slug in pl.SLUG_ALIASES.items():
+        if isinstance(links.get(old_slug), dict):
+            problems.append(f"/{old_slug}/ is both a retired alias and a live registry entry")
+        page = ROOT / old_slug / "index.html"
+        if not page.exists():
+            problems.append(f"missing alias page /{old_slug}/ -> /{new_slug}/")
+            continue
+        text = page.read_text(encoding="utf-8")
+        if f'<link rel="canonical" href="{base}/{new_slug}/">' not in text:
+            problems.append(f"/{old_slug}/ alias does not point to /{new_slug}/")
+        if 'content="noindex,follow"' not in text:
+            problems.append(f"/{old_slug}/ alias should be noindex,follow")
     required = list(pl.CATEGORY_PATHS.values()) + list(pl.CATEGORY_ALIASES) + list(pl.PLATFORM_REDIRECTS) + ["privacy", "contact", "disclosure"]
     for path in required:
         if not (ROOT / path / "index.html").exists():

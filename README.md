@@ -15,7 +15,8 @@ playsignal/
 ├── build_short_links.py        # Generates /<slug> landing pages, category hubs, redirects, sitemap
 ├── links.json                  # Stable slug registry (card id -> short path, active/ended)
 ├── index.html                  # HUD + cards + mobile-first deal spotlight
-├── /<slug>/                    # Generated deal landing pages (e.g. spyro/, ted/, mystery/)
+├── /<slug>/                    # Generated deal landing pages (e.g. spyro/, ted/, my-time-at-sandrock/)
+│                               # Ended deals stay as noindex "deal ended" pages; retired slugs redirect (SLUG_ALIASES)
 ├── /steam/ /free/ /streaming/ /patches/  # Generated category hubs (/epic aliases /free)
 ├── /tiktok/ /youtube/ /instagram/ /bio/  # Platform entry redirects (UTMs on redirect)
 ├── /privacy/ /contact/ /disclosure/      # Trust pages
@@ -146,7 +147,8 @@ The link is stored in `data.json` under `support`, rendered as a footer button (
 - Without a provider, the last 100 events are kept only in the visitor's browser (`localStorage` key `eh_clicks_v1`).
 
 ### Short links, sharing, and attribution
-- Public links use the short domain configured by `PLAYSIGNAL_BASE_URL` (default `https://play-signal.org`), e.g. `play-signal.org/spyro`, `play-signal.org/ted`, `play-signal.org/mystery`, or category hubs like `play-signal.org/steam`.
+- Public links use the short domain configured by `PLAYSIGNAL_BASE_URL` (default `https://play-signal.org`), e.g. `play-signal.org/spyro`, `play-signal.org/ted`, `play-signal.org/my-time-at-sandrock`, or category hubs like `play-signal.org/steam`.
+- Epic's unrevealed giveaways (`Mystery Game`, `Mystery Game 3 — …`) slug to numbered paths (`mystery-game-3`) so each drop gets its own stable link. When a slug is renamed, add the old one to `SLUG_ALIASES` in `playsignal_links.py`; the old path becomes a `noindex` one-hop redirect and the new path joins the registry + sitemap. Ended deal pages also render with `noindex,follow` so expired offers drop out of search results.
 - `build_short_links.py` reads `data.json`, assigns stable slugs via `links.json` + `playsignal_links.py`, and writes:
   - `/<slug>/index.html` — per-deal landing page with its own title/OG/Twitter metadata, PlaySignal branding, one-line "what this is", the deal card, and a large official-store CTA at the top on mobile (no popups, no redirect chains).
   - `/steam/`, `/free/` (`/epic/` alias), `/streaming/`, `/patches/` — category hub pages.

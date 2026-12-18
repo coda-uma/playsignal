@@ -43,14 +43,14 @@
    },
    "expiredRendered": true
   },
-  "mystery": {
+  "my-time-at-sandrock": {
    "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
-   "slug": "mystery",
+   "slug": "my-time-at-sandrock",
    "title": "My Time at Sandrock",
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
     "title": "My Time at Sandrock",
@@ -259,7 +259,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
@@ -384,7 +384,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "tv-43708-2026-12-18",
     "title": "Spidey and His Amazing Friends · Season 5",
@@ -425,7 +425,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "tv-48830-2026-12-22",
     "title": "Only Murders in the Building · S6E5",
@@ -466,7 +466,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "tv-33234-2026-12-22",
     "title": "The Boulet Brothers' Dragula · S7E9",
@@ -507,7 +507,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "movie-apple-1-i-play-rocky",
     "title": "I Play Rocky",
@@ -548,7 +548,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "movie-apple-2-spider-man-brand-new-day",
     "title": "Spider-Man: Brand New Day",
@@ -589,7 +589,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
@@ -629,7 +629,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
@@ -669,7 +669,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "patch-news-3a9a5773fc52",
     "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu",
@@ -709,7 +709,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "patch-news-541b4f8fe85a",
     "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see",
@@ -749,7 +749,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "patch-570-1851729137112094",
     "title": "Dota 2",
@@ -789,7 +789,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "patch-440-1852363463722683",
     "title": "Team Fortress 2",
@@ -1028,14 +1028,14 @@
    },
    "expiredRendered": true
   },
-  "mystery-game": {
+  "mystery-game-3": {
    "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2",
-   "slug": "mystery-game",
+   "slug": "mystery-game-3",
    "title": "Mystery Game 3 — Holiday Sale 2026",
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-17T18:33:57Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2",
     "title": "Mystery Game 3 — Holiday Sale 2026",
@@ -1118,7 +1118,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T18:33:57Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "patch-news-da7cc73254be",
     "title": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
@@ -1158,7 +1158,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
@@ -1199,7 +1199,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "steam-1245620",
     "title": "ELDEN RING",
@@ -1240,7 +1240,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
@@ -1281,7 +1281,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "steam-2288340",
     "title": "ACE COMBAT 8: WINGS OF THEVE",
@@ -1364,7 +1364,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "patch-553850-1852363463733773",
     "title": "Helldivers 2",
@@ -1404,7 +1404,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
@@ -1445,7 +1445,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-18T06:45:41Z",
+   "lastSeen": "2026-12-18T11:55:39Z",
    "snapshot": {
     "id": "tv-59249-2026-12-21",
     "title": "Anne Rice's Mayfair Witches · Season 3",

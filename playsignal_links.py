@@ -50,7 +50,8 @@ SLUG_OVERRIDES = {
     "steam-3764200": "resident-evil",
     "steam-3357650": "pragmata",
     "epic-641526672f1141f68b0c0d2ae293e523": "skull-and-bones",
-    "epic-b5d4165634b946f2a40e5162a7b6288f": "mystery",
+    "epic-b5d4165634b946f2a40e5162a7b6288f": "my-time-at-sandrock",
+    "epic-7b086ec5e2da42aa95a0197c4bea79e2": "mystery-game-3",
     "tv-84576": "ted",
     "tv-43708": "spidey",
     "tv-48830": "only-murders",
@@ -66,6 +67,15 @@ RESERVED_SLUGS = {
     "instagram", "bio", "x", "twitter", "facebook", "threads",
 }
 RESERVED_SLUGS |= set(CATEGORY_PATHS.values()) | set(CATEGORY_ALIASES) | set(PLATFORM_REDIRECTS)
+
+# Retired slugs that keep working as permanent one-hop redirects to their new slug.
+# Keys are reserved so a future card can never take an alias path for itself.
+SLUG_ALIASES = {
+    # Epic first listed the card as "Mystery Game"; it was revealed as My Time at Sandrock.
+    "mystery": "my-time-at-sandrock",
+    "mystery-game": "mystery-game-3",
+}
+RESERVED_SLUGS |= set(SLUG_ALIASES)
 
 STOP_WORDS = {
     "the", "a", "an", "of", "and", "or", "in", "on", "to", "for", "with", "at", "by", "from",
@@ -145,7 +155,17 @@ def _clean_slug(raw: str) -> str:
     return s[:32].strip("-")
 
 
+MYSTERY_PLACEHOLDER = re.compile(r"^\s*mystery\s+game(?:\s+(\d+))?\b", re.I)
+
+
 def slugify_title(title: str) -> str:
+    # Epic's unrevealed giveaways are titled "Mystery Game" / "Mystery Game N — ...".
+    # Keep their slug numbered so each drop gets its own link instead of reusing a
+    # revealed card's slug or colliding with next week's placeholder.
+    placeholder = MYSTERY_PLACEHOLDER.match(str(title or ""))
+    if placeholder:
+        number = placeholder.group(1)
+        return f"mystery-game-{number}" if number else "mystery-game"
     s = unicodedata.normalize("NFKD", str(title or "")).encode("ascii", "ignore").decode("ascii")
     s = re.split(r"[·—–|:]|\s+-\s+", s, maxsplit=1)[0]
     s = re.sub(r"^\s*what to expect (?:from|in)\s+", "", s, flags=re.I)

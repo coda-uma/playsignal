@@ -13,10 +13,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 - **Context:** My Time at Sandrock is free on the Epic Games Store for PC right now, and you only need to claim it once to keep it forever.
 - **Payoff:** The deadline is today, Friday, December 18 at 11 AM ET. After that the giveaway is gone, so grab it while it still costs nothing.
 - **CTA:** Open Epic Games Store and claim My Time at Sandrock before 11 AM ET.
-- **Short link:** https://play-signal.org/mystery  (play-signal.org/mystery)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/mystery; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/mystery; bio link = https://play-signal.org/instagram
+- **Short link:** https://play-signal.org/my-time-at-sandrock  (play-signal.org/my-time-at-sandrock)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/my-time-at-sandrock; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/my-time-at-sandrock; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/my-time-at-sandrock; bio link = https://play-signal.org/instagram
 - **Source:** https://store.epicgames.com/en-US/p/my-time-at-sandrock
 - [ ] Script copied
 - [ ] Clip filmed / edited
@@ -85,10 +85,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 - **Context:** Mystery Game 3 is part of Epic's Holiday Sale 2026 giveaway. The title stays secret until the drop unlocks, and it will be free on Epic Games Store.
 - **Payoff:** It unlocks today, Friday, December 18 at 11 AM ET, and the window is 24 hours only. Miss it and you wait for the next mystery drop.
 - **CTA:** Check the Epic free games page at 11 AM ET to see what drops.
-- **Short link:** https://play-signal.org/mystery-game  (play-signal.org/mystery-game)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/mystery-game; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/mystery-game; bio link = https://play-signal.org/instagram
+- **Short link:** https://play-signal.org/mystery-game-3  (play-signal.org/mystery-game-3)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-3; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/mystery-game-3; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/mystery-game-3; bio link = https://play-signal.org/instagram
 - **Source:** https://store.epicgames.com/en-US/free-games
 - [ ] Script copied
 - [ ] Clip filmed / edited
