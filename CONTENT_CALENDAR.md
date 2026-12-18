@@ -1,18 +1,18 @@
 # PlaySignal — 7-Day Posting Calendar
 
-_Generated from `data.json` (snapshot 2026-12-17T18:33:37Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
+_Generated from `data.json` (snapshot 2026-12-18T00:42:48Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
 
 **How to use:** open a card on the site → Quick Pitch → Copy script → film/record with voiceover → post with the short link below (`play-signal.org/<deal>`). Displayed links stay clean; tracking runs on the short-link page and platform entry redirects.
 
-## Day 1 — Thursday, Dec 17
+## Day 1 — Friday, Dec 18
 
 ### Free Games: My Time at Sandrock
 - **Status:** FREE NOW — Ends tomorrow · 11 AM ET
-- **Why it matters:** Epic is giving away My Time at Sandrock for free, and you keep it forever. Claim it before Fri, Dec 18 at 11 AM ET.
+- **Why it matters:** My Time at Sandrock is free on the Epic Games Store right now. Claim it once before Fri, Dec 18 at 11 AM ET and it is yours to keep forever.
 - **Hook:** Epic is giving away My Time at Sandrock, and you keep it forever.
-- **Context:** My Time at Sandrock is free on the Epic Games Store for PC right now. Claim it once and it stays in your library permanently.
-- **Payoff:** The giveaway ends Fri, Dec 18 at 11 AM ET. After that the price goes back up, so grab it while it costs nothing.
-- **CTA:** Claim it on Epic before Friday at 11 AM ET.
+- **Context:** My Time at Sandrock is free on the Epic Games Store for PC. You claim it once and it stays in your library permanently, no subscription needed.
+- **Payoff:** The catch is the clock. You have until Fri, Dec 18 at 11 AM ET to claim it at $0. After that, the giveaway is gone and you pay full price.
+- **CTA:** Open Epic Games Store and claim My Time at Sandrock before 11 AM ET.
 - **Short link:** https://play-signal.org/mystery  (play-signal.org/mystery)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/mystery; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/mystery; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -23,32 +23,32 @@ _Generated from `data.json` (snapshot 2026-12-17T18:33:37Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Steam Deals: Spyro Reignited Trilogy
-- **Status:** −90% — Ends Jan 4
-- **Why it matters:** Spyro Reignited Trilogy is 90% off at $3.99, down from $39.99. The sale ends Jan 4, so act before then.
-- **Hook:** Spyro Reignited Trilogy is 90% off on Steam right now.
-- **Context:** The bundle includes remastered versions of the original three Spyro games: Spyro the Dragon, Ripto's Rage, and Year of the Dragon, all in HD.
-- **Payoff:** It is $3.99, down from $39.99, which is 90% off. The sale ends Jan 4, so there is still time to grab it.
-- **CTA:** Open Steam and add Spyro to your cart before Jan 4.
-- **Short link:** https://play-signal.org/spyro  (play-signal.org/spyro)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/spyro; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/spyro; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/spyro; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/996580/
+### Steam Deals: Cyberpunk 2077
+- **Status:** −70% — Ends Jan 4
+- **Why it matters:** Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The open-world RPG set in Night City stays at that price until Jan 4.
+- **Hook:** Cyberpunk 2077 is 70% off on Steam, and that is a big cut.
+- **Context:** Cyberpunk 2077 is an open-world action-adventure RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and body modification.
+- **Payoff:** The price is $17.99, down from $59.99, a 70% discount. The deal runs until Jan 4, so you have time, but not forever.
+- **CTA:** Open Cyberpunk 2077 on Steam and grab it before Jan 4.
+- **Short link:** https://play-signal.org/cyberpunk  (play-signal.org/cyberpunk)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/cyberpunk; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/cyberpunk; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/cyberpunk; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/1091500/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 2 — Friday, Dec 18
+## Day 2 — Saturday, Dec 19
 
 ### Streaming Picks: Ted: The Animated Series · Season 1
 - **Status:** TODAY — Streams today
-- **Why it matters:** Ted: The Animated Series Season 1 premieres on Peacock today with 8 episodes. It picks up twelve years after the last movie.
-- **Hook:** Ted: The Animated Series premieres on Peacock today.
-- **Context:** It is a sequel to the Ted and Ted 2 films. Twelve years later, John and Ted are neighbors with families and dead-end jobs, enabling each other's bad ideas.
-- **Payoff:** Season 1 premieres today on Peacock with 8 episodes. If you liked the movies, this picks up the same thunder-buddy dynamic.
-- **CTA:** Open Peacock and start watching Ted: The Animated Series today.
+- **Why it matters:** Ted: The Animated Series Season 1 premieres today on Peacock with 8 episodes. It picks up twelve years after Ted 2, with John and Ted as neighbors.
+- **Hook:** Ted is back as an animated series, and Season 1 hits Peacock today.
+- **Context:** Ted: The Animated Series is a sequel to the Ted films, set twelve years after Ted 2. John and Ted are neighbors with families and dead-end jobs.
+- **Payoff:** Season 1 premieres today on Peacock with 8 episodes. The two lovable stoners enable each other's bad ideas about marriage, parenting, and adult life.
+- **CTA:** Open Peacock and start Ted: The Animated Series Season 1 today.
 - **Short link:** https://play-signal.org/ted  (play-signal.org/ted)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/ted; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/ted; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -59,85 +59,13 @@ _Generated from `data.json` (snapshot 2026-12-17T18:33:37Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Patch Notes & DLC: Counter-Strike 2
-- **Status:** UPDATE — Patched Dec 16
-- **Why it matters:** Counter-Strike 2 was patched Dec 16. It adds Champions Autograph Stickers to the Major Shop, puts all Major Shop stickers on sale, and fixes map gaps on Cache, Mirage, and Inferno.
-- **Hook:** Counter-Strike 2 got a new update on Dec 16.
-- **Context:** Champions Autograph Stickers are now in the Major Shop, and all Major Shop stickers are on sale. The patch also fixes pixel gaps on Cache and Mirage and adjusts Inferno visibility.
-- **Payoff:** The update also adds the next collection of service medals, available starting January 1, 2027. If you play CS2, these changes are live now.
-- **CTA:** Open Steam and read the full Counter-Strike 2 patch notes.
-- **Short link:** https://play-signal.org/counter-strike  (play-signal.org/counter-strike)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/counter-strike; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/counter-strike; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/counter-strike; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/news/app/730/view/1852363463726828
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
-
-## Day 3 — Saturday, Dec 19
-
-### Free Games: Mystery Game 3 — Holiday Sale 2026
-- **Status:** NEXT UP — Starts tomorrow · 11 AM ET
-- **Why it matters:** Epic's next free game is still a mystery. It unlocks Fri, Dec 18 at 11 AM ET and stays free for 24 hours only.
-- **Hook:** Epic's next free game is a mystery, and it unlocks tomorrow morning.
-- **Context:** Epic Games Store is keeping the title secret until the giveaway goes live. It is the third mystery drop of the Holiday Sale 2026.
-- **Payoff:** It unlocks Fri, Dec 18 at 11 AM ET and the window is 24 hours only. Miss it and you miss the freebie entirely.
-- **CTA:** Set a reminder for Fri, Dec 18 at 11 AM ET.
-- **Short link:** https://play-signal.org/mystery-game  (play-signal.org/mystery-game)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/mystery-game; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/mystery-game; bio link = https://play-signal.org/instagram
-- **Source:** https://store.epicgames.com/en-US/free-games
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
-
-### Steam Deals: ICARUS
-- **Status:** −90% — Ends Jan 4
-- **Why it matters:** ICARUS is 90% off at $3.74, down from $37.49. The sale ends Jan 4, so it is a cheap way into a survival game.
-- **Hook:** ICARUS is 90% off on Steam, down to $3.74.
-- **Context:** ICARUS is a solo or multiplayer PvE survival game. You explore a savage wilderness after terraforming went wrong, building, crafting, and hunting.
-- **Payoff:** It is $3.74, down from $37.49, which is 90% off. The sale ends Jan 4, so the discount will not last long.
-- **CTA:** Open Steam and grab ICARUS before Jan 4.
-- **Short link:** https://play-signal.org/icarus  (play-signal.org/icarus)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/icarus; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/icarus; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/icarus; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/1149460/
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
-
-## Day 4 — Sunday, Dec 20
-
-### Streaming Picks: Spidey and His Amazing Friends · Season 5
-- **Status:** TOMORROW — Streams tomorrow
-- **Why it matters:** Spidey and His Amazing Friends Season 5 continues on Disney+ tomorrow with episodes 23 and 24. It is a kids' action-adventure series about teamwork.
-- **Hook:** Spidey and His Amazing Friends returns to Disney+ tomorrow.
-- **Context:** Season 5 continues with episodes 23 and 24. Peter Parker teams up with Miles Morales and Gwen, plus heroes like Hulk and Black Panther.
-- **Payoff:** The new episodes stream tomorrow on Disney+. It is a kids' action-adventure show built around teamwork, so it is an easy watch for families.
-- **CTA:** Open Disney+ tomorrow for the new Spidey episodes.
-- **Short link:** https://play-signal.org/spidey  (play-signal.org/spidey)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/spidey; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/spidey; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/spidey; bio link = https://play-signal.org/instagram
-- **Source:** https://www.tvmaze.com/shows/43708/spidey-and-his-amazing-friends
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
-
 ### Patch Notes & DLC: Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu
 - **Status:** DLC — Dlc · Dec 17
-- **Why it matters:** Vampire Survivors announced a Final Update expansion on Dec 17, but Eurogamer reports it is not actually the last content in development.
-- **Hook:** Vampire Survivors announced a Final Update, but it is not actually final.
-- **Context:** The roguelite auto-shooter is starting to wind down years of support with one last expansion called Final Update. Eurogamer reports it has an absurd amount of stuff.
-- **Payoff:** The announcement landed Dec 17, and more content is still in development. If you play Vampire Survivors, expect one more big drop before support winds down.
-- **CTA:** Read the Eurogamer announcement for the full details.
+- **Why it matters:** Vampire Survivors announced a Final Update expansion on Dec 17. It is not actually the last content, since the roguelite auto-shooter keeps getting new stuff.
+- **Hook:** Vampire Survivors announced a Final Update, and it is not final.
+- **Context:** Vampire Survivors is starting the path to end its years of support with an expansion called Final Update, and it has an absurd amount of stuff.
+- **Payoff:** The announcement landed Dec 17, and it is actually not the last content in development. The roguelite auto-shooter keeps getting new stuff.
+- **CTA:** Read the announcement to see what is in the Final Update.
 - **Short link:** https://play-signal.org/vampire-survivors  (play-signal.org/vampire-survivors)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/vampire-survivors; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/vampire-survivors; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -148,20 +76,92 @@ _Generated from `data.json` (snapshot 2026-12-17T18:33:37Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 5 — Monday, Dec 21
+## Day 3 — Sunday, Dec 20
 
-### Steam Deals: Red Dead Redemption
-- **Status:** −60% — Ends Jan 4
-- **Why it matters:** Red Dead Redemption is 60% off at $19.99, down from $49.99. This is the PC debut of the predecessor to Red Dead Redemption 2, and the sale ends Jan 4.
-- **Hook:** Red Dead Redemption is 60% off on Steam at $19.99.
-- **Context:** This is the PC debut of the predecessor to Red Dead Redemption 2. You play former outlaw John Marston tracking down the Van der Linde Gang.
-- **Payoff:** It is $19.99, down from $49.99, which is 60% off. The sale ends Jan 4, so the window is closing.
-- **CTA:** Open Steam and grab Red Dead Redemption before Jan 4.
-- **Short link:** https://play-signal.org/red-dead  (play-signal.org/red-dead)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/red-dead; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/red-dead; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/red-dead; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/2668510/
+### Free Games: Mystery Game 3 — Holiday Sale 2026
+- **Status:** NEXT UP — Starts tomorrow · 11 AM ET
+- **Why it matters:** Epic's next holiday giveaway is still a mystery title. It unlocks Fri, Dec 18 at 11 AM ET and stays free for 24 hours only, so check back right on time.
+- **Hook:** Epic's next free game is a mystery, and it unlocks tomorrow morning.
+- **Context:** The Epic Games Store holiday sale keeps rolling with Mystery Game 3. The title is still secret, and it goes free for a 24-hour window only.
+- **Payoff:** It unlocks Fri, Dec 18 at 11 AM ET at $0. Miss the 24-hour window and you miss the drop, so set a reminder for the exact time.
+- **CTA:** Open Epic's free games page at 11 AM ET tomorrow and claim it.
+- **Short link:** https://play-signal.org/mystery-game  (play-signal.org/mystery-game)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/mystery-game; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/mystery-game; bio link = https://play-signal.org/instagram
+- **Source:** https://store.epicgames.com/en-US/free-games
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+### Steam Deals: Resident Evil Requiem
+- **Status:** −43% — Ends Jan 4
+- **Why it matters:** Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The action-adventure horror game holds that price until Jan 4.
+- **Hook:** Resident Evil Requiem is 43% off on Steam right now.
+- **Context:** Resident Evil Requiem is an action-adventure horror game on Steam. The store page promises a heart-stopping experience that will chill you to your core.
+- **Payoff:** It is $39.89, down from $69.99, a 43% discount. The deal ends Jan 4, so this is the window to grab it cheaper.
+- **CTA:** Open Resident Evil Requiem on Steam and buy before Jan 4.
+- **Short link:** https://play-signal.org/resident-evil  (play-signal.org/resident-evil)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/resident-evil; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/resident-evil; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/resident-evil; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/3764200/
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+## Day 4 — Monday, Dec 21
+
+### Streaming Picks: Spidey and His Amazing Friends · Season 5
+- **Status:** TOMORROW — Streams tomorrow
+- **Why it matters:** Spidey and His Amazing Friends Season 5 streams tomorrow on Disney+. Episodes S5E23 and S5E24 land for the kids' action-adventure series.
+- **Hook:** Spidey and His Amazing Friends returns tomorrow on Disney+.
+- **Context:** Spidey and His Amazing Friends is a children's action-adventure series where Peter Parker learns to work with friends like Miles Morales and Gwen.
+- **Payoff:** Season 5 streams tomorrow on Disney+ with episodes S5E23 and S5E24. The team-ups with heroes like Hulk and Black Panther continue.
+- **CTA:** Open Disney+ tomorrow and stream the new Spidey episodes.
+- **Short link:** https://play-signal.org/spidey  (play-signal.org/spidey)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/spidey; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/spidey; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/spidey; bio link = https://play-signal.org/instagram
+- **Source:** https://www.tvmaze.com/shows/43708/spidey-and-his-amazing-friends
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+### Patch Notes & DLC: Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see
+- **Status:** DLC — Dlc · Dec 17
+- **Why it matters:** Methodical Games hired Bungie veteran CJ Cowan as narrative design director on its unrevealed Halo game. He worked on Halo 2, Halo 3, ODST, and Reach.
+- **Hook:** The new Halo stewards hired a Bungie veteran to lead story.
+- **Context:** CJ Cowan, a 13-year Bungie veteran, joined Methodical Games as narrative design director on its as-yet-unrevealed Halo game.
+- **Payoff:** He worked on Halo 2, Halo 3, ODST, and Reach, then led story teams on Destiny and The Taken King. The announcement landed Dec 17.
+- **CTA:** Read the announcement to see what Methodical Games is building.
+- **Short link:** https://play-signal.org/methodical-games  (play-signal.org/methodical-games)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/methodical-games; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/methodical-games; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/methodical-games; bio link = https://play-signal.org/instagram
+- **Source:** https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+## Day 5 — Tuesday, Dec 22
+
+### Steam Deals: ELDEN RING
+- **Status:** −35% — Ends Jan 4
+- **Why it matters:** ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The acclaimed fantasy action RPG stays at that price until Jan 4.
+- **Hook:** ELDEN RING is 35% off on Steam, down to $38.99.
+- **Context:** ELDEN RING is the critically acclaimed fantasy action RPG. You rise as Tarnished, guided by grace, to brandish the power of the Elden Ring in the Lands Between.
+- **Payoff:** The price is $38.99, down from $59.99, a 35% discount. The deal ends Jan 4, so the window to grab it is open now.
+- **CTA:** Open ELDEN RING on Steam and grab the 35% discount before Jan 4.
+- **Short link:** https://play-signal.org/elden-ring  (play-signal.org/elden-ring)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/elden-ring; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/elden-ring; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/elden-ring; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/1245620/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -169,10 +169,10 @@ _Generated from `data.json` (snapshot 2026-12-17T18:33:37Z). Refresh data every 
 
 ### Streaming Picks: I Play Rocky
 - **Status:** #1 MOVIE — Top chart · #1 movie
-- **Why it matters:** I Play Rocky is the #1 movie on Apple TV's top movies chart. It is $24.99 to rent or buy digitally, and tells how Sylvester Stallone bet on himself to play Rocky.
+- **Why it matters:** I Play Rocky is the #1 movie on Apple TV. It tells how Sylvester Stallone bet everything on himself to play the lead role in Rocky, and it rents or buys for $24.99.
 - **Hook:** I Play Rocky is the number one movie on Apple TV right now.
-- **Context:** It tells the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky, against seemingly impossible odds.
-- **Payoff:** It is $24.99 to rent or buy digitally on Apple TV. It is sitting at number one on the top movies chart, so it is getting attention.
+- **Context:** I Play Rocky tells the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.
+- **Payoff:** It sits at #1 on Apple TV's top movies chart. You can rent or buy it digitally for $24.99 if you want to see the story.
 - **CTA:** Open Apple TV and rent or buy I Play Rocky for $24.99.
 - **Short link:** https://play-signal.org/rocky  (play-signal.org/rocky)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/rocky; pinned comment = same link
@@ -184,51 +184,51 @@ _Generated from `data.json` (snapshot 2026-12-17T18:33:37Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 6 — Tuesday, Dec 22
+## Day 6 — Wednesday, Dec 23
 
-### Patch Notes & DLC: Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see
+### Patch Notes & DLC: Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview
 - **Status:** DLC — Dlc · Dec 17
-- **Why it matters:** Methodical Games hired CJ Cowan, a 13-year Bungie veteran, as narrative design director on its unrevealed Halo game. Eurogamer reported it Dec 17.
-- **Hook:** Methodical Games hired a 13-year Bungie veteran to lead Halo story.
-- **Context:** CJ Cowan joined Methodical Games as narrative design director on its as-yet-unrevealed Halo game. He worked on Halo 2, Halo 3, ODST, and Reach.
-- **Payoff:** He also led story teams on the original Destiny and The Taken King. The hire was reported Dec 17, and the Halo game is still unrevealed.
-- **CTA:** Read the Eurogamer report for the full details.
-- **Short link:** https://play-signal.org/methodical-games  (play-signal.org/methodical-games)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/methodical-games; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/methodical-games; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/methodical-games; bio link = https://play-signal.org/instagram
-- **Source:** https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran
+- **Why it matters:** IGN previewed Atomic Heart: The Cube on Dec 17. It calls the multiplayer take on the retro-sci-fi shooter compelling and solo-friendly.
+- **Hook:** Atomic Heart: The Cube is a solo-friendly take on Destiny, per IGN.
+- **Context:** Atomic Heart: The Cube is Mundfish's multiplayer swing at its retro-sci-fi shooter, following four DLC expansions and a sequel announcement.
+- **Payoff:** IGN's Dec 17 preview calls it compelling and solo-friendly, citing the strange characters and memorable boss fights. The original released in 2023.
+- **CTA:** Read the IGN preview to see what The Cube looks like.
+- **Short link:** https://play-signal.org/atomic-heart  (play-signal.org/atomic-heart)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/atomic-heart; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/atomic-heart; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/atomic-heart; bio link = https://play-signal.org/instagram
+- **Source:** https://www.ign.com/articles/atomic-heart-the-cube-is-a-compelling-solo-friendly-take-on-destiny-ign-preview
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Steam Deals: ARMORED CORE VI FIRES OF RUBICON
-- **Status:** −50% — Ends Jan 4
-- **Why it matters:** ARMORED CORE VI FIRES OF RUBICON is 50% off at $29.99, down from $59.99. The sale ends Jan 4.
-- **Hook:** ARMORED CORE VI FIRES OF RUBICON is 50% off on Steam.
-- **Context:** It is a new action game built on the ARMORED CORE series, using what FromSoftware learned from its recent action games.
-- **Payoff:** It is $29.99, down from $59.99, which is 50% off. The sale ends Jan 4, so the discount is still live for now.
-- **CTA:** Open Steam and add ARMORED CORE VI before Jan 4.
-- **Short link:** https://play-signal.org/armored-core  (play-signal.org/armored-core)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/armored-core; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/armored-core; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/armored-core; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/1888160/
+### Steam Deals: Baldur's Gate 3
+- **Status:** −35% — Ends Jan 4
+- **Why it matters:** Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The story-rich Dungeons & Dragons RPG holds that price until Jan 4.
+- **Hook:** Baldur's Gate 3 is 35% off on Steam at $38.99.
+- **Context:** Baldur's Gate 3 is a story-rich, party-based RPG set in the Dungeons & Dragons universe, where your choices shape a tale of fellowship and betrayal.
+- **Payoff:** It is $38.99, down from $59.99, a 35% discount. The deal ends Jan 4, so this is the time to jump in if you have been waiting.
+- **CTA:** Open Baldur's Gate 3 on Steam and buy before Jan 4.
+- **Short link:** https://play-signal.org/baldur-s  (play-signal.org/baldur-s)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/baldur-s; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/baldur-s; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/baldur-s; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/1086940/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 7 — Wednesday, Dec 23
+## Day 7 — Thursday, Dec 24
 
 ### Streaming Picks: Only Murders in the Building · S6E5
 - **Status:** DEC 22 — Streams Tue, Dec 22
-- **Why it matters:** Only Murders in the Building S6E5 streams on Hulu Tue, Dec 22. The comedy-crime-mystery series follows three New Yorkers solving murders in their building.
-- **Hook:** Only Murders in the Building returns with S6E5 on Hulu.
-- **Context:** The comedy-crime-mystery series follows three New Yorkers who share an interest in solving true crime, but only for murders in their own building.
-- **Payoff:** Episode 5 of Season 6 streams Tue, Dec 22 on Hulu. If you are following the season, this is the next episode to catch.
-- **CTA:** Open Hulu on Tue, Dec 22 for S6E5.
+- **Why it matters:** Only Murders in the Building S6E5 streams Tue, Dec 22 on Hulu. The comedy-crime-mystery follows three New Yorkers who solve true crime in their building.
+- **Hook:** Only Murders in the Building is back with S6E5 on Hulu.
+- **Context:** Only Murders in the Building follows three New Yorkers who share an interest in solving true crime, but keep their amateur sleuthing to their own building.
+- **Payoff:** S6E5 streams Tue, Dec 22 on Hulu. If you are following the comedy-crime-mystery, that is the date to mark.
+- **CTA:** Open Hulu and set a reminder for S6E5 on Dec 22.
 - **Short link:** https://play-signal.org/only-murders  (play-signal.org/only-murders)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/only-murders; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/only-murders; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -239,18 +239,18 @@ _Generated from `data.json` (snapshot 2026-12-17T18:33:37Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Patch Notes & DLC: Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview
-- **Status:** DLC — Dlc · Dec 17
-- **Why it matters:** IGN previewed Atomic Heart: The Cube on Dec 17, calling it a compelling, solo-friendly take on Destiny. Developer Mundfish has shipped four DLC expansions and announced a sequel.
-- **Hook:** Atomic Heart: The Cube is a solo-friendly take on Destiny, per IGN.
-- **Context:** Mundfish is translating Atomic Heart's retro-sci-fi world to multiplayer. IGN's preview highlights its compelling aesthetic, strange characters, and memorable boss fights.
-- **Payoff:** The preview landed Dec 17. Mundfish has already shipped four DLC expansions and announced a sequel, so The Cube is another big swing for the studio.
-- **CTA:** Read the IGN preview for the full impressions.
-- **Short link:** https://play-signal.org/atomic-heart  (play-signal.org/atomic-heart)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/atomic-heart; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/atomic-heart; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/atomic-heart; bio link = https://play-signal.org/instagram
-- **Source:** https://www.ign.com/articles/atomic-heart-the-cube-is-a-compelling-solo-friendly-take-on-destiny-ign-preview
+### Patch Notes & DLC: Dota 2
+- **Status:** MAJOR UPDATE — Patched Dec 9
+- **Why it matters:** Dota 2 added a new combined hero, BEX & BOGG, in the Dec 9 patch. Bex is a junior witch second class who summoned the World Devourer for friendship.
+- **Hook:** Dota 2 has a new combined hero: BEX & BOGG.
+- **Context:** Bex is a junior witch second class who was told not to summon Bogg Shuggoth, the World Devourer, into our world. She did anyway.
+- **Payoff:** The patch landed Dec 9 and introduces BEX & BOGG as Dota's newest combined hero. It turns out Bogg only wanted to devour her friendship.
+- **CTA:** Read the full patch notes to see what BEX & BOGG can do.
+- **Short link:** https://play-signal.org/dota  (play-signal.org/dota)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/dota; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/dota; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/dota; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/news/app/570/view/1851729137112094
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
