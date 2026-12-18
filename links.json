@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T12:40:40Z",
+ "updatedAt": "2026-12-18T18:37:30Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
@@ -48,7 +48,7 @@
    "slug": "mystery",
    "title": "My Time at Sandrock",
    "category": "free",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T14:58:50Z",
    "lastSeen": "2026-12-18T12:41:01Z",
    "snapshot": {
@@ -82,7 +82,8 @@
     "expires": "2026-12-18T16:00:00Z",
     "date": "2026-12-17T16:00:00Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "spyro": {
    "id": "steam-996580",
@@ -259,7 +260,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
@@ -271,7 +272,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
     "imageAlt": "Resident Evil Requiem Steam header art",
-    "why": "Resident Evil Requiem is 43% off on Steam, $39.89 down from $69.99. The sale ends Jan 4, so the discount is live for a limited window.",
+    "why": "Resident Evil Requiem is $39.89 on Steam, 43% off the $69.99 price. The discount ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -289,7 +290,7 @@
     "link": "https://store.steampowered.com/app/3764200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T12:40:40Z",
+    "date": "2026-12-18T18:37:30Z",
     "score": 91
    }
   },
@@ -384,7 +385,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "tv-43708-2026-12-18",
     "title": "Spidey and His Amazing Friends · Season 5",
@@ -397,7 +398,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283968.jpg",
     "imageLayout": "poster",
     "imageAlt": "Spidey and His Amazing Friends poster",
-    "why": "Spidey and His Amazing Friends Season 5 episodes 23 and 24 stream today on Disney+. It is a same-day drop for the kids' action series.",
+    "why": "Spidey and His Amazing Friends Season 5 episodes S5E23 and S5E24 stream today on Disney+. Good pick if you have young Spider-Man fans at home.",
     "facts": [
      [
       "Date",
@@ -425,7 +426,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "tv-48830-2026-12-22",
     "title": "Only Murders in the Building · S6E5",
@@ -466,7 +467,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "tv-33234-2026-12-22",
     "title": "The Boulet Brothers' Dragula · S7E9",
@@ -479,7 +480,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Boulet Brothers' Dragula poster",
-    "why": "The Boulet Brothers' Dragula S7E9 streams Tuesday, Dec 22 on Shudder. The drag competition series continues its seventh season.",
+    "why": "The Boulet Brothers' Dragula S7E9 streams Tuesday, Dec 22 on Shudder. The drag competition keeps pushing past the usual boundaries.",
     "facts": [
      [
       "Date",
@@ -507,7 +508,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "movie-apple-1-i-play-rocky",
     "title": "I Play Rocky",
@@ -520,7 +521,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "I Play Rocky movie poster",
-    "why": "I Play Rocky is the #1 movie on Apple TV's top chart, available to rent or buy for $24.99. It tells how Sylvester Stallone bet everything on himself.",
+    "why": "I Play Rocky is the #1 movie on Apple TV's top chart right now. It is $24.99 to rent or buy digitally.",
     "facts": [
      [
       "Chart",
@@ -548,7 +549,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "movie-apple-2-spider-man-brand-new-day",
     "title": "Spider-Man: Brand New Day",
@@ -561,7 +562,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "Spider-Man: Brand New Day movie poster",
-    "why": "Spider-Man: Brand New Day is the #2 movie on Apple TV's top chart, available to rent or buy for $19.99. It is digital now.",
+    "why": "Spider-Man: Brand New Day is the #2 movie on Apple TV's top chart. It is $19.99 to rent or buy digitally.",
     "facts": [
      [
       "Chart",
@@ -589,19 +590,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Anti-Cheat Enforcement Update - 12/16/2026",
+    "eyebrow": "Anti-Cheat Enforcement Update",
     "deadline": "Patched Dec 16",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
     "imageAlt": "Apex Legends Steam header art",
-    "why": "Apex Legends' anti-cheat update targets unauthorized controller hardware and software. The enforcement wave hit 366,504 high-ranking players on Xbox and PlayStation.",
+    "why": "Apex Legends' Dec 16 anti-cheat update targets unauthorized controller hardware and software. One enforcement wave hit 366,504 high-ranking players on Xbox and PlayStation.",
     "facts": [
      [
       "Released",
@@ -629,7 +630,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
@@ -641,7 +642,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
     "imageAlt": "Counter-Strike 2 Steam header art",
-    "why": "Counter-Strike 2 patched Dec 16 with map fixes for Cache, Mirage, and Inferno, plus Champions Autograph Stickers in the Major Shop. New service medals start January 1, 2027.",
+    "why": "Counter-Strike 2's Dec 16 update adds Champions Autograph Stickers to the Major Shop and puts all Major Shop stickers on sale. It also fixes map gaps and adds service medals.",
     "facts": [
      [
       "Released",
@@ -708,7 +709,7 @@
    "slug": "methodical-games",
    "title": "Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T14:58:50Z",
    "lastSeen": "2026-12-18T12:41:01Z",
    "snapshot": {
@@ -741,7 +742,8 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-17T13:16:30Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "dota": {
    "id": "patch-570-1851729137112094",
@@ -750,7 +752,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "patch-570-1851729137112094",
     "title": "Dota 2",
@@ -790,7 +792,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "patch-440-1852363463722683",
     "title": "Team Fortress 2",
@@ -802,7 +804,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 patched Dec 15 with security and stability improvements and community bug fixes. The full notes are on Steam.",
+    "why": "Team Fortress 2's Dec 15 update focuses on security and stability improvements. It includes community fixes for Explosive Headshot, Mr. Juice, and The Freedom Staff.",
     "facts": [
      [
       "Released",
@@ -1032,42 +1034,42 @@
   "mystery-game": {
    "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2",
    "slug": "mystery-game",
-   "title": "Mystery Game 3 — Holiday Sale 2026",
+   "title": "PlateUp!",
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-17T18:33:57Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2",
-    "title": "Mystery Game 3 — Holiday Sale 2026",
+    "title": "PlateUp!",
     "category": "free",
     "source": "Epic Games Store",
-    "eyebrow": "Next up · mystery drop",
-    "deadline": "Starts today · 11 AM ET",
-    "badge": "NEXT UP",
-    "badgeTone": "amber",
-    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
-    "imageAlt": "Epic Games Store mystery giveaway teaser art",
-    "why": "Epic's next free game is still a mystery, but it unlocks at 11 AM ET today and lasts 24 hours. Check back when the reveal drops.",
+    "eyebrow": "Free now · keep forever",
+    "deadline": "Ends tomorrow · 11 AM ET",
+    "badge": "FREE NOW",
+    "badgeTone": "lime",
+    "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+    "imageAlt": "Key art for PlateUp!",
+    "why": "PlateUp! is free on the Epic Games Store right now, and once you claim it, it stays in your library for good. The offer ends tomorrow at 11 AM ET.",
     "facts": [
      [
       "Price",
-      "$0 · mystery title"
+      "$0 · keep forever"
      ],
      [
-      "Unlocks",
-      "Fri, Dec 18 · 11 AM ET"
+      "Claim by",
+      "Sat, Dec 19 · 11 AM ET"
      ],
      [
-      "Window",
-      "24 hours only"
+      "Where",
+      "Epic Games Store · PC"
      ]
     ],
-    "link": "https://store.epicgames.com/en-US/free-games",
-    "linkLabel": "Open Epic free games",
-    "expires": "2026-12-18T16:00:00Z",
+    "link": "https://store.epicgames.com/en-US/p/plateup-a99631",
+    "linkLabel": "Claim on Epic",
+    "expires": "2026-12-19T16:00:00Z",
     "date": "2026-12-18T16:00:00Z",
-    "score": 88
+    "score": 94
    }
   },
   "icarus": {
@@ -1117,7 +1119,7 @@
    "slug": "atomic-heart",
    "title": "Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T18:33:57Z",
    "lastSeen": "2026-12-18T12:41:01Z",
    "snapshot": {
@@ -1150,7 +1152,8 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-17T16:00:00Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "cyberpunk": {
    "id": "steam-1091500",
@@ -1159,7 +1162,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
@@ -1171,7 +1174,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "imageAlt": "Cyberpunk 2077 Steam header art",
-    "why": "Cyberpunk 2077 is 70% off on Steam, $17.99 down from $59.99. The sale runs until Jan 4, so the discount is live for a limited window.",
+    "why": "Cyberpunk 2077 is $17.99 on Steam, 70% off the $59.99 list price. The discount runs until Jan 4.",
     "facts": [
      [
       "Price",
@@ -1189,7 +1192,7 @@
     "link": "https://store.steampowered.com/app/1091500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T12:40:40Z",
+    "date": "2026-12-18T18:37:30Z",
     "score": 97
    }
   },
@@ -1200,7 +1203,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "steam-1245620",
     "title": "ELDEN RING",
@@ -1212,7 +1215,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
     "imageAlt": "ELDEN RING Steam header art",
-    "why": "Elden Ring is 35% off on Steam, $38.99 down from $59.99. The sale ends Jan 4, so the discount is live for a limited window.",
+    "why": "ELDEN RING is $38.99 on Steam, 35% off the $59.99 list price. The sale ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -1230,7 +1233,7 @@
     "link": "https://store.steampowered.com/app/1245620/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T12:40:40Z",
+    "date": "2026-12-18T18:37:30Z",
     "score": 88
    }
   },
@@ -1241,7 +1244,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
@@ -1253,7 +1256,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
     "imageAlt": "Baldur's Gate 3 Steam header art",
-    "why": "Baldur's Gate 3 is 35% off on Steam, $38.99 down from $59.99. The sale ends Jan 4, so the discount is live for a limited window.",
+    "why": "Baldur's Gate 3 is $38.99 on Steam, 35% off the $59.99 price. The sale ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -1271,7 +1274,7 @@
     "link": "https://store.steampowered.com/app/1086940/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T12:40:40Z",
+    "date": "2026-12-18T18:37:30Z",
     "score": 88
    }
   },
@@ -1280,7 +1283,7 @@
    "slug": "ace-combat",
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "category": "steam",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-18T00:43:26Z",
    "lastSeen": "2026-12-18T12:41:01Z",
    "snapshot": {
@@ -1314,7 +1317,8 @@
     "expires": "2027-01-04T18:00:00Z",
     "date": "2026-12-18T12:40:40Z",
     "score": 86
-   }
+   },
+   "expiredRendered": true
   },
   "star-wars": {
    "id": "steam-4078430",
@@ -1365,7 +1369,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "patch-553850-1852363463733773",
     "title": "Helldivers 2",
@@ -1377,7 +1381,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
     "imageAlt": "Helldivers 2 Steam header art",
-    "why": "Helldivers 2's December 2026 developer blog explains fixes for Stratagem bouncing and Hellpod steering. It was patched Dec 17.",
+    "why": "Helldivers 2's December developer blog explains the work on Stratagem bouncing and Hellpod steering fixes. It was patched Dec 17.",
     "facts": [
      [
       "Released",
@@ -1405,7 +1409,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
@@ -1417,7 +1421,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
     "imageAlt": "Red Dead Redemption 2 Steam header art",
-    "why": "Red Dead Redemption 2 is 75% off on Steam, down to $14.99 from $59.99. The sale ends Jan 4, so the discount is live for a limited window.",
+    "why": "Red Dead Redemption 2 is down to $14.99 on Steam, 75% off its usual $59.99. The sale runs through Jan 4, so there is time to decide.",
     "facts": [
      [
       "Price",
@@ -1435,7 +1439,7 @@
     "link": "https://store.steampowered.com/app/1174180/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T12:40:40Z",
+    "date": "2026-12-18T18:37:30Z",
     "score": 97
    }
   },
@@ -1446,7 +1450,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "tv-59249-2026-12-21",
     "title": "Anne Rice's Mayfair Witches · Season 3",
@@ -1487,7 +1491,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T12:41:01Z",
-   "lastSeen": "2026-12-18T12:41:01Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
    "snapshot": {
     "id": "patch-news-f347b134a52e",
     "title": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC Controversy",
@@ -1499,7 +1503,7 @@
     "badgeTone": "amber",
     "image": "https://assets-prd.ignimgs.com/2023/05/11/crusaderkings3toursandtournamentslaunchtrailer-ign-blogroll1-1683824738072.jpg",
     "imageAlt": "Paradox Reportedly Tells Employees 'AI is Mandatory' After Crusader Kings 3 DLC  announcement art",
-    "why": "IGN reports Paradox told employees AI is mandatory after the Crusader Kings 3 Silk & Silver DLC drew controversy over AI-authored events. The report ran Dec 17.",
+    "why": "IGN reports Paradox told employees that AI use is mandatory, after players found AI-authored events in the Crusader Kings 3 DLC Silk & Silver. The story broke Dec 17.",
     "facts": [
      [
       "Released",
@@ -1517,6 +1521,168 @@
     "link": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
     "linkLabel": "Read announcement",
     "date": "2026-12-17T22:46:03Z",
+    "score": 94
+   }
+  },
+  "mystery-game-5569": {
+   "id": "epic-72467132b3e742c79481a79eaf6c9acc",
+   "slug": "mystery-game-5569",
+   "title": "Mystery Game 4 — Holiday Sale 2026",
+   "category": "free",
+   "active": true,
+   "firstSeen": "2026-12-18T18:37:50Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
+   "snapshot": {
+    "id": "epic-72467132b3e742c79481a79eaf6c9acc",
+    "title": "Mystery Game 4 — Holiday Sale 2026",
+    "category": "free",
+    "source": "Epic Games Store",
+    "eyebrow": "Next up · mystery drop",
+    "deadline": "Starts tomorrow · 11 AM ET",
+    "badge": "NEXT UP",
+    "badgeTone": "amber",
+    "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
+    "imageAlt": "Epic Games Store mystery giveaway teaser art",
+    "why": "Epic's next holiday giveaway unlocks tomorrow at 11 AM ET, but the title is still a mystery. It stays free for 24 hours only, so set a reminder.",
+    "facts": [
+     [
+      "Price",
+      "$0 · mystery title"
+     ],
+     [
+      "Unlocks",
+      "Sat, Dec 19 · 11 AM ET"
+     ],
+     [
+      "Window",
+      "24 hours only"
+     ]
+    ],
+    "link": "https://store.epicgames.com/en-US/free-games",
+    "linkLabel": "Open Epic free games",
+    "expires": "2026-12-19T16:00:00Z",
+    "date": "2026-12-19T16:00:00Z",
+    "score": 88
+   }
+  },
+  "first-light": {
+   "id": "steam-3768760",
+   "slug": "first-light",
+   "title": "007 First Light",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-18T18:37:50Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
+   "snapshot": {
+    "id": "steam-3768760",
+    "title": "007 First Light",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Big cut · limited time",
+    "deadline": "Ends Jan 4",
+    "badge": "−50%",
+    "badgeTone": "pink",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+    "imageAlt": "007 First Light Steam header art",
+    "why": "007 First Light is half off on Steam at $34.99, down from $69.99. The sale ends Jan 4.",
+    "facts": [
+     [
+      "Price",
+      "$34.99 · was $69.99"
+     ],
+     [
+      "Discount",
+      "50% off"
+     ],
+     [
+      "Ends",
+      "Jan 4"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/3768760/",
+    "linkLabel": "Open on Steam",
+    "expires": "2027-01-04T18:00:00Z",
+    "date": "2026-12-18T18:37:30Z",
+    "score": 94
+   }
+  },
+  "judas-director": {
+   "id": "patch-news-6b360c0052c2",
+   "slug": "judas-director",
+   "title": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-18T18:37:50Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
+   "snapshot": {
+    "id": "patch-news-6b360c0052c2",
+    "title": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
+    "category": "patches",
+    "source": "IGN",
+    "eyebrow": "DLC & announcements",
+    "deadline": "Dlc · Dec 18",
+    "badge": "DLC",
+    "badgeTone": "amber",
+    "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-e9927eea07ac57dc512aa87a5cc525864d77d1d9-1920x1080-1797534571951.jpg",
+    "imageAlt": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea Wha announcement art",
+    "why": "Judas director Ken Levine says AI has no idea what fun is, in an IGN interview published Dec 18. It is a blunt take from a veteran designer.",
+    "facts": [
+     [
+      "Released",
+      "Dec 18, 2026"
+     ],
+     [
+      "Source",
+      "IGN"
+     ],
+     [
+      "Focus",
+      "Judas Director Ken Levine on AI in Game…"
+     ]
+    ],
+    "link": "https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is",
+    "linkLabel": "Read announcement",
+    "date": "2026-12-18T15:05:00Z",
+    "score": 94
+   }
+  },
+  "crusader-kings-84df": {
+   "id": "patch-news-77b835d8704a",
+   "slug": "crusader-kings-84df",
+   "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan ba",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-18T18:37:50Z",
+   "lastSeen": "2026-12-18T18:37:50Z",
+   "snapshot": {
+    "id": "patch-news-77b835d8704a",
+    "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan ba",
+    "category": "patches",
+    "source": "Eurogamer",
+    "eyebrow": "DLC & announcements",
+    "deadline": "Dlc · Dec 18",
+    "badge": "DLC",
+    "badgeTone": "amber",
+    "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "imageAlt": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI announcement art",
+    "why": "Eurogamer reports Paradox introduced a generative AI mandate for developers, after fans spotted AI use in a recent DLC. The story published Dec 18.",
+    "facts": [
+     [
+      "Released",
+      "Dec 18, 2026"
+     ],
+     [
+      "Source",
+      "Eurogamer"
+     ],
+     [
+      "Focus",
+      "Crusader Kings developer Paradox…"
+     ]
+    ],
+    "link": "https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash",
+    "linkLabel": "Read announcement",
+    "date": "2026-12-18T16:52:20Z",
     "score": 94
    }
   }
