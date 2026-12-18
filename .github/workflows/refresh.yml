@@ -40,6 +40,10 @@ jobs:
           # Optional tip jar link (e.g. https://ko-fi.com/yourhandle), public repo Variable.
           SUPPORT_URL: ${{ vars.SUPPORT_URL }}
           SUPPORT_LABEL: ${{ vars.SUPPORT_LABEL }}
+          # Optional email-alert signup: public hosted-form URL (Buttondown, Substack, Formspree, ...).
+          ALERTS_FORM_ACTION: ${{ vars.ALERTS_FORM_ACTION }}
+          ALERTS_EMAIL_FIELD: ${{ vars.ALERTS_EMAIL_FIELD }}
+          ALERTS_HIDDEN_JSON: ${{ vars.ALERTS_HIDDEN_JSON }}
         run: |
           python update_data.py
           python make_calendar.py

@@ -279,6 +279,7 @@ def footer_html(slug: str) -> str:
     <p style="margin:6px 0 0">Some outbound links may be affiliate links; if you buy through them we may earn a commission at no extra cost to you. Prices and availability can change — the official page is always the final word. PlaySignal is not affiliated with Steam, Epic Games, Apple, TVmaze, or the publishers listed.</p>
     <ul class="foot-links">
       <li><a href="{esc(home)}" data-track="internal" data-label="all_deals">All live deals</a></li>
+      <li><a href="{esc(home)}#alerts" data-track="internal" data-label="alert_signup">Email alerts</a></li>
       <li><a href="../steam/">Steam deals</a></li>
       <li><a href="../free/">Free games</a></li>
       <li><a href="../streaming/">Streaming picks</a></li>
@@ -534,7 +535,9 @@ CONTACT_ISSUES = "https://github.com/coda-uma/playsignal/issues"
 
 def trust_pages() -> dict[str, str]:
     privacy = f"""
-<p>PlaySignal is a static deal-roundup site. You do not need an account, and we do not ask for your name, email, or payment details.</p>
+<p>PlaySignal is a static deal-roundup site. You do not need an account, and we do not ask for your name or payment details. The only optional personal detail is an email address if you choose to sign up for deal alerts.</p>
+<h2>Email alerts (optional)</h2>
+<p>If you sign up for PlaySignal email alerts, your email address is sent to the email provider named on the signup form and stored there solely to deliver deal alerts. It is not sold or shared for other purposes. Every alert email includes an unsubscribe link.</p>
 <h2>What is stored</h2>
 <ul>
   <li><b>On your device:</b> display preferences (theme, saved picks) and a short local list of the last 50 link clicks are kept in your browser's localStorage. They never leave your browser unless analytics is configured by the site operator.</li>

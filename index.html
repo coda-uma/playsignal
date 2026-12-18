@@ -207,6 +207,21 @@ body.reduce-motion .btn-chime.ring .ic{animation:none}
 .yamcha-caption span{font-size:.72rem;color:#d8b98f}
 body.reduce-motion .btn-chime.wobble,body.reduce-motion .yamcha-card.fizzle,body.reduce-motion .yamcha-card.flash::after,body.reduce-motion .yamcha-burst.open::before{animation:none !important}
 body.reduce-motion .yamcha-burst,body.reduce-motion .yamcha-card{transition:none}
+/* Deal-alert email signup drawer */
+.alerts-copy{margin:0;font-size:.86rem;line-height:1.55;color:var(--soft)}
+.alerts-form{display:flex;flex-direction:column;gap:10px}
+.alerts-label{font-family:var(--font-mono);font-size:.6rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.alerts-input{width:100%;height:44px;padding:0 12px;border-radius:3px;border:1px solid #2c4a68;background:#1b2838;color:#fff;font-size:.95rem;outline:none;transition:border-color .15s,background .15s,box-shadow .15s}
+.alerts-input::placeholder{color:#7b8b9a}
+.alerts-input:focus{border-color:var(--link);background:#223a52;box-shadow:0 0 0 2px rgba(102,192,244,.2)}
+.alerts-form .btn-hero{width:100%;border:0;cursor:pointer}
+.alerts-note{margin:0;font-size:.72rem;line-height:1.5;color:var(--muted)}
+.alerts-note a{color:var(--link)}
+.alerts-error{margin:0;font-size:.76rem;color:#ff9e9e}
+.alerts-done{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:6px;border:1px solid rgba(190,238,17,.35);background:rgba(190,238,17,.08);color:#e9ffc0;font-size:.86rem;line-height:1.5}
+.alerts-done b{color:#fff;font-size:.95rem}
+.alerts-done[hidden],.alerts-form[hidden],.alerts-error[hidden],.alerts-note[hidden]{display:none}
+.alerts-reset{align-self:flex-start;padding:0;border:0;background:none;color:var(--link);font-size:.76rem;text-decoration:underline;cursor:pointer}
 .hero-hot{position:relative;min-width:0;padding:14px;border-radius:10px;background:linear-gradient(180deg,rgba(30,49,72,.95) 0%,rgba(14,20,27,.97) 100%);border:1px solid rgba(102,192,244,.32);box-shadow:0 26px 54px -24px rgba(0,0,0,.92),inset 0 1px 0 rgba(255,255,255,.05);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .hero-hot::before{content:'';position:absolute;inset:-1px;z-index:0;border-radius:inherit;pointer-events:none;background:radial-gradient(480px 180px at 88% 0%,rgba(var(--accent-rgb),.2),transparent 70%)}
 .hero-hot > *{position:relative;z-index:1}
@@ -1082,6 +1097,37 @@ input[type="range"]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;b
     </div>
   </div>
 </aside>
+<aside class="drawer" id="alerts-drawer" role="dialog" aria-modal="true" aria-labelledby="alerts-title" aria-hidden="true">
+  <div class="drawer-head">
+    <div>
+      <div class="drawer-kicker"><i></i>DEAL ALERTS</div>
+      <h2 id="alerts-title">Get PlaySignal alerts</h2>
+      <p>One short email when a genuinely good deal or a big free game drops. No spam, unsubscribe anytime.</p>
+    </div>
+    <button class="icon-btn" type="button" data-close-drawer aria-label="Close deal alerts">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body">
+    <p class="alerts-copy" id="alerts-copy">Pick the deals worth your time: free Epic games, standout Steam discounts, and big streaming premieres — sent only when they are worth opening.</p>
+    <form class="alerts-form" id="alerts-form" method="post" action="" target="alerts-sink">
+      <label class="alerts-label" for="alerts-email">Email address</label>
+      <input class="alerts-input" id="alerts-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required maxlength="254">
+      <div id="alerts-hidden" hidden></div>
+      <p class="alerts-error" id="alerts-error" role="alert" hidden>Please enter a valid email address.</p>
+      <button class="btn-hero" type="submit" id="alerts-submit">Notify me
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <p class="alerts-note">We only use your email to send PlaySignal deal alerts. Unsubscribe from any email. See our <a href="privacy/">privacy policy</a>.</p>
+    </form>
+    <div class="alerts-done" id="alerts-done" hidden role="status">
+      <b id="alerts-done-title">Almost there!</b>
+      <span id="alerts-done-text">Check your inbox to confirm your email and start getting alerts.</span>
+      <button class="alerts-reset" type="button" id="alerts-reset">Use a different email</button>
+    </div>
+  </div>
+</aside>
+<iframe name="alerts-sink" id="alerts-sink" hidden title="Deal alert signup" tabindex="-1" aria-hidden="true"></iframe>
 <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
 <div class="yamcha-burst" id="yamcha-burst" role="dialog" aria-modal="true" aria-label="Email alerts exploded" aria-hidden="true">
   <div class="yamcha-card" id="yamcha-card">
@@ -1104,6 +1150,7 @@ let UPDATED_AT = "";
 let TICKER = [];
 let SIGNALS = [];
 let SUPPORT = null;
+let ALERTS = null;
 /* DATA:END */
 
 /* ============================================================================
@@ -2010,7 +2057,7 @@ let SUPPORT = null;
     lime: { name: 'Toxic Lime', accent: [200, 255, 77], accent2: [61, 255, 192], accent3: [255, 209, 102] },
     solar: { name: 'Solar Flare', accent: [255, 109, 0], accent2: [255, 154, 46], accent3: [255, 209, 102] }
   };
-  const STORAGE = { settings: 'playsignal_settings_v1', custom: 'playsignal_custom_theme_v1' };
+  const STORAGE = { settings: 'playsignal_settings_v1', custom: 'playsignal_custom_theme_v1', alerts: 'playsignal_alerts_v1' };
   const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const REDUCED_AT_INIT = Boolean(prefersReduced);
   const DEFAULT_SETTINGS = {
@@ -2724,6 +2771,103 @@ let SUPPORT = null;
       return true;
     } catch { return false; }
   }
+  /* Deal-alert signup drawer (active only when data.json has a valid alerts.action) */
+  function alertsSaved() {
+    const saved = loadJSON(STORAGE.alerts, null);
+    return saved && typeof saved === 'object' && typeof saved.email === 'string' && saved.email ? saved : null;
+  }
+  function syncAlertsSavedState() {
+    const form = $('#alerts-form');
+    const done = $('#alerts-done');
+    if (!form || !done) return;
+    const saved = alertsSaved();
+    if (saved) {
+      form.hidden = true;
+      done.hidden = false;
+      const text = $('#alerts-done-text');
+      if (text) text.textContent = `We saved ${saved.email} on this device. Check your inbox to confirm — or use a different email below.`;
+    } else {
+      form.hidden = false;
+      done.hidden = true;
+      const err = $('#alerts-error');
+      if (err) err.hidden = true;
+    }
+  }
+  function renderAlertsState() {
+    const btn = $('#alert-chime');
+    const form = $('#alerts-form');
+    if (btn) {
+      if (ALERTS) {
+        btn.setAttribute('aria-label', 'Get email alerts');
+        btn.removeAttribute('title');
+      } else {
+        btn.setAttribute('aria-label', 'Get email alerts — coming soon, press to hear a preview chime');
+        btn.setAttribute('title', 'Email alerts are coming soon');
+      }
+    }
+    if (!ALERTS || !form) return;
+    form.action = ALERTS.action;
+    const email = $('#alerts-email');
+    if (email) email.name = ALERTS.emailField;
+    const hiddenBox = $('#alerts-hidden');
+    if (hiddenBox) {
+      hiddenBox.innerHTML = '';
+      Object.entries(ALERTS.hidden || {}).forEach(([key, value]) => {
+        if (!/^[A-Za-z0-9_.-]{1,40}$/.test(key) || (typeof value !== 'string' && typeof value !== 'number')) return;
+        const input = document.createElement('input');
+        input.type = 'hidden'; input.name = key; input.value = String(value);
+        hiddenBox.appendChild(input);
+      });
+    }
+    syncAlertsSavedState();
+  }
+  function openAlertsDrawer(trigger) {
+    const drawer = $('#alerts-drawer');
+    if (!ALERTS || !drawer) return;
+    const btn = $('#alert-chime');
+    if (btn && trigger === btn) {
+      playCuteChime(0);
+      btn.classList.remove('ring', 'wobble');
+      void btn.offsetWidth;
+      btn.classList.add('ring');
+      setTimeout(() => btn.classList.remove('ring'), 520);
+    }
+    syncAlertsSavedState();
+    openDrawer(drawer);
+    if (!alertsSaved()) {
+      setTimeout(() => {
+        const email = $('#alerts-email');
+        if (email && !email.value) { try { email.focus({ preventScroll: true }); } catch { /* noop */ } }
+      }, 160);
+    }
+  }
+  function initAlertsForm() {
+    const form = $('#alerts-form');
+    const email = $('#alerts-email');
+    if (!form || !email) return;
+    form.addEventListener('submit', (e) => {
+      if (!ALERTS) { e.preventDefault(); return; }
+      form.action = ALERTS.action;
+      email.name = ALERTS.emailField;
+      const value = (email.value || '').trim();
+      if (!value || (typeof email.checkValidity === 'function' && !email.checkValidity())) {
+        e.preventDefault();
+        const err = $('#alerts-error');
+        if (err) err.hidden = false;
+        try { email.focus(); } catch { /* noop */ }
+        return;
+      }
+      saveJSON(STORAGE.alerts, { email: value, at: new Date().toISOString() });
+      setTimeout(syncAlertsSavedState, 80);
+      toast('Almost there — check your inbox to confirm.');
+    });
+    $('#alerts-reset')?.addEventListener('click', () => {
+      try { localStorage.removeItem(STORAGE.alerts); } catch { /* noop */ }
+      email.value = '';
+      syncAlertsSavedState();
+      try { email.focus({ preventScroll: true }); } catch { /* noop */ }
+    });
+  }
   function initAlertChime() {
     const triggers = $$('#alert-chime, [data-alert-chime]');
     if (!triggers.length) return;
@@ -2777,6 +2921,7 @@ let SUPPORT = null;
     triggers.forEach(el => {
       el.addEventListener('click', (e) => {
         e.preventDefault();
+        if (ALERTS) { openAlertsDrawer(el); return; }
         if (exploded) return;
         const now = Date.now();
         if (now - lastClick > STREAK_MS) streak = 0;
@@ -2894,6 +3039,7 @@ let SUPPORT = null;
     TICKER = [];
     SIGNALS = [];
     SUPPORT = null;
+    ALERTS = null;
     Object.keys(STATE).forEach(k => { STATE[k] = []; });
   }
 
@@ -2924,6 +3070,15 @@ let SUPPORT = null;
       SUPPORT = (sup && typeof sup.url === 'string' && /^https?:\/\//i.test(sup.url) && typeof sup.label === 'string' && sup.label.trim() && safeUrl(sup.url) !== '#')
         ? { url: safeUrl(sup.url), label: sup.label.trim() }
         : null;
+      const al = data.alerts;
+      ALERTS = (al && typeof al.action === 'string' && /^https?:\/\//i.test(al.action)
+        && typeof al.emailField === 'string' && /^[A-Za-z0-9_.\-\[\]]{1,40}$/.test(al.emailField.trim()))
+        ? {
+            action: al.action,
+            emailField: al.emailField.trim(),
+            hidden: (al.hidden && typeof al.hidden === 'object' && !Array.isArray(al.hidden)) ? al.hidden : {},
+          }
+        : null;
       affiliateDisclosure = str(data.affiliateDisclosure).replace(/^disclosure:\s*/i, '');
       loadError = '';
     } catch (err) {
@@ -2934,6 +3089,7 @@ let SUPPORT = null;
   }
 
   function renderAll() {
+    renderAlertsState();
     const fallbackSupport = $('#footer-support');
     if (fallbackSupport) fallbackSupport.hidden = true;
 
@@ -3025,6 +3181,7 @@ let SUPPORT = null;
     });
 
     window.addEventListener('hashchange', () => {
+      if (location.hash === '#alerts' && ALERTS) { openAlertsDrawer(null); return; }
       if (lastHandledHash !== null && location.hash === lastHandledHash) {
         lastHandledHash = null;
         return;
@@ -3037,10 +3194,12 @@ let SUPPORT = null;
 
   async function init() {
     initAlertChime();
+    initAlertsForm();
     bindEvents();
     await loadHubData();
     renderAll();
     handleHashView();
+    if (location.hash === '#alerts' && ALERTS) setTimeout(() => openAlertsDrawer(null), 260);
   }
 
   applySettings(false);
@@ -3057,6 +3216,7 @@ let SUPPORT = null;
     fmtChecked,
     getState: () => ({
       query, tvFilter, loadError,
+      alerts: Boolean(ALERTS),
       counts: { steam: STATE.steam.length, epic: STATE.epic.length, movies: STATE.movies.length, tv: STATE.tv.length, patches: STATE.patches.length, picks: STATE.picks.length }
     }),
     getSignals: () => SIGNALS.map(s => ({ id: s.id, kind: s._kind, title: s.title, score: s.score }))

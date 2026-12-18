@@ -1244,6 +1244,18 @@ def validate_payload(payload: dict) -> None:
                 errors.append("support is missing a label")
             if not re.match(r"^https?://", str(support.get("url") or "")):
                 errors.append("support has an invalid url")
+    alerts = payload.get("alerts")
+    if alerts is not None:
+        if not isinstance(alerts, dict):
+            errors.append("alerts must be an object")
+        elif alerts:
+            if not re.match(r"^https?://", str(alerts.get("action") or "")):
+                errors.append("alerts has an invalid action url")
+            if not isinstance(alerts.get("emailField"), str) or not alerts["emailField"].strip():
+                errors.append("alerts is missing emailField")
+            hidden = alerts.get("hidden")
+            if hidden is not None and not isinstance(hidden, dict):
+                errors.append("alerts.hidden must be an object")
     ticker = payload.get("ticker")
     signals = payload.get("signals")
     if not isinstance(ticker, list) or not ticker:
@@ -1434,6 +1446,53 @@ def build_support() -> dict:
 
 
 # --------------------------------------------------------------------------
+# Optional email-alert signup (public hosted-form endpoint from repo Variables)
+# --------------------------------------------------------------------------
+ALERTS_FIELD_RE = re.compile(r"^[A-Za-z0-9_.\-\[\]]{1,40}$")
+ALERTS_HIDDEN_KEY_RE = re.compile(r"^[A-Za-z0-9_.\-]{1,40}$")
+
+
+def build_alerts() -> dict:
+    """Return {"action","emailField","hidden"} when ALERTS_FORM_ACTION is valid, else {}.
+
+    Works with any hosted form endpoint that accepts a urlencoded POST
+    (Buttondown, Substack, MailerLite, Formspree, ...). No secrets are stored here:
+    ALERTS_FORM_ACTION is a public embed URL configured as a repo Variable.
+    """
+    action = os.environ.get("ALERTS_FORM_ACTION", "").strip()
+    if not action:
+        return {}
+    parsed = urllib.parse.urlsplit(action)
+    if parsed.scheme not in ("http", "https") or not parsed.netloc:
+        log("WARN ALERTS_FORM_ACTION is not a valid http(s) URL; ignoring alert signup.")
+        return {}
+    field = os.environ.get("ALERTS_EMAIL_FIELD", "").strip() or "email"
+    if not ALERTS_FIELD_RE.match(field):
+        log("WARN ALERTS_EMAIL_FIELD has invalid characters; using 'email'.")
+        field = "email"
+    hidden: dict[str, str] = {}
+    raw_hidden = os.environ.get("ALERTS_HIDDEN_JSON", "").strip()
+    if raw_hidden:
+        try:
+            parsed_hidden = json.loads(raw_hidden)
+        except ValueError:
+            log("WARN ALERTS_HIDDEN_JSON is not valid JSON; ignoring.")
+            parsed_hidden = None
+        if isinstance(parsed_hidden, dict):
+            for key, value in parsed_hidden.items():
+                if (isinstance(key, str) and ALERTS_HIDDEN_KEY_RE.match(key)
+                        and isinstance(value, (str, int, float)) and not isinstance(value, bool)):
+                    hidden[key] = str(value)[:200]
+        elif parsed_hidden is not None:
+            log("WARN ALERTS_HIDDEN_JSON must be a JSON object; ignoring.")
+    alerts = {"action": action, "emailField": field}
+    if hidden:
+        alerts["hidden"] = hidden
+    log("Alert signup attached: " + parsed.netloc)
+    return alerts
+
+
+# --------------------------------------------------------------------------
 # Orchestration
 # --------------------------------------------------------------------------
 def collect_sources(now: dt.datetime) -> dict[str, list[dict]]:
@@ -1528,11 +1587,13 @@ def refresh(output: Path, use_ai: bool = True, now: dt.datetime | None = None) -
 
     affiliate_active = apply_affiliate_links(cards)
     support = build_support()
+    alerts = build_alerts()
     payload = {
         "updatedAt": iso_utc(now),
         "ticker": merge_ticker(ai_lines, fallback_lines),
         "affiliateDisclosure": AFFILIATE_DISCLOSURE if affiliate_active else "",
         "support": support,
+        "alerts": alerts,
         "signals": [public_card(card) for card in cards],
     }
     validate_payload(payload)

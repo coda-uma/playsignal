@@ -103,6 +103,9 @@ You can also copy `.env.example` to `.env` and fill in `DEEPSEEK_API_KEY`; the s
 | `AFFILIATE_LINKS_JSON` | _(none)_ | Optional JSON list of extra affiliate offer templates (see below). |
 | `SUPPORT_URL` | _(none)_ | Optional public tip-jar link (e.g. Ko-fi). Shows a support button in the site footer and is included in the posting calendar. |
 | `SUPPORT_LABEL` | `Support PlaySignal on Ko-fi` | Button text for `SUPPORT_URL`. |
+| `ALERTS_FORM_ACTION` | _(none)_ | Optional hosted signup-form POST URL (Buttondown, Substack, MailerLite, Formspree, …). Turns the "Get email alerts" button into a real opt-in drawer; empty keeps the chime placeholder. |
+| `ALERTS_EMAIL_FIELD` | `email` | Name of the email input field the provider expects (e.g. `email`, `email_address`, `fields[email]`). |
+| `ALERTS_HIDDEN_JSON` | _(none)_ | Optional JSON object of extra hidden form fields, e.g. `{"embed":"1"}`. |
 | `PLAYSIGNAL_BASE_URL` | `https://play-signal.org` | **Single switch for the public short domain.** Used for overlays, captions, post kits, calendar, landing pages, canonical/OG URLs, sitemap and robots. Set it as a repo Variable (and locally) to change domains. |
 | `PLAYSIGNAL_SITE_URL` | same as base | Optional main hub URL if the hub lives on a different host than the short domain. |
 | `PLAYSIGNAL_TIKTOK_BIO_ACTIVE` | `0` | Set to `1` only after TikTok website-in-bio is visibly clickable; switches the note in generated post kits to the live bio link. |
@@ -137,6 +140,18 @@ Add these under **Settings → Secrets and variables → Actions → Variables**
 - `SUPPORT_LABEL` — optional button text, defaults to `Support PlaySignal on Ko-fi`.
 
 The link is stored in `data.json` under `support`, rendered as a footer button (hidden until configured), tracked as a `support_click` event, and listed at the bottom of `CONTENT_CALENDAR.md` with a reminder to pin it in comments.
+
+### Deal-alert email signup (Buttondown / Substack / any hosted form)
+No backend is needed: the signup drawer posts the email address straight to a hosted form endpoint from a public repo Variable.
+Add these under **Settings → Secrets and variables → Actions → Variables**:
+- `ALERTS_FORM_ACTION` — the provider's form POST URL.
+  - **Buttondown:** `https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME` with `ALERTS_HIDDEN_JSON` set to `{"embed":"1"}` (recommended: free tier, built for simple newsletters/alerts).
+  - **Substack:** `https://YOUR_PUBLICATION.substack.com/api/v1/free?nojs=true` (email field: `email`).
+  - **Formspree / other:** your form's POST URL, with `ALERTS_EMAIL_FIELD` matching the input name the provider expects.
+- `ALERTS_EMAIL_FIELD` — optional, defaults to `email`.
+- `ALERTS_HIDDEN_JSON` — optional JSON object of extra hidden fields.
+
+The config is written to `data.json` under `alerts`. Until it is set, the existing "Get email alerts" chime/placeholder stays as-is. Once set, the hero button and footer link open a small signup drawer (email validation, hidden-iframe submit so visitors stay on the page, local "you're on the list" state, privacy note). The footer link on generated deal/category pages points to `/#alerts`, which opens the drawer on the hub.
 
 ### Click tracking (optional analytics provider)
 `index.html` emits events: `page_view`, `outbound_click`, `affiliate_click`, `support_click`, and `share_click`.
