@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:10:28Z",
+ "updatedAt": "2026-12-19T00:42:27Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
@@ -260,19 +260,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Steam deal, limited time",
+    "eyebrow": "Steam deal · limited time",
     "deadline": "Ends Jan 4",
     "badge": "−43%",
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
     "imageAlt": "Resident Evil Requiem Steam header art",
-    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Jan 4, so the discount is live but time-limited.",
+    "why": "Resident Evil Requiem is 43% off on Steam, down to $39.89 from $69.99. The sale ends Jan 4, so the $39.89 price is temporary.",
     "facts": [
      [
       "Price",
@@ -290,7 +290,7 @@
     "link": "https://store.steampowered.com/app/3764200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T23:10:28Z",
+    "date": "2026-12-19T00:42:27Z",
     "score": 91
    }
   },
@@ -385,20 +385,20 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "tv-43708-2026-12-18",
     "title": "Spidey and His Amazing Friends · Season 5",
     "category": "streaming",
     "source": "Disney+",
-    "eyebrow": "Upcoming, Disney+",
+    "eyebrow": "Upcoming · Disney+",
     "deadline": "Streams today",
     "badge": "TODAY",
     "badgeTone": "pink",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/513/1283968.jpg",
     "imageLayout": "poster",
     "imageAlt": "Spidey and His Amazing Friends poster",
-    "why": "Spidey and His Amazing Friends Season 5 returns to Disney+ today with episodes 23 and 24. It is a quick watch for the kids this evening.",
+    "why": "Spidey and His Amazing Friends Season 5 episodes 23 and 24 stream today on Disney+. It is a quick watch for kids and Spider-Man fans.",
     "facts": [
      [
       "Date",
@@ -426,20 +426,20 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "tv-48830-2026-12-22",
     "title": "Only Murders in the Building · S6E5",
     "category": "streaming",
     "source": "Hulu",
-    "eyebrow": "Upcoming, Hulu",
+    "eyebrow": "Upcoming · Hulu",
     "deadline": "Streams Tue, Dec 22",
     "badge": "DEC 22",
     "badgeTone": "pink",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
     "imageLayout": "poster",
     "imageAlt": "Only Murders in the Building poster",
-    "why": "Only Murders in the Building returns with S6E5 on Hulu Tuesday, Dec 22. The comedy crime mystery continues its weekly run.",
+    "why": "Only Murders in the Building S6E5 streams Tuesday, Dec 22 on Hulu. It is the next episode in the season, so catch up before Tuesday night.",
     "facts": [
      [
       "Date",
@@ -467,20 +467,20 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "tv-33234-2026-12-22",
     "title": "The Boulet Brothers' Dragula · S7E9",
     "category": "streaming",
     "source": "Shudder",
-    "eyebrow": "Upcoming, Shudder",
+    "eyebrow": "Upcoming · Shudder",
     "deadline": "Streams Tue, Dec 22",
     "badge": "DEC 22",
     "badgeTone": "pink",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Boulet Brothers' Dragula poster",
-    "why": "The Boulet Brothers' Dragula S7E9 streams Tuesday, Dec 22 on Shudder. The drag competition keeps its weekly run going into the holiday week.",
+    "why": "The Boulet Brothers' Dragula S7E9 streams Tuesday, Dec 22 on Shudder. It is the next episode of the season, so catch up before Tuesday.",
     "facts": [
      [
       "Date",
@@ -508,20 +508,20 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "movie-apple-1-i-play-rocky",
     "title": "I Play Rocky",
     "category": "streaming",
     "source": "Apple TV",
-    "eyebrow": "Trending movie, #1 on Apple TV",
+    "eyebrow": "Trending movie · #1 on Apple TV",
     "deadline": "Top chart · #1 movie",
     "badge": "#1 MOVIE",
     "badgeTone": "red",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "I Play Rocky movie poster",
-    "why": "I Play Rocky is the #1 movie on Apple TV's top chart. It is $24.99 to rent or buy, and it tells how Stallone bet on himself for the lead role.",
+    "why": "I Play Rocky is the #1 movie on Apple TV right now. It is $24.99 to rent or buy, and it tells how Sylvester Stallone bet on himself for the Rocky lead.",
     "facts": [
      [
       "Chart",
@@ -549,20 +549,20 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "movie-apple-2-spider-man-brand-new-day",
     "title": "Spider-Man: Brand New Day",
     "category": "streaming",
     "source": "Apple TV",
-    "eyebrow": "Trending movie, #2 on Apple TV",
+    "eyebrow": "Trending movie · #2 on Apple TV",
     "deadline": "Top chart · #2 movie",
     "badge": "#2 MOVIE",
     "badgeTone": "amber",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "Spider-Man: Brand New Day movie poster",
-    "why": "Spider-Man: Brand New Day is the #2 movie on Apple TV's top chart. It is $19.99 to rent or buy, and it is trending right now.",
+    "why": "Spider-Man: Brand New Day is the #2 movie on Apple TV right now. It is $19.99 to rent or buy, and it follows Peter Parker in a world that forgot him.",
     "facts": [
      [
       "Chart",
@@ -590,19 +590,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Anti-cheat enforcement update",
+    "eyebrow": "Anti-Cheat Enforcement Update - 12/16/2026",
     "deadline": "Patched Dec 16",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
     "imageAlt": "Apex Legends Steam header art",
-    "why": "Apex Legends expanded anti-cheat enforcement across all platforms, targeting unauthorized controller hardware and software. The update landed Dec 16.",
+    "why": "Apex Legends expanded anti-cheat enforcement on Dec 16, targeting unauthorized controller hardware and software. The recent wave hit 366,504 high-ranking players on Xbox and PlayStation.",
     "facts": [
      [
       "Released",
@@ -630,19 +630,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Counter-Strike 2 update",
+    "eyebrow": "Counter-Strike 2 Update",
     "deadline": "Patched Dec 16",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
     "imageAlt": "Counter-Strike 2 Steam header art",
-    "why": "Counter-Strike 2 patched Dec 16 with map fixes, Major Shop sticker sales, and new service medals starting Jan 1, 2027. FURIA Champions Autograph Stickers are in the shop.",
+    "why": "Counter-Strike 2 patched on Dec 16 with map fixes and Major Shop changes. Champions Autograph Stickers are now available, and all Major Shop stickers are on sale.",
     "facts": [
      [
       "Released",
@@ -752,19 +752,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "patch-570-1851729137112094",
     "title": "Dota 2",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "New hero: Bex and Bogg",
+    "eyebrow": "NEW HERO: BEX & BOGG",
     "deadline": "Patched Dec 9",
     "badge": "MAJOR UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
     "imageAlt": "Dota 2 Steam header art",
-    "why": "Dota 2 added Bex and Bogg on Dec 9, a combined hero. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer.",
+    "why": "Dota 2 added a new combined hero, Bex and Bogg, on Dec 9. Bex is a junior witch second class who summoned the World Devourer and was right.",
     "facts": [
      [
       "Released",
@@ -792,19 +792,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "patch-440-1852363463722683",
     "title": "Team Fortress 2",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Team Fortress 2 update",
+    "eyebrow": "Team Fortress 2 Update Released",
     "deadline": "Patched Dec 15",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 patched Dec 15 with security and stability improvements. The update also includes community fixes for Explosive Headshot and several cosmetic bugs.",
+    "why": "Team Fortress 2 patched on Dec 15 with security and stability improvements. It also fixed Explosive Headshot on invulnerable targets and several cosmetic bugs.",
     "facts": [
      [
       "Released",
@@ -1038,19 +1038,19 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-17T18:33:57Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "epic-7b086ec5e2da42aa95a0197c4bea79e2",
     "title": "PlateUp!",
     "category": "free",
     "source": "Epic Games Store",
-    "eyebrow": "Free now, keep forever",
+    "eyebrow": "Free now · keep forever",
     "deadline": "Ends tomorrow · 11 AM ET",
     "badge": "FREE NOW",
     "badgeTone": "lime",
     "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
     "imageAlt": "Key art for PlateUp!",
-    "why": "PlateUp! is free on the Epic Games Store right now. Claim it once before Saturday at 11 AM ET and it stays in your library for good.",
+    "why": "PlateUp! is free on the Epic Games Store right now. Claim it once by tomorrow at 11 AM ET and it stays in your library forever.",
     "facts": [
      [
       "Price",
@@ -1162,19 +1162,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Big cut, limited time",
+    "eyebrow": "Big cut · limited time",
     "deadline": "Ends Jan 4",
     "badge": "−70%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "imageAlt": "Cyberpunk 2077 Steam header art",
-    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Jan 4, so the window is open but not forever.",
+    "why": "Cyberpunk 2077 is 70% off on Steam, down to $17.99 from $59.99. The discount ends Jan 4, so the $17.99 price is temporary.",
     "facts": [
      [
       "Price",
@@ -1192,7 +1192,7 @@
     "link": "https://store.steampowered.com/app/1091500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T23:10:28Z",
+    "date": "2026-12-19T00:42:27Z",
     "score": 97
    }
   },
@@ -1203,19 +1203,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "steam-1245620",
     "title": "ELDEN RING",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Steam deal, limited time",
+    "eyebrow": "Steam deal · limited time",
     "deadline": "Ends Jan 4",
     "badge": "−35%",
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
     "imageAlt": "ELDEN RING Steam header art",
-    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4, so the discount is live for a couple more weeks.",
+    "why": "ELDEN RING is 35% off on Steam, down to $38.99 from $59.99. The sale ends Jan 4, so the $38.99 price is temporary.",
     "facts": [
      [
       "Price",
@@ -1233,7 +1233,7 @@
     "link": "https://store.steampowered.com/app/1245620/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T23:10:28Z",
+    "date": "2026-12-19T00:42:27Z",
     "score": 88
    }
   },
@@ -1244,19 +1244,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Steam deal, limited time",
+    "eyebrow": "Steam deal · limited time",
     "deadline": "Ends Jan 4",
     "badge": "−35%",
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
     "imageAlt": "Baldur's Gate 3 Steam header art",
-    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4, so the discount is live but not permanent.",
+    "why": "Baldur's Gate 3 is 35% off on Steam, down to $38.99 from $59.99. The sale ends Jan 4, so the $38.99 price is temporary.",
     "facts": [
      [
       "Price",
@@ -1274,7 +1274,7 @@
     "link": "https://store.steampowered.com/app/1086940/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T23:10:28Z",
+    "date": "2026-12-19T00:42:27Z",
     "score": 88
    }
   },
@@ -1410,19 +1410,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
     "category": "steam",
     "source": "Steam",
-    "eyebrow": "Big cut, limited time",
+    "eyebrow": "Big cut · limited time",
     "deadline": "Ends Jan 4",
     "badge": "−75%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
     "imageAlt": "Red Dead Redemption 2 Steam header art",
-    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale runs until Jan 4, so there is still time to grab it.",
+    "why": "Red Dead Redemption 2 is 75% off on Steam, down to $14.99 from $59.99. The sale ends Jan 4, so the $14.99 price is temporary.",
     "facts": [
      [
       "Price",
@@ -1440,7 +1440,7 @@
     "link": "https://store.steampowered.com/app/1174180/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-18T23:10:28Z",
+    "date": "2026-12-19T00:42:27Z",
     "score": 97
    }
   },
@@ -1451,20 +1451,20 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "tv-59249-2026-12-21",
     "title": "Anne Rice's Mayfair Witches · Season 3",
     "category": "streaming",
     "source": "AMC+",
-    "eyebrow": "Upcoming, AMC+",
+    "eyebrow": "Upcoming · AMC+",
     "deadline": "Streams Mon, Dec 21",
     "badge": "DEC 21",
     "badgeTone": "pink",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371382.jpg",
     "imageLayout": "poster",
     "imageAlt": "Anne Rice's Mayfair Witches poster",
-    "why": "Anne Rice's Mayfair Witches Season 3 premieres Monday, Dec 21 on AMC+. The supernatural drama returns with a new season for subscribers.",
+    "why": "Anne Rice's Mayfair Witches Season 3 premieres Monday, Dec 21 on AMC+. It is the first new episode of the season, so catch up before the premiere.",
     "facts": [
      [
       "Date",
@@ -1533,19 +1533,19 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-18T18:37:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "epic-72467132b3e742c79481a79eaf6c9acc",
     "title": "Mystery Game 4 — Holiday Sale 2026",
     "category": "free",
     "source": "Epic Games Store",
-    "eyebrow": "Next up, mystery drop",
+    "eyebrow": "Next up · mystery drop",
     "deadline": "Starts tomorrow · 11 AM ET",
     "badge": "NEXT UP",
     "badgeTone": "amber",
     "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
     "imageAlt": "Epic Games Store mystery giveaway teaser art",
-    "why": "Epic's next holiday giveaway is still a mystery title. It unlocks Saturday at 11 AM ET and stays free for 24 hours only.",
+    "why": "Epic's next holiday giveaway is still a mystery title. It unlocks tomorrow at 11 AM ET and stays free for 24 hours only.",
     "facts": [
      [
       "Price",
@@ -1572,7 +1572,7 @@
    "slug": "first-light",
    "title": "007 First Light",
    "category": "steam",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-18T18:37:50Z",
    "lastSeen": "2026-12-18T23:10:49Z",
    "snapshot": {
@@ -1606,7 +1606,8 @@
     "expires": "2027-01-04T18:00:00Z",
     "date": "2026-12-18T23:10:28Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "judas-director": {
    "id": "patch-news-6b360c0052c2",
@@ -1615,19 +1616,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T18:37:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "patch-news-6b360c0052c2",
     "title": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'",
     "category": "patches",
     "source": "IGN",
-    "eyebrow": "DLC and announcements",
+    "eyebrow": "DLC & announcements",
     "deadline": "Dlc · Dec 18",
     "badge": "DLC",
     "badgeTone": "amber",
     "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-e9927eea07ac57dc512aa87a5cc525864d77d1d9-1920x1080-1797534571951.jpg",
     "imageAlt": "Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea Wha announcement art",
-    "why": "Judas director Ken Levine told IGN that AI has no idea what fun is. The quote landed Dec 18 and sums up his view on AI in game development.",
+    "why": "Judas director Ken Levine told IGN that AI has no idea what fun is. The quote landed Dec 18 and sums up the AI debate in game development.",
     "facts": [
      [
       "Released",
@@ -1655,19 +1656,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T18:37:50Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "patch-news-77b835d8704a",
     "title": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan ba",
     "category": "patches",
     "source": "Eurogamer",
-    "eyebrow": "DLC and announcements",
+    "eyebrow": "DLC & announcements",
     "deadline": "Dlc · Dec 18",
     "badge": "DLC",
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/crusader-kings-3-legends-of-the-dead.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Crusader Kings developer Paradox Interactive reportedly introduces generative AI announcement art",
-    "why": "Paradox Interactive reportedly introduced a generative AI mandate for its developers, per Eurogamer. It follows fan backlash over AI use in a recent DLC.",
+    "why": "Eurogamer reports Paradox Interactive has introduced a generative AI mandate for its developers. It follows fans spotting AI use in a recent DLC.",
     "facts": [
      [
       "Released",
@@ -1695,19 +1696,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T23:10:49Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "patch-news-e27102a8ac1e",
     "title": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you \"enlist the aid of powerful gods\", ",
     "category": "patches",
     "source": "Eurogamer",
-    "eyebrow": "DLC and announcements",
+    "eyebrow": "DLC & announcements",
     "deadline": "Dlc · Dec 16",
     "badge": "DLC",
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/fire-emblem-dlc-2.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets announcement art",
-    "why": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live as part of the 1.2.0 update. It lets you recruit Aurora, Smyrnos, and Jurah.",
+    "why": "Fire Emblem: Fortunes Weave's second Expansion Pass update is live now. It arrives with the 1.2.0 update and lets you recruit Aurora, Smyrnos, and Jurah.",
     "facts": [
      [
       "Released",
@@ -1735,19 +1736,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T23:10:49Z",
-   "lastSeen": "2026-12-18T23:10:49Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
    "snapshot": {
     "id": "patch-230410-1852363463739317",
     "title": "Warframe",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Tau Weekend Alerts are live",
+    "eyebrow": "Tau Weekend Alerts Are Live!",
     "deadline": "Patched Dec 18",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
     "imageAlt": "Warframe Steam header art",
-    "why": "Warframe's Tau Weekend Alerts are live until Dec 26 at 11 AM ET. Complete them for an Umbra Forma, a Primary Arcane Adapter, and more.",
+    "why": "Warframe's Tau Weekend Alerts are live until Dec 26 at 11 AM ET. Complete them for an Umbra Forma, a Primary Arcane Adapter, a Fornax Alliance Ace Card, and 20,000 Chips.",
     "facts": [
      [
       "Released",
@@ -1766,6 +1767,47 @@
     "linkLabel": "Read full patch notes",
     "date": "2026-12-18T21:57:35Z",
     "score": 92
+   }
+  },
+  "god-war": {
+   "id": "steam-2322010",
+   "slug": "god-war",
+   "title": "God of War Ragnarök",
+   "category": "steam",
+   "active": true,
+   "firstSeen": "2026-12-19T00:42:47Z",
+   "lastSeen": "2026-12-19T00:42:47Z",
+   "snapshot": {
+    "id": "steam-2322010",
+    "title": "God of War Ragnarök",
+    "category": "steam",
+    "source": "Steam",
+    "eyebrow": "Steam deal · limited time",
+    "deadline": "Ends Jan 4",
+    "badge": "−40%",
+    "badgeTone": "amber",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+    "imageAlt": "God of War Ragnarök Steam header art",
+    "why": "God of War Ragnarök is 40% off on Steam, down to $35.99 from $59.99. The sale ends Jan 4, so the $35.99 price is temporary.",
+    "facts": [
+     [
+      "Price",
+      "$35.99 · was $59.99"
+     ],
+     [
+      "Discount",
+      "40% off"
+     ],
+     [
+      "Ends",
+      "Jan 4"
+     ]
+    ],
+    "link": "https://store.steampowered.com/app/2322010/",
+    "linkLabel": "Open on Steam",
+    "expires": "2027-01-04T18:00:00Z",
+    "date": "2026-12-19T00:42:27Z",
+    "score": 90
    }
   }
  }

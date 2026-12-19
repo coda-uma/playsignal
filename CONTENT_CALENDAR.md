@@ -1,18 +1,18 @@
 # PlaySignal — 7-Day Posting Calendar
 
-_Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
+_Generated from `data.json` (snapshot 2026-12-19T00:42:27Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
 
 **How to use:** open a card on the site → Quick Pitch → Copy script → film/record with voiceover → post with the short link below (`play-signal.org/<deal>`). Displayed links stay clean; tracking runs on the short-link page and platform entry redirects.
 
-## Day 1 — Friday, Dec 18
+## Day 1 — Saturday, Dec 19
 
 ### Free Games: PlateUp!
 - **Status:** FREE NOW — Ends tomorrow · 11 AM ET
-- **Why it matters:** PlateUp! is free on the Epic Games Store right now. Claim it once before Saturday at 11 AM ET and it stays in your library for good.
-- **Hook:** PlateUp! is free on Epic right now, but the clock is ticking.
-- **Context:** Epic Games Store is giving away PlateUp! for PC at no cost. You claim it once and it is yours to keep forever.
-- **Payoff:** The catch is timing. The giveaway ends Saturday, December 19 at 11 AM ET. After that, the price goes back up, so grab it before the deadline.
-- **CTA:** Claim PlateUp! on the Epic Games Store before Saturday morning.
+- **Why it matters:** PlateUp! is free on the Epic Games Store right now. Claim it once by tomorrow at 11 AM ET and it stays in your library forever.
+- **Hook:** Epic is giving away PlateUp! free, but the clock is almost out.
+- **Context:** PlateUp! is free on the Epic Games Store for PC. You claim it once and it is yours to keep forever.
+- **Payoff:** The catch is the deadline: Saturday, December 19 at 11 AM ET. After that, the giveaway is gone, so grab it before the window closes.
+- **CTA:** Claim PlateUp! on Epic before 11 AM ET tomorrow.
 - **Short link:** https://play-signal.org/mystery-game  (play-signal.org/mystery-game)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/mystery-game; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -25,10 +25,10 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 
 ### Steam Deals: Red Dead Redemption 2
 - **Status:** −75% — Ends Jan 4
-- **Why it matters:** Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale runs until Jan 4, so there is still time to grab it.
-- **Hook:** Red Dead Redemption 2 is down to $14.99 on Steam.
-- **Context:** It is an action-adventure game about Arthur Morgan and the Van der Linde Gang, outlaws on the run from federal agents and bounty hunters across the heartland.
-- **Payoff:** The price is $14.99, down from $59.99, which is 75% off. The sale ends Jan 4, so you have a couple of weeks to decide before it goes back up.
+- **Why it matters:** Red Dead Redemption 2 is 75% off on Steam, down to $14.99 from $59.99. The sale ends Jan 4, so the $14.99 price is temporary.
+- **Hook:** Red Dead Redemption 2 is 75% off on Steam right now.
+- **Context:** Red Dead Redemption 2 is an action adventure where Arthur Morgan and the Van der Linde Gang are outlaws on the run across the rugged heartland.
+- **Payoff:** The price is $14.99, down from $59.99, and the sale ends Jan 4. That is the lowest this big open-world game usually gets.
 - **CTA:** Open Steam and grab Red Dead Redemption 2 before Jan 4.
 - **Short link:** https://play-signal.org/red-dead-cc72  (play-signal.org/red-dead-cc72)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/red-dead-cc72; pinned comment = same link
@@ -40,15 +40,15 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 2 — Saturday, Dec 19
+## Day 2 — Sunday, Dec 20
 
 ### Streaming Picks: Anne Rice's Mayfair Witches · Season 3
 - **Status:** DEC 21 — Streams Mon, Dec 21
-- **Why it matters:** Anne Rice's Mayfair Witches Season 3 premieres Monday, Dec 21 on AMC+. The supernatural drama returns with a new season for subscribers.
-- **Hook:** Mayfair Witches is back for Season 3 on AMC+ Monday.
-- **Context:** The series centers on a young neurosurgeon who discovers she is the unlikely heir to a family of witches, and must contend with a sinister presence.
-- **Payoff:** Season 3 premieres Monday, December 21 on AMC+. If you follow the Anne Rice adaptations, this is the next chapter and it starts this week.
-- **CTA:** Open AMC+ Monday and start the Season 3 premiere.
+- **Why it matters:** Anne Rice's Mayfair Witches Season 3 premieres Monday, Dec 21 on AMC+. It is the first new episode of the season, so catch up before the premiere.
+- **Hook:** Anne Rice's Mayfair Witches is back for Season 3 on Monday.
+- **Context:** The series follows an intuitive young neurosurgeon who discovers she is the unlikely heir to a family of witches, haunted by a sinister presence.
+- **Payoff:** Season 3 premieres Monday, December 21 on AMC+. That gives you the weekend to catch up before the new season starts.
+- **CTA:** Open AMC+ and set a reminder for Monday, Dec 21.
 - **Short link:** https://play-signal.org/anne-rice  (play-signal.org/anne-rice)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/anne-rice; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/anne-rice; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -61,11 +61,11 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 
 ### Patch Notes & DLC: Judas Director Ken Levine on AI in Game Development: 'It Has No F*cking Idea What Fun Is'
 - **Status:** DLC — Dlc · Dec 18
-- **Why it matters:** Judas director Ken Levine told IGN that AI has no idea what fun is. The quote landed Dec 18 and sums up his view on AI in game development.
+- **Why it matters:** Judas director Ken Levine told IGN that AI has no idea what fun is. The quote landed Dec 18 and sums up the AI debate in game development.
 - **Hook:** Judas director Ken Levine says AI has no idea what fun is.
-- **Context:** Levine has been working on Judas, his narrative Lego first-person shooter and RPG, for a long time. It was announced in 2022 and he has been at it since.
-- **Payoff:** His comment to IGN landed December 18. It is a blunt take on AI in game development from a director who has been building games for years.
-- **CTA:** Read the full IGN interview for Levine's take on AI.
+- **Context:** Ken Levine has been working on Judas, a narrative Lego first-person shooter and RPG, for a long time. IGN published his comments on AI on Dec 18.
+- **Payoff:** His line, that AI has no idea what fun is, lands as studios debate AI in development. It is a blunt quote from a veteran designer.
+- **CTA:** Read the full IGN interview on Judas and AI.
 - **Short link:** https://play-signal.org/judas-director  (play-signal.org/judas-director)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/judas-director; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/judas-director; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -76,15 +76,15 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 3 — Sunday, Dec 20
+## Day 3 — Monday, Dec 21
 
 ### Free Games: Mystery Game 4 — Holiday Sale 2026
 - **Status:** NEXT UP — Starts tomorrow · 11 AM ET
-- **Why it matters:** Epic's next holiday giveaway is still a mystery title. It unlocks Saturday at 11 AM ET and stays free for 24 hours only.
-- **Hook:** Epic's next free game is a mystery, and it drops tomorrow.
-- **Context:** The Epic Games Store Holiday Sale 2026 continues with Mystery Game 4. The title stays secret until the giveaway unlocks, so nobody knows what it is yet.
-- **Payoff:** It unlocks Saturday, December 19 at 11 AM ET and the window is 24 hours only. Miss it and you miss the drop entirely, so set a reminder.
-- **CTA:** Check the Epic free games page Saturday at 11 AM ET.
+- **Why it matters:** Epic's next holiday giveaway is still a mystery title. It unlocks tomorrow at 11 AM ET and stays free for 24 hours only.
+- **Hook:** Epic's next free game is a mystery, and it unlocks tomorrow morning.
+- **Context:** The Epic Games Store is running a Holiday Sale 2026 giveaway called Mystery Game 4. The title stays secret until the giveaway unlocks.
+- **Payoff:** It unlocks Saturday, December 19 at 11 AM ET and runs for 24 hours only. Miss the window and you miss the free game.
+- **CTA:** Open Epic's free games page tomorrow at 11 AM ET.
 - **Short link:** https://play-signal.org/mystery-game-5569  (play-signal.org/mystery-game-5569)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-5569; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/mystery-game-5569; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -97,10 +97,10 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 
 ### Steam Deals: Cyberpunk 2077
 - **Status:** −70% — Ends Jan 4
-- **Why it matters:** Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Jan 4, so the window is open but not forever.
-- **Hook:** Cyberpunk 2077 is 70% off on Steam at $17.99.
-- **Context:** It is an open-world action-adventure RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.
-- **Payoff:** The price is $17.99 instead of $59.99, a 70% cut. The sale ends Jan 4, so if you have been waiting on Night City, this is the moment.
+- **Why it matters:** Cyberpunk 2077 is 70% off on Steam, down to $17.99 from $59.99. The discount ends Jan 4, so the $17.99 price is temporary.
+- **Hook:** Cyberpunk 2077 is 70% off on Steam, down to $17.99.
+- **Context:** Cyberpunk 2077 is an open-world action-adventure RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and body modification.
+- **Payoff:** The price is $17.99, down from $59.99, and the sale ends Jan 4. That is a low entry point for a full open-world RPG.
 - **CTA:** Open Steam and pick up Cyberpunk 2077 before Jan 4.
 - **Short link:** https://play-signal.org/cyberpunk  (play-signal.org/cyberpunk)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/cyberpunk; pinned comment = same link
@@ -112,14 +112,14 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 4 — Monday, Dec 21
+## Day 4 — Tuesday, Dec 22
 
 ### Streaming Picks: I Play Rocky
 - **Status:** #1 MOVIE — Top chart · #1 movie
-- **Why it matters:** I Play Rocky is the #1 movie on Apple TV's top chart. It is $24.99 to rent or buy, and it tells how Stallone bet on himself for the lead role.
-- **Hook:** I Play Rocky is the number one movie on Apple TV.
-- **Context:** It is the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.
-- **Payoff:** It sits at number one on Apple TV's top movies chart and costs $24.99 to rent or buy. A solid pick if you want the story behind the film.
+- **Why it matters:** I Play Rocky is the #1 movie on Apple TV right now. It is $24.99 to rent or buy, and it tells how Sylvester Stallone bet on himself for the Rocky lead.
+- **Hook:** I Play Rocky is the number one movie on Apple TV right now.
+- **Context:** I Play Rocky tells the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.
+- **Payoff:** It is $24.99 to rent or buy on Apple TV and currently sits at number one on the top movies chart. A good pick if you want the story behind Rocky.
 - **CTA:** Open Apple TV and rent or buy I Play Rocky.
 - **Short link:** https://play-signal.org/rocky  (play-signal.org/rocky)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/rocky; pinned comment = same link
@@ -133,11 +133,11 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 
 ### Patch Notes & DLC: Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan ba
 - **Status:** DLC — Dlc · Dec 18
-- **Why it matters:** Paradox Interactive reportedly introduced a generative AI mandate for its developers, per Eurogamer. It follows fan backlash over AI use in a recent DLC.
-- **Hook:** Paradox reportedly told developers to use generative AI.
-- **Context:** Eurogamer reports the Crusader Kings studio introduced a generative AI mandate for future work. This comes after fans spotted its use in a recent DLC release.
-- **Payoff:** The report landed December 18. If you follow Paradox's strategy games, this is a policy shift worth watching, especially after the fan backlash.
-- **CTA:** Read the Eurogamer report for the full details.
+- **Why it matters:** Eurogamer reports Paradox Interactive has introduced a generative AI mandate for its developers. It follows fans spotting AI use in a recent DLC.
+- **Hook:** Paradox Interactive reportedly mandated generative AI for its developers.
+- **Context:** Eurogamer reports the Crusader Kings studio introduced a generative AI mandate forcing its use for future work, after fans found hamfisted AI use in a recent DLC.
+- **Payoff:** The report landed Dec 18 and follows fan backlash over that DLC. It is a test case for how studios handle AI mandates and player trust.
+- **CTA:** Read the Eurogamer report on Paradox's AI mandate.
 - **Short link:** https://play-signal.org/crusader-kings-84df  (play-signal.org/crusader-kings-84df)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/crusader-kings-84df; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/crusader-kings-84df; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -148,67 +148,14 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 5 — Tuesday, Dec 22
-
-### Steam Deals: 007 First Light
-- **Status:** −50% — Ends Jan 4
-- **Why it matters:** 007 First Light is 50% off on Steam at $34.99, down from $69.99. The sale ends Jan 4, which makes this the cheapest window so far.
-- **Hook:** 007 First Light is half off on Steam at $34.99.
-- **Context:** It is an espionage action-adventure from IO Interactive. You follow James Bond as a young, resourceful, sometimes reckless recruit in MI6's training programme.
-- **Payoff:** The price is $34.99, down from $69.99, which is 50% off. The sale ends Jan 4, so if you want the origin story, move before then.
-- **CTA:** Open Steam and grab 007 First Light before Jan 4.
-- **Short link:** https://play-signal.org/first-light  (play-signal.org/first-light)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/first-light; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/first-light; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/first-light; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/3768760/
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
-
-### Streaming Picks: Spidey and His Amazing Friends · Season 5
-- **Status:** TODAY — Streams today
-- **Why it matters:** Spidey and His Amazing Friends Season 5 returns to Disney+ today with episodes 23 and 24. It is a quick watch for the kids this evening.
-- **Hook:** Spidey and His Amazing Friends is back on Disney+ today.
-- **Context:** Season 5 continues with episodes 23 and 24. Peter Parker teams with Miles Morales and Gwen, plus heroes like Hulk, Black Panther, and Ms. Marvel.
-- **Payoff:** The new episodes stream today on Disney+. It is a fast, kid-friendly watch, and the teamwork message lands without any heavy lifting for parents.
-- **CTA:** Open Disney+ tonight and queue up the new Spidey episodes.
-- **Short link:** https://play-signal.org/spidey  (play-signal.org/spidey)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/spidey; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/spidey; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/spidey; bio link = https://play-signal.org/instagram
-- **Source:** https://www.tvmaze.com/shows/43708/spidey-and-his-amazing-friends
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
-
-## Day 6 — Wednesday, Dec 23
-
-### Patch Notes & DLC: Dota 2
-- **Status:** MAJOR UPDATE — Patched Dec 9
-- **Why it matters:** Dota 2 added Bex and Bogg on Dec 9, a combined hero. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer.
-- **Hook:** Dota 2 has a new combined hero: Bex and Bogg.
-- **Context:** Bex is a junior witch second class who was told never to summon Bogg Shuggoth, the World Devourer. She did anyway, and he just wanted her friendship.
-- **Payoff:** The hero arrived in the December 9 patch. If you have not played Dota 2 since, this is a new pick to learn, and the lore is worth a read.
-- **CTA:** Open the full patch notes and try Bex and Bogg.
-- **Short link:** https://play-signal.org/dota  (play-signal.org/dota)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/dota; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/dota; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/dota; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/news/app/570/view/1851729137112094
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
+## Day 5 — Wednesday, Dec 23
 
 ### Steam Deals: Resident Evil Requiem
 - **Status:** −43% — Ends Jan 4
-- **Why it matters:** Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Jan 4, so the discount is live but time-limited.
+- **Why it matters:** Resident Evil Requiem is 43% off on Steam, down to $39.89 from $69.99. The sale ends Jan 4, so the $39.89 price is temporary.
 - **Hook:** Resident Evil Requiem is 43% off on Steam right now.
-- **Context:** It is an action-adventure game billed as a heart-stopping experience that will chill you to your core. Prepare to escape death.
-- **Payoff:** The price is $39.89, down from $69.99, which is 43% off. The sale ends Jan 4, so if you want in on the nightmare, do it before then.
+- **Context:** Resident Evil Requiem is an action adventure built around escaping death in a heart-stopping experience that will chill you to your core.
+- **Payoff:** The price is $39.89, down from $69.99, and the sale ends Jan 4. That is a solid cut on a recent Resident Evil release.
 - **CTA:** Open Steam and grab Resident Evil Requiem before Jan 4.
 - **Short link:** https://play-signal.org/resident-evil  (play-signal.org/resident-evil)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/resident-evil; pinned comment = same link
@@ -220,15 +167,68 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 7 — Thursday, Dec 24
+### Streaming Picks: Spidey and His Amazing Friends · Season 5
+- **Status:** TODAY — Streams today
+- **Why it matters:** Spidey and His Amazing Friends Season 5 episodes 23 and 24 stream today on Disney+. It is a quick watch for kids and Spider-Man fans.
+- **Hook:** Spidey and His Amazing Friends returns with new episodes today on Disney+.
+- **Context:** Season 5 episodes 23 and 24 are streaming today on Disney+. Peter Parker teams up with Miles Morales and Gwen to learn that teamwork saves the day.
+- **Payoff:** Both episodes are on Disney+ right now. It is an easy pick for kids and anyone who wants a short, bright Spider-Man watch this weekend.
+- **CTA:** Open Disney+ and stream the new Spidey episodes today.
+- **Short link:** https://play-signal.org/spidey  (play-signal.org/spidey)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/spidey; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/spidey; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/spidey; bio link = https://play-signal.org/instagram
+- **Source:** https://www.tvmaze.com/shows/43708/spidey-and-his-amazing-friends
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+## Day 6 — Thursday, Dec 24
+
+### Patch Notes & DLC: Dota 2
+- **Status:** MAJOR UPDATE — Patched Dec 9
+- **Why it matters:** Dota 2 added a new combined hero, Bex and Bogg, on Dec 9. Bex is a junior witch second class who summoned the World Devourer and was right.
+- **Hook:** Dota 2 has a new hero: Bex and Bogg, a combined pair.
+- **Context:** Bex is a junior witch second class who was told never to summon Bogg Shuggoth, the World Devourer. She did it anyway, and he only wanted her friendship.
+- **Payoff:** The new combined hero arrived in the Dec 9 patch. It is a fresh pick for Dota 2 players looking for something different in their next match.
+- **CTA:** Open Dota 2 and try Bex and Bogg in your next match.
+- **Short link:** https://play-signal.org/dota  (play-signal.org/dota)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/dota; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/dota; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/dota; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/news/app/570/view/1851729137112094
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+### Steam Deals: God of War Ragnarök
+- **Status:** −40% — Ends Jan 4
+- **Why it matters:** God of War Ragnarök is 40% off on Steam, down to $35.99 from $59.99. The sale ends Jan 4, so the $35.99 price is temporary.
+- **Hook:** God of War Ragnarök is 40% off on Steam, down to $35.99.
+- **Context:** God of War Ragnarök is an action-adventure RPG where Kratos and Atreus embark on a mythic journey for answers before Ragnarök arrives, now on PC.
+- **Payoff:** The price is $35.99, down from $59.99, and the sale ends Jan 4. That is the cheapest way to catch up on the Norse saga.
+- **CTA:** Open Steam and grab God of War Ragnarök before Jan 4.
+- **Short link:** https://play-signal.org/god-war  (play-signal.org/god-war)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/god-war; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/god-war; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/god-war; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/2322010/
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+## Day 7 — Friday, Dec 25
 
 ### Streaming Picks: Only Murders in the Building · S6E5
 - **Status:** DEC 22 — Streams Tue, Dec 22
-- **Why it matters:** Only Murders in the Building returns with S6E5 on Hulu Tuesday, Dec 22. The comedy crime mystery continues its weekly run.
-- **Hook:** Only Murders in the Building returns Tuesday on Hulu.
-- **Context:** The show follows three New Yorkers who share an interest in true crime and limit their amateur sleuthing to murders in their own building.
-- **Payoff:** Episode 5 of Season 6 streams Tuesday, December 22 on Hulu. If you are following the season, this is the next installment and it lands midweek.
-- **CTA:** Open Hulu Tuesday and catch S6E5.
+- **Why it matters:** Only Murders in the Building S6E5 streams Tuesday, Dec 22 on Hulu. It is the next episode in the season, so catch up before Tuesday night.
+- **Hook:** Only Murders in the Building drops a new episode Tuesday on Hulu.
+- **Context:** The show follows three New Yorkers who share a mutual interest in solving true crime, but limit their amateur sleuthing to only murders in their building.
+- **Payoff:** Season 6, episode 5 streams Tuesday, December 22 on Hulu. That gives you a few days to catch up before the next mystery beat.
+- **CTA:** Open Hulu and queue up S6E5 for Tuesday, Dec 22.
 - **Short link:** https://play-signal.org/only-murders  (play-signal.org/only-murders)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/only-murders; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/only-murders; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -241,11 +241,11 @@ _Generated from `data.json` (snapshot 2026-12-18T23:10:28Z). Refresh data every 
 
 ### Patch Notes & DLC: Fire Emblem: Fortunes Weave's second Expansion Pass update is live now, and lets you "enlist the aid of powerful gods", 
 - **Status:** DLC — Dlc · Dec 16
-- **Why it matters:** Fire Emblem: Fortunes Weave's second Expansion Pass update is live as part of the 1.2.0 update. It lets you recruit Aurora, Smyrnos, and Jurah.
-- **Hook:** Fire Emblem: Fortunes Weave's second Expansion Pass wave is live.
-- **Context:** Wave 2 arrives as part of the 1.2.0 update and is available to add right now. It lets you recruit Aurora, Smyrnos, and Jurah into your teams.
-- **Payoff:** The update landed December 16. There is a catch, per Eurogamer, so read the details before you plan your team around the three new recruits.
-- **CTA:** Read the Eurogamer piece for the catch and details.
+- **Why it matters:** Fire Emblem: Fortunes Weave's second Expansion Pass update is live now. It arrives with the 1.2.0 update and lets you recruit Aurora, Smyrnos, and Jurah.
+- **Hook:** Fire Emblem: Fortunes Weave's second Expansion Pass update is live.
+- **Context:** Wave 2 arrives as part of the 1.2.0 update and is available to add to your game right now. It lets you enlist the aid of powerful gods.
+- **Payoff:** You can recruit Aurora, Smyrnos, and Jurah into your teams and use them in battle. Eurogamer notes there is a pretty big catch.
+- **CTA:** Read the Eurogamer report on the new Fire Emblem update.
 - **Short link:** https://play-signal.org/fire-emblem  (play-signal.org/fire-emblem)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/fire-emblem; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/fire-emblem; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
