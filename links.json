@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T06:51:53Z",
+ "updatedAt": "2026-12-22T12:45:33Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
@@ -260,7 +260,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
@@ -272,7 +272,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
     "imageAlt": "Resident Evil Requiem Steam header art",
-    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Jan 4.",
+    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The discount ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -290,7 +290,7 @@
     "link": "https://store.steampowered.com/app/3764200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T06:51:53Z",
+    "date": "2026-12-22T12:45:33Z",
     "score": 91
    }
   },
@@ -427,7 +427,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "tv-48830-2026-12-22",
     "title": "Only Murders in the Building · S6E5",
@@ -440,7 +440,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
     "imageLayout": "poster",
     "imageAlt": "Only Murders in the Building poster",
-    "why": "Only Murders in the Building S6E5 streams today on Hulu. The show follows three New Yorkers who investigate true crime in their own building.",
+    "why": "Only Murders in the Building S6E5 streams today on Hulu. The comedy mystery follows three New Yorkers who solve true crime in their own building.",
     "facts": [
      [
       "Date",
@@ -468,7 +468,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "tv-33234-2026-12-22",
     "title": "The Boulet Brothers' Dragula · S7E9",
@@ -481,7 +481,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Boulet Brothers' Dragula poster",
-    "why": "The Boulet Brothers' Dragula S7E9 streams today on Shudder. The competition pushes drag performers with themes like Zombie and challenges like being buried alive.",
+    "why": "The Boulet Brothers' Dragula S7E9 streams today on Shudder. The drag competition pushes past the envelope with themes like Zombie and challenges like being buried alive.",
     "facts": [
      [
       "Date",
@@ -507,7 +507,7 @@
    "slug": "rocky",
    "title": "I Play Rocky",
    "category": "streaming",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T14:58:50Z",
    "lastSeen": "2026-12-22T06:52:25Z",
    "snapshot": {
@@ -541,14 +541,15 @@
     "linkLabel": "Open on Apple TV",
     "date": "2026-11-06T07:00:00Z",
     "score": 92
-   }
+   },
+   "expiredRendered": true
   },
   "spider-man": {
    "id": "movie-apple-2-spider-man-brand-new-day",
    "slug": "spider-man",
    "title": "Spider-Man: Brand New Day",
    "category": "streaming",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-17T14:58:50Z",
    "lastSeen": "2026-12-22T06:52:25Z",
    "snapshot": {
@@ -582,7 +583,8 @@
     "linkLabel": "Open on Apple TV",
     "date": "2026-07-31T07:00:00Z",
     "score": 90
-   }
+   },
+   "expiredRendered": true
   },
   "apex-legends": {
    "id": "patch-1172470-1852363463725892",
@@ -591,7 +593,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
@@ -603,7 +605,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
     "imageAlt": "Apex Legends Steam header art",
-    "why": "Apex Legends posted an anti-cheat enforcement update on Dec 16. It targeted 366 504 high-ranking players across Xbox and PlayStation using unauthorized controller hardware.",
+    "why": "Apex Legends' Dec 16 anti-cheat update targets unauthorized controller hardware and software. Recent enforcement hit 366,504 high-ranking players across Xbox and PlayStation.",
     "facts": [
      [
       "Released",
@@ -631,7 +633,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
@@ -643,7 +645,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
     "imageAlt": "Counter-Strike 2 Steam header art",
-    "why": "Counter-Strike 2 got an update on Dec 16. It adds Champions Autograph Stickers to the Major Shop, puts all Major Shop stickers on sale, and fixes map gaps.",
+    "why": "Counter-Strike 2's Dec 16 update adds Champions Autograph Stickers to the Major Shop, puts all Major Shop stickers on sale, and fixes map gaps on Cache, Mirage, and Inferno. Service medals arrive starting Jan 1, 2027.",
     "facts": [
      [
       "Released",
@@ -753,7 +755,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "patch-570-1851729137112094",
     "title": "Dota 2",
@@ -765,7 +767,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
     "imageAlt": "Dota 2 Steam header art",
-    "why": "Dota 2 added a new combined hero, Bex & Bogg, in the Dec 9 patch. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer.",
+    "why": "Dota 2's Dec 9 update adds BEX & BOGG, the game's newest combined hero. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer, and was right about him.",
     "facts": [
      [
       "Released",
@@ -793,7 +795,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "patch-440-1852363463722683",
     "title": "Team Fortress 2",
@@ -805,7 +807,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 got a security and stability update on Dec 15. It includes community fixes for Explosive Headshot on invulnerable targets, itemtest freezing, and missing cosmetics.",
+    "why": "Team Fortress 2's Dec 15 update brings security and stability improvements plus a long list of community fixes. Fixes cover Explosive Headshot on invulnerable targets, missing BLU team normal map for Mr. Juice, and more.",
     "facts": [
      [
       "Released",
@@ -1164,7 +1166,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
@@ -1176,7 +1178,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "imageAlt": "Cyberpunk 2077 Steam header art",
-    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Jan 4.",
+    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The deal ends Jan 4, so it is a cheap way into Night City.",
     "facts": [
      [
       "Price",
@@ -1194,7 +1196,7 @@
     "link": "https://store.steampowered.com/app/1091500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T06:51:53Z",
+    "date": "2026-12-22T12:45:33Z",
     "score": 97
    }
   },
@@ -1205,7 +1207,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "steam-1245620",
     "title": "ELDEN RING",
@@ -1217,7 +1219,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
     "imageAlt": "ELDEN RING Steam header art",
-    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4.",
+    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The discount ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -1235,7 +1237,7 @@
     "link": "https://store.steampowered.com/app/1245620/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T06:51:53Z",
+    "date": "2026-12-22T12:45:33Z",
     "score": 88
    }
   },
@@ -1246,7 +1248,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
@@ -1258,7 +1260,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
     "imageAlt": "Baldur's Gate 3 Steam header art",
-    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The discount ends Jan 4.",
+    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -1276,7 +1278,7 @@
     "link": "https://store.steampowered.com/app/1086940/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T06:51:53Z",
+    "date": "2026-12-22T12:45:33Z",
     "score": 88
    }
   },
@@ -1287,7 +1289,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "steam-2288340",
     "title": "ACE COMBAT 8: WINGS OF THEVE",
@@ -1299,7 +1301,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797845772",
     "imageAlt": "ACE COMBAT 8: WINGS OF THEVE Steam header art",
-    "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam at $48.99, down from $69.99. The sale ends Jan 4.",
+    "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam at $48.99, down from $69.99. The discount ends Jan 4.",
     "facts": [
      [
       "Price",
@@ -1317,7 +1319,7 @@
     "link": "https://store.steampowered.com/app/2288340/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T06:51:53Z",
+    "date": "2026-12-22T12:45:33Z",
     "score": 86
    }
   },
@@ -1370,7 +1372,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "patch-553850-1852363463733773",
     "title": "Helldivers 2",
@@ -1382,7 +1384,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/header.jpg",
     "imageAlt": "Helldivers 2 Steam header art",
-    "why": "Helldivers 2 posted a December developer blog on Dec 17. It covers Stratagem bouncing and Hellpod steering, and says Stratagems will deploy where thrown.",
+    "why": "Helldivers 2's December developer blog covers the team's work on Stratagem bouncing and Hellpod steering. The post says Stratagems will deploy where thrown and Hellpods will steer as intended.",
     "facts": [
      [
       "Released",
@@ -1410,7 +1412,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
@@ -1422,7 +1424,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
     "imageAlt": "Red Dead Redemption 2 Steam header art",
-    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Jan 4, so the window is short.",
+    "why": "Red Dead Redemption 2 is 75% off on Steam, down to $14.99 from $59.99. The sale ends Jan 4, so the price holds through the holidays.",
     "facts": [
      [
       "Price",
@@ -1440,7 +1442,7 @@
     "link": "https://store.steampowered.com/app/1174180/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T06:51:53Z",
+    "date": "2026-12-22T12:45:33Z",
     "score": 97
    }
   },
@@ -1990,7 +1992,7 @@
    "slug": "halo-movie",
    "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-19T12:35:18Z",
    "lastSeen": "2026-12-22T06:52:25Z",
    "snapshot": {
@@ -2023,7 +2025,8 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-19T11:28:15Z",
     "score": 92
-   }
+   },
+   "expiredRendered": true
   },
   "mystery-game-5a1d": {
    "id": "epic-81a75596086e4f83892d91474be74590",
@@ -2113,9 +2116,9 @@
    "slug": "raft-s",
    "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken c",
    "category": "patches",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-19T18:29:30Z",
-   "lastSeen": "2026-12-20T12:36:44Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "patch-news-85038490b6cf",
     "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken c",
@@ -2127,7 +2130,7 @@
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/raft-the-deep.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfec announcement art",
-    "why": "Raft's first expansion, The Deep, released Dec 19, per Rock Paper Shotgun. It is the survival game's first expansion and leans into sunken depths.",
+    "why": "Raft's first expansion, The Deep, was announced on Dec 19. Rock Paper Shotgun calls it a thalassophobic nightmare and perfect for those with a penchant for sunken content.",
     "facts": [
      [
       "Released",
@@ -2145,9 +2148,8 @@
     "link": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
     "linkLabel": "Read announcement",
     "date": "2026-12-19T17:55:10Z",
-    "score": 94
-   },
-   "expiredRendered": true
+    "score": 92
+   }
   },
   "cook-s": {
    "id": "tv-3850-2026-12-19",
@@ -2281,7 +2283,7 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-20T18:40:55Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "epic-74af9838712c44f7a8c3fd70a42b8acb",
     "title": "Demonic Mahjong",
@@ -2293,7 +2295,7 @@
     "badgeTone": "lime",
     "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
     "imageAlt": "Key art for Demonic Mahjong",
-    "why": "Demonic Mahjong is free on the Epic Games Store right now. Claim it once before 11 AM ET today and it stays in your library for good.",
+    "why": "Demonic Mahjong is free on the Epic Games Store right now, but the giveaway ends today at 11 AM ET. Claim it once and it stays in your library for good.",
     "facts": [
      [
       "Price",
@@ -2404,7 +2406,7 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-21T18:38:31Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "epic-b2472cbf4aba450cb3b11381e23636a8",
     "title": "Mystery Game 7 — Holiday Sale 2026",
@@ -2416,7 +2418,7 @@
     "badgeTone": "amber",
     "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
     "imageAlt": "Epic Games Store mystery giveaway teaser art",
-    "why": "Epic's next giveaway unlocks today at 11 AM ET and stays live for 24 hours only. The title is still a mystery, so check back when it drops.",
+    "why": "Epic's next giveaway unlocks today at 11 AM ET and stays live for 24 hours only. The title is still a mystery until the drop goes live.",
     "facts": [
      [
       "Price",
@@ -2445,7 +2447,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-21T18:38:31Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "patch-news-ee749d5f1826",
     "title": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
@@ -2457,7 +2459,7 @@
     "badgeTone": "amber",
     "image": "https://assets-prd.ignimgs.com/2025/03/26/doomthedarkages-interview-blogroll-1742952635312.jpg",
     "imageAlt": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea announcement art",
-    "why": "id Software confirmed it briefly explored a Perfect Dark game idea, reported Dec 21 by IGN. The studio has also started work on something new after the Doom: The Dark Ages expansion.",
+    "why": "id Software confirmed it has started work on something new after shipping Slaughter Mode in the Revelations expansion for Doom: The Dark Ages. IGN also reports the studio briefly explored a Perfect Dark idea.",
     "facts": [
      [
       "Released",
@@ -2485,7 +2487,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-22T00:44:35Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "patch-news-18c3840264ce",
     "title": "Power Through Silksong's Sea of Sorrow DLC With IGN's Interactive Map",
@@ -2497,7 +2499,7 @@
     "badgeTone": "amber",
     "image": "https://assets-prd.ignimgs.com/2026/12/21/hollow-knight-silksong-interactive-map-sea-of-sorrow-dlc-1797880984176.jpg",
     "imageAlt": "Power Through Silksong's Sea of Sorrow DLC With IGN's Interactive Map announcement art",
-    "why": "Silksong's free Sea of Sorrow DLC is out, and IGN's interactive map is updated for it. The map includes checklists and filters for the new content.",
+    "why": "Hollow Knight Silksong's free Sea of Sorrow DLC is out, and IGN's interactive map is freshly updated with the new content. It tracks progress with checklists and filters.",
     "facts": [
      [
       "Released",
@@ -2525,7 +2527,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-22T06:52:25Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "tv-59249-2026-12-28",
     "title": "Anne Rice's Mayfair Witches · S3E2",
@@ -2538,7 +2540,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371382.jpg",
     "imageLayout": "poster",
     "imageAlt": "Anne Rice's Mayfair Witches poster",
-    "why": "Anne Rice's Mayfair Witches S3E2 streams Mon, Dec 28 on AMC+. The series follows a young neurosurgeon who learns she is heir to a family of witches.",
+    "why": "Anne Rice's Mayfair Witches S3E2 streams Mon, Dec 28 on AMC+. The drama follows a young neurosurgeon who learns she is heir to a family of witches.",
     "facts": [
      [
       "Date",
@@ -2566,7 +2568,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-22T06:52:25Z",
-   "lastSeen": "2026-12-22T06:52:25Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
    "snapshot": {
     "id": "tv-78966-2026-12-28",
     "title": "Here Come the Irish · S3E3",
@@ -2579,7 +2581,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626531.jpg",
     "imageLayout": "poster",
     "imageAlt": "Here Come the Irish poster",
-    "why": "Here Come the Irish S3E3 streams Mon, Dec 28 on Peacock. The series documents life on and off the field for Notre Dame Fighting Irish football.",
+    "why": "Here Come the Irish S3E3 streams Mon, Dec 28 on Peacock. The sports series documents Notre Dame Fighting Irish football on and off the field with behind-the-scenes footage and interviews.",
     "facts": [
      [
       "Date",
@@ -2598,6 +2600,88 @@
     "linkLabel": "View show details",
     "date": "2026-12-28T12:00:00Z",
     "score": 87
+   }
+  },
+  "spider-man-c8c9": {
+   "id": "movie-apple-1-spider-man-brand-new-day",
+   "slug": "spider-man-c8c9",
+   "title": "Spider-Man: Brand New Day",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-22T12:45:55Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
+   "snapshot": {
+    "id": "movie-apple-1-spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "category": "streaming",
+    "source": "Apple TV",
+    "eyebrow": "Trending movie · #1 on Apple TV",
+    "deadline": "Top chart · #1 movie",
+    "badge": "#1 MOVIE",
+    "badgeTone": "red",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "Spider-Man: Brand New Day movie poster",
+    "why": "Spider-Man: Brand New Day is the #1 movie on Apple TV, rent or buy for $9.99. Peter Parker fights crime full-time in a world that does not remember him.",
+    "facts": [
+     [
+      "Chart",
+      "#1 · Apple TV top movies"
+     ],
+     [
+      "Price",
+      "$9.99 · rent or buy"
+     ],
+     [
+      "Format",
+      "Movie · Digital"
+     ]
+    ],
+    "link": "https://itunes.apple.com/us/movie/spider-man-brand-new-day/id6793590242?uo=2",
+    "linkLabel": "Open on Apple TV",
+    "date": "2026-07-31T07:00:00Z",
+    "score": 92
+   }
+  },
+  "i-play": {
+   "id": "movie-apple-2-i-play-rocky",
+   "slug": "i-play",
+   "title": "I Play Rocky",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-22T12:45:55Z",
+   "lastSeen": "2026-12-22T12:45:55Z",
+   "snapshot": {
+    "id": "movie-apple-2-i-play-rocky",
+    "title": "I Play Rocky",
+    "category": "streaming",
+    "source": "Apple TV",
+    "eyebrow": "Trending movie · #2 on Apple TV",
+    "deadline": "Top chart · #2 movie",
+    "badge": "#2 MOVIE",
+    "badgeTone": "amber",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/600x900bb.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "I Play Rocky movie poster",
+    "why": "I Play Rocky is the #2 movie on Apple TV, rent or buy for $24.99. It tells how Sylvester Stallone bet everything on himself to play the lead in Rocky.",
+    "facts": [
+     [
+      "Chart",
+      "#2 · Apple TV top movies"
+     ],
+     [
+      "Price",
+      "$24.99 · rent or buy"
+     ],
+     [
+      "Format",
+      "Movie · Digital"
+     ]
+    ],
+    "link": "https://itunes.apple.com/us/movie/i-play-rocky/id6828031084?uo=2",
+    "linkLabel": "Open on Apple TV",
+    "date": "2026-11-06T07:00:00Z",
+    "score": 90
    }
   }
  }
