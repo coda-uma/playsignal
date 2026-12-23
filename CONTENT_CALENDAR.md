@@ -1,18 +1,18 @@
 # PlaySignal — 7-Day Posting Calendar
 
-_Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
+_Generated from `data.json` (snapshot 2026-12-23T06:51:05Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
 
 **How to use:** open a card on the site → Quick Pitch → Copy script → film/record with voiceover → post with the short link below (`play-signal.org/<deal>`). Displayed links stay clean; tracking runs on the short-link page and platform entry redirects.
 
 ## Day 1 — Wednesday, Dec 23
 
 ### Free Games: Dungeon Clawler
-- **Status:** FREE NOW — Ends tomorrow · 11 AM ET
-- **Why it matters:** Dungeon Clawler is free on the Epic Games Store for PC until Wed, Dec 23 at 11 AM ET. Claim it once and it stays in your library for good.
-- **Hook:** Epic is giving away Dungeon Clawler, but the clock is almost out.
-- **Context:** Dungeon Clawler is free on the Epic Games Store for PC right now, and it is yours to keep once you claim it.
-- **Payoff:** The giveaway ends Wed, Dec 23 at 11 AM ET, so grab it before then. After that it goes back to normal pricing and you miss out.
-- **CTA:** Claim Dungeon Clawler on Epic before 11 AM ET tomorrow.
+- **Status:** FREE NOW — Ends today · 11 AM ET
+- **Why it matters:** Dungeon Clawler is free on Epic Games Store right now. Claim it before 11 AM ET today and it is yours to keep forever.
+- **Hook:** Dungeon Clawler is free on Epic, but only until 11 AM ET today.
+- **Context:** Epic Games Store is giving away Dungeon Clawler on PC. Claim it once and it is yours to keep forever, no subscription needed.
+- **Payoff:** The price is $0 and the deadline is today at 11 AM ET. Miss that window and you pay full price later, so claim it now.
+- **CTA:** Open Epic Games Store and claim Dungeon Clawler before 11 AM ET.
 - **Short link:** https://play-signal.org/mystery-game-bcf3  (play-signal.org/mystery-game-bcf3)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-bcf3; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/mystery-game-bcf3; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -25,10 +25,10 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Steam Deals: Red Dead Redemption 2
 - **Status:** −75% — Ends Jan 4
-- **Why it matters:** Red Dead Redemption 2 is 75% off on Steam, down to $14.99 from $59.99. The sale ends Jan 4, so this is the cheapest window for a while.
+- **Why it matters:** Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Jan 4.
 - **Hook:** Red Dead Redemption 2 is 75% off on Steam right now.
-- **Context:** It is Arthur Morgan and the Van der Linde Gang on the run across the rugged heartland, an action adventure with federal agents and bounty hunters on their heels.
-- **Payoff:** The price is $14.99, down from $59.99, and the sale ends Jan 4. That is a big cut on a huge game, so it is worth grabbing now.
+- **Context:** It is an action adventure about Arthur Morgan and the Van der Linde Gang, outlaws on the run from federal agents and bounty hunters.
+- **Payoff:** The price is $14.99, down from $59.99, and the sale ends Jan 4. That is the lowest this open-world western usually gets on Steam.
 - **CTA:** Open Steam and grab Red Dead Redemption 2 before Jan 4.
 - **Short link:** https://play-signal.org/red-dead-cc72  (play-signal.org/red-dead-cc72)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/red-dead-cc72; pinned comment = same link
@@ -44,10 +44,10 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Streaming Picks: Spider-Man: Brand New Day
 - **Status:** #1 MOVIE — Top chart · #1 movie
-- **Why it matters:** Spider-Man: Brand New Day is the number one movie on Apple TV and costs $9.99 to rent or buy. It is the top chart pick if you want a movie tonight.
+- **Why it matters:** Spider-Man: Brand New Day is the #1 movie on Apple TV and costs $9.99 to rent or buy. Peter Parker fights crime full-time in a world that does not remember him.
 - **Hook:** Spider-Man: Brand New Day is the number one movie on Apple TV.
-- **Context:** Peter Parker fights crime full-time as Spider-Man in a world that does not remember him, while a new threat emerges that no one can even see.
-- **Payoff:** It is the top movie on Apple TV and costs $9.99 to rent or buy. If you want the chart leader tonight, that is the price.
+- **Context:** Peter Parker fights crime full-time in a world that does not remember him, while a powerful villain no one can see threatens the city.
+- **Payoff:** It is $9.99 to rent or buy on Apple TV. That is the top movie on the chart right now, and it is cheaper than a theater ticket.
 - **CTA:** Open Apple TV and rent Spider-Man: Brand New Day for $9.99.
 - **Short link:** https://play-signal.org/spider-man-c8c9  (play-signal.org/spider-man-c8c9)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/spider-man-c8c9; pinned comment = same link
@@ -61,11 +61,11 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Patch Notes & DLC: Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Parado
 - **Status:** DLC — Dlc · Dec 22
-- **Why it matters:** The team behind Elden Kings 2, a Crusader Kings 3 Elder Scrolls total conversion mod, will stop making compatibility patches after Paradox admitted to using generative AI tools. Development continues but forks its own way.
-- **Hook:** A big Crusader Kings 3 mod is splitting from the base game.
-- **Context:** The team behind Elden Kings 2, an Elder Scrolls total conversion mod, announced it will no longer make compatibility patches after Paradox admitted to using generative AI tools.
-- **Payoff:** The mod will keep going, but it will now fork down its own path instead of tracking new expansions. That means players should expect a separate update schedule from here.
-- **CTA:** Read the announcement and check the mod's new path.
+- **Why it matters:** The team behind Crusader Kings 3's Elder Scrolls total conversion mod Elden Kings 2 is splitting from the series in protest of Paradox's use of generative AI tools.
+- **Hook:** A major Crusader Kings 3 mod is splitting from the series over AI.
+- **Context:** The team behind Elden Kings 2, an Elder Scrolls total conversion mod, will no longer make compatibility patches after Paradox admitted using generative AI tools.
+- **Payoff:** The mod will continue but fork down its own path. That means future CK3 expansions may not work with Elden Kings 2 without manual fixes.
+- **CTA:** Read the full announcement on Rock Paper Shotgun.
 - **Short link:** https://play-signal.org/modders-making  (play-signal.org/modders-making)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/modders-making; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/modders-making; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -79,12 +79,12 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 ## Day 3 — Friday, Dec 25
 
 ### Free Games: Mystery Game 8 — Holiday Sale 2026
-- **Status:** NEXT UP — Starts tomorrow · 11 AM ET
-- **Why it matters:** Epic's next giveaway is still a mystery title, unlocking Wed, Dec 23 at 11 AM ET. The window is 24 hours only, so check back right when it opens.
-- **Hook:** Epic's next free game is a mystery, and it unlocks tomorrow morning.
-- **Context:** The title is still under wraps until the giveaway goes live on the Epic Games Store. Nobody knows what it is yet.
-- **Payoff:** It unlocks Wed, Dec 23 at 11 AM ET and the window is 24 hours only. Miss it and the mystery stays unsolved for you.
-- **CTA:** Set a reminder for 11 AM ET and open Epic free games.
+- **Status:** NEXT UP — Starts today · 11 AM ET
+- **Why it matters:** Epic's next free game is still a mystery. It unlocks today at 11 AM ET and stays claimable for 24 hours only.
+- **Hook:** Epic's next free game is a mystery, and it unlocks today at 11 AM ET.
+- **Context:** The title is still unknown until the giveaway opens on Epic Games Store. It is free, but the window is 24 hours only.
+- **Payoff:** Mystery Game 8 unlocks Wednesday, Dec 23 at 11 AM ET. Set a reminder, because 24 hours goes fast and the title stays secret until then.
+- **CTA:** Open Epic free games at 11 AM ET and claim the mystery title.
 - **Short link:** https://play-signal.org/mystery-game-167d  (play-signal.org/mystery-game-167d)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-167d; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/mystery-game-167d; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -97,10 +97,10 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Steam Deals: Cyberpunk 2077
 - **Status:** −70% — Ends Jan 4
-- **Why it matters:** Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount runs through Jan 4, so act before the sale closes.
+- **Why it matters:** Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Jan 4.
 - **Hook:** Cyberpunk 2077 is 70% off on Steam, down to $17.99.
-- **Context:** It is an open-world action-adventure RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.
-- **Payoff:** The price drops from $59.99 to $17.99, and the sale ends Jan 4. That is a low entry point for a big RPG, so decide before the deadline.
+- **Context:** It is an open-world action RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.
+- **Payoff:** The price is $17.99, down from $59.99, and the sale ends Jan 4. That is a big cut on a full open-world RPG.
 - **CTA:** Open Steam and pick up Cyberpunk 2077 before Jan 4.
 - **Short link:** https://play-signal.org/cyberpunk  (play-signal.org/cyberpunk)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/cyberpunk; pinned comment = same link
@@ -114,18 +114,18 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ## Day 4 — Saturday, Dec 26
 
-### Streaming Picks: Only Murders in the Building · S6E5
-- **Status:** TODAY — Streams today
-- **Why it matters:** Only Murders in the Building S6E5 streams today on Hulu. If you are following the season, this is the next episode and it is live now.
-- **Hook:** Only Murders in the Building S6E5 is on Hulu today.
-- **Context:** The show follows three New Yorkers who share an interest in solving true crime, but they limit their amateur sleuthing to murders in their own building.
-- **Payoff:** Season six, episode five streams today on Hulu. If you are keeping up with the season, this is the next one, and it is available now.
-- **CTA:** Open Hulu and watch Only Murders in the Building S6E5 today.
-- **Short link:** https://play-signal.org/only-murders  (play-signal.org/only-murders)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/only-murders; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/only-murders; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/only-murders; bio link = https://play-signal.org/instagram
-- **Source:** https://www.tvmaze.com/shows/48830/only-murders-in-the-building
+### Streaming Picks: Anne Rice's Mayfair Witches · S3E2
+- **Status:** DEC 28 — Streams Mon, Dec 28
+- **Why it matters:** Anne Rice's Mayfair Witches Season 3 Episode 2 streams Monday, Dec 28 on AMC+. The show follows a neurosurgeon who learns she is heir to a family of witches.
+- **Hook:** Anne Rice's Mayfair Witches returns with Season 3 Episode 2 on Dec 28.
+- **Context:** The show centers on an intuitive young neurosurgeon who discovers she is the unlikely heir to a family of witches and must face a sinister presence.
+- **Payoff:** Season 3 Episode 2 streams Monday, Dec 28 on AMC+. If you are following the supernatural drama, that is your next episode date.
+- **CTA:** Open AMC+ and set a reminder for Dec 28.
+- **Short link:** https://play-signal.org/anne-rice-68f0  (play-signal.org/anne-rice-68f0)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/anne-rice-68f0; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/anne-rice-68f0; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/anne-rice-68f0; bio link = https://play-signal.org/instagram
+- **Source:** https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -133,11 +133,11 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Patch Notes & DLC: Dota 2
 - **Status:** MAJOR UPDATE — Patched Dec 9
-- **Why it matters:** Dota 2 added a new combined hero, Bex and Bogg, in a patch dated Dec 9. If you play Dota, there is a new pick to learn.
-- **Hook:** Dota 2 has a new combined hero: Bex and Bogg.
-- **Context:** Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer, into our world, and it turns out all he wanted was her friendship.
-- **Payoff:** The hero arrived in a patch dated Dec 9. If you play Dota 2, there is a new pick to learn and a new kit to figure out.
-- **CTA:** Open the full patch notes and check out Bex and Bogg.
+- **Why it matters:** Dota 2 added BEX & BOGG, a new combined hero, in a major update patched Dec 9. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer.
+- **Hook:** Dota 2 has a new combined hero: BEX & BOGG.
+- **Context:** Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer. Everyone told her not to, but he just wanted her friendship.
+- **Payoff:** The major update was patched Dec 9. If you play Dota 2, there is a new hero to learn and a fresh reason to jump back in.
+- **CTA:** Read the full patch notes on Steam.
 - **Short link:** https://play-signal.org/dota  (play-signal.org/dota)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/dota; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/dota; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -152,10 +152,10 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Steam Deals: Resident Evil Requiem
 - **Status:** −43% — Ends Jan 4
-- **Why it matters:** Resident Evil Requiem is 43% off on Steam, down to $39.89 from $69.99. The sale ends Jan 4, so it is a solid window if you have been waiting.
+- **Why it matters:** Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Jan 4.
 - **Hook:** Resident Evil Requiem is 43% off on Steam right now.
-- **Context:** It is an action adventure that promises to escape death in a heart-stopping experience designed to chill you to your core.
-- **Payoff:** The price is $39.89, down from $69.99, and the sale ends Jan 4. That is a meaningful cut on a recent release, so check it before the deadline.
+- **Context:** It is an action adventure billed as a heart-stopping experience that will chill you to your core. Requiem for the dead, nightmare for the living.
+- **Payoff:** The price is $39.89, down from $69.99, and the sale ends Jan 4. That is a solid cut on a recent release.
 - **CTA:** Open Steam and grab Resident Evil Requiem before Jan 4.
 - **Short link:** https://play-signal.org/resident-evil  (play-signal.org/resident-evil)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/resident-evil; pinned comment = same link
@@ -167,18 +167,18 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Streaming Picks: Anne Rice's Mayfair Witches · S3E2
-- **Status:** DEC 28 — Streams Mon, Dec 28
-- **Why it matters:** Anne Rice's Mayfair Witches S3E2 streams Mon, Dec 28 on AMC+. If you are watching the season, mark the date for the next episode.
-- **Hook:** Anne Rice's Mayfair Witches S3E2 lands on AMC+ Dec 28.
-- **Context:** The show centers on an intuitive young neurosurgeon who discovers she is the unlikely heir to a family of witches and must contend with a sinister presence.
-- **Payoff:** Season three, episode two streams Mon, Dec 28 on AMC+. If you are following the season, that is the date to remember for the next episode.
-- **CTA:** Open AMC+ and set a reminder for Dec 28.
-- **Short link:** https://play-signal.org/anne-rice-68f0  (play-signal.org/anne-rice-68f0)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/anne-rice-68f0; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/anne-rice-68f0; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/anne-rice-68f0; bio link = https://play-signal.org/instagram
-- **Source:** https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches
+### Streaming Picks: Only Murders in the Building · S6E6
+- **Status:** DEC 29 — Streams Tue, Dec 29
+- **Why it matters:** Only Murders in the Building Season 6 Episode 6 streams Tuesday, Dec 29 on Hulu. The comedy mystery follows three New Yorkers solving murders in their building.
+- **Hook:** Only Murders in the Building returns with Season 6 Episode 6 on Dec 29.
+- **Context:** The comedy mystery follows three New Yorkers who share an interest in solving true crime, but only murders in their building.
+- **Payoff:** Season 6 Episode 6 streams Tuesday, Dec 29 on Hulu. If you are following the mystery, that is your next episode date.
+- **CTA:** Open Hulu and set a reminder for Dec 29.
+- **Short link:** https://play-signal.org/only-murders-3d15  (play-signal.org/only-murders-3d15)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/only-murders-3d15; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/only-murders-3d15; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/only-murders-3d15; bio link = https://play-signal.org/instagram
+- **Source:** https://www.tvmaze.com/shows/48830/only-murders-in-the-building
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -188,11 +188,11 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Patch Notes & DLC: Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest
 - **Status:** DLC — Dlc · Dec 20
-- **Why it matters:** PC Gamer calls Silksong's Sea of Sorrow the best DLC Team Cherry has made and the easiest. It is dated Dec 20, so it is fresh if you are back in Pharloom.
-- **Hook:** Silksong's Sea of Sorrow is being called Team Cherry's best DLC.
-- **Context:** PC Gamer says Sea of Sorrow is not just the best DLC Team Cherry has made, it is also the easiest, set on Pharloom's underseas.
-- **Payoff:** The piece is dated Dec 20. If you are back in Pharloom, this is a fresh look at the expansion and what it asks of you.
-- **CTA:** Read the PC Gamer piece on Sea of Sorrow.
+- **Why it matters:** Silksong's Sea of Sorrow DLC is out, and PC Gamer calls it the best DLC Team Cherry has made and the easiest. It sets sail on Pharloom's underseas.
+- **Hook:** Silksong's Sea of Sorrow DLC is out, and it is the easiest yet.
+- **Context:** PC Gamer calls Sea of Sorrow the best DLC Team Cherry has made, and the easiest. It sets sail on Pharloom's underseas.
+- **Payoff:** The DLC was covered Dec 20. If you bounced off Silksong's difficulty, this is the one to try for a gentler ride.
+- **CTA:** Read the full PC Gamer piece for details.
 - **Short link:** https://play-signal.org/silksongs-sea  (play-signal.org/silksongs-sea)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/silksongs-sea; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/silksongs-sea; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -205,11 +205,11 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Steam Deals: Baldur's Gate 3
 - **Status:** −35% — Ends Jan 4
-- **Why it matters:** Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4, which is a good time to jump into the RPG.
-- **Hook:** Baldur's Gate 3 is 35% off on Steam until Jan 4.
-- **Context:** It is a story-rich, party-based RPG set in the Dungeons and Dragons universe, where your choices shape a tale of fellowship, betrayal, survival, and sacrifice.
-- **Payoff:** The price is $38.99, down from $59.99, and the sale ends Jan 4. If you have been waiting on this one, this is the window.
-- **CTA:** Open Steam and add Baldur's Gate 3 before Jan 4.
+- **Why it matters:** Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4.
+- **Hook:** Baldur's Gate 3 is 35% off on Steam at $38.99.
+- **Context:** It is a story-rich, party-based RPG set in the Dungeons and Dragons universe, where your choices shape a tale of fellowship and betrayal.
+- **Payoff:** The price is $38.99, down from $59.99, and the sale ends Jan 4. That is a rare cut on a huge RPG with hours of choices.
+- **CTA:** Open Steam and grab Baldur's Gate 3 before Jan 4.
 - **Short link:** https://play-signal.org/baldur-s  (play-signal.org/baldur-s)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/baldur-s; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/baldur-s; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -222,18 +222,18 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ## Day 7 — Tuesday, Dec 29
 
-### Streaming Picks: I Play Rocky
+### Streaming Picks: The Odyssey (2026)
 - **Status:** #2 MOVIE — Top chart · #2 movie
-- **Why it matters:** I Play Rocky is the number two movie on Apple TV and costs $24.99 to rent or buy. It is the true story of Sylvester Stallone betting on himself for Rocky.
-- **Hook:** I Play Rocky is the number two movie on Apple TV.
-- **Context:** It is the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.
-- **Payoff:** It is the second movie on Apple TV and costs $24.99 to rent or buy. If you want the true story behind Rocky, that is the price.
-- **CTA:** Open Apple TV and check I Play Rocky for $24.99.
-- **Short link:** https://play-signal.org/i-play  (play-signal.org/i-play)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/i-play; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/i-play; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/i-play; bio link = https://play-signal.org/instagram
-- **Source:** https://itunes.apple.com/us/movie/i-play-rocky/id6828031084?uo=2
+- **Why it matters:** The Odyssey (2026) is the #2 movie on Apple TV and costs $19.99 to rent or buy. Christopher Nolan directs the mythic epic based on Homer's saga.
+- **Hook:** The Odyssey (2026) is the number two movie on Apple TV.
+- **Context:** Christopher Nolan brings Homer's foundational saga of heroes, gods, and monsters to the screen as a mythic action epic shot around the globe.
+- **Payoff:** It is $19.99 to rent or buy on Apple TV. That is a premium price, but it is the second most popular movie on the chart right now.
+- **CTA:** Open Apple TV and rent The Odyssey for $19.99.
+- **Short link:** https://play-signal.org/odyssey  (play-signal.org/odyssey)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/odyssey; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/odyssey; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/odyssey; bio link = https://play-signal.org/instagram
+- **Source:** https://itunes.apple.com/us/movie/the-odyssey-2026/id6821732138?uo=2
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -241,11 +241,11 @@ _Generated from `data.json` (snapshot 2026-12-23T00:44:46Z). Refresh data every 
 
 ### Patch Notes & DLC: "You're reading more into this than is there" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on
 - **Status:** NEW RELEASE — New Release · Dec 22
-- **Why it matters:** Epic released new terms of service for games like Fortnite and Fall Guys that prohibit training language models on them. It is a Dec 22 policy change worth knowing.
-- **Hook:** Epic now prohibits AI training on Fortnite and Fall Guys.
-- **Context:** Epic Games released new terms of service agreements for games it publishes, prohibiting the training of language models on titles like Fortnite and Fall Guys.
-- **Payoff:** The terms are dated Dec 22. Epic is all-in on generative AI tools, but it does not want them trained on its own games, so the rules are now explicit.
-- **CTA:** Read the Eurogamer report on Epic's new terms.
+- **Why it matters:** Epic released new terms of service for games like Fortnite and Fall Guys that prohibit training AI language models on them. The company is still all-in on supporting generative AI tools.
+- **Hook:** Epic says no to training AI on Fortnite, but yes to AI tools.
+- **Context:** Epic released new terms of service for games like Fortnite and Fall Guys, prohibiting the training of language models on them.
+- **Payoff:** The terms were reported Dec 22. Epic is still all-in on supporting generative AI tools, but it does not want them trained on its games.
+- **CTA:** Read the full Eurogamer report for details.
 - **Short link:** https://play-signal.org/you-re  (play-signal.org/you-re)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/you-re; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/you-re; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
