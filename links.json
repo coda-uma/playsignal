@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:39:27Z",
+ "updatedAt": "2026-12-23T00:44:46Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
@@ -260,7 +260,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
@@ -270,9 +270,9 @@
     "deadline": "Ends Jan 4",
     "badge": "−43%",
     "badgeTone": "amber",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
     "imageAlt": "Resident Evil Requiem Steam header art",
-    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Jan 4.",
+    "why": "Resident Evil Requiem is 43% off on Steam, down to $39.89 from $69.99. The sale ends Jan 4, so it is a solid window if you have been waiting.",
     "facts": [
      [
       "Price",
@@ -290,7 +290,7 @@
     "link": "https://store.steampowered.com/app/3764200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T18:39:27Z",
+    "date": "2026-12-23T00:44:46Z",
     "score": 91
    }
   },
@@ -427,7 +427,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "tv-48830-2026-12-22",
     "title": "Only Murders in the Building · S6E5",
@@ -440,7 +440,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
     "imageLayout": "poster",
     "imageAlt": "Only Murders in the Building poster",
-    "why": "Only Murders in the Building S6E5 streams today on Hulu. The comedy mystery follows three New Yorkers who solve murders in their own building.",
+    "why": "Only Murders in the Building S6E5 streams today on Hulu. If you are following the season, this is the next episode and it is live now.",
     "facts": [
      [
       "Date",
@@ -468,7 +468,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "tv-33234-2026-12-22",
     "title": "The Boulet Brothers' Dragula · S7E9",
@@ -481,7 +481,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Boulet Brothers' Dragula poster",
-    "why": "The Boulet Brothers' Dragula S7E9 streams today on Shudder. The drag competition pushes performers through extreme themes and challenges.",
+    "why": "The Boulet Brothers' Dragula S7E9 streams today on Shudder. If you follow the competition, the next episode is live now.",
     "facts": [
      [
       "Date",
@@ -593,7 +593,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
@@ -605,7 +605,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
     "imageAlt": "Apex Legends Steam header art",
-    "why": "Apex Legends expanded anti-cheat enforcement on Dec 16, targeting unauthorized controller hardware. A recent wave hit 366,504 high-ranking players across Xbox and PlayStation.",
+    "why": "Apex Legends patched anti-cheat enforcement on Dec 16, targeting unauthorized controller hardware and software. One wave hit 366,504 high-ranking players across Xbox and PlayStation.",
     "facts": [
      [
       "Released",
@@ -633,7 +633,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
@@ -645,7 +645,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
     "imageAlt": "Counter-Strike 2 Steam header art",
-    "why": "Counter-Strike 2 patched Dec 16 with map fixes on Cache, Mirage, and Inferno, plus Major Shop stickers and new service medals starting Jan 1, 2027.",
+    "why": "Counter-Strike 2 patched on Dec 16 with map fixes, Major Shop sticker sales, and new service medals starting Jan 1, 2027. If you play CS2, there are small changes to know.",
     "facts": [
      [
       "Released",
@@ -755,7 +755,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "patch-570-1851729137112094",
     "title": "Dota 2",
@@ -767,7 +767,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg",
     "imageAlt": "Dota 2 Steam header art",
-    "why": "Dota 2 added a new combined hero, Bex and Bogg, in a major update patched Dec 9. Bex is a junior witch second class who summoned the World Devourer.",
+    "why": "Dota 2 added a new combined hero, Bex and Bogg, in a patch dated Dec 9. If you play Dota, there is a new pick to learn.",
     "facts": [
      [
       "Released",
@@ -795,7 +795,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "patch-440-1852363463722683",
     "title": "Team Fortress 2",
@@ -807,7 +807,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 patched Dec 15 with security and stability improvements, plus community fixes for Explosive Headshot, cosmetics, and itemtest.",
+    "why": "Team Fortress 2 patched on Dec 15 with security and stability improvements and a list of community fixes. If you still play TF2, these are small but real repairs.",
     "facts": [
      [
       "Released",
@@ -1166,7 +1166,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
@@ -1178,7 +1178,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "imageAlt": "Cyberpunk 2077 Steam header art",
-    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The sale runs until Jan 4.",
+    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount runs through Jan 4, so act before the sale closes.",
     "facts": [
      [
       "Price",
@@ -1196,7 +1196,7 @@
     "link": "https://store.steampowered.com/app/1091500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T18:39:27Z",
+    "date": "2026-12-23T00:44:46Z",
     "score": 97
    }
   },
@@ -1207,7 +1207,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "steam-1245620",
     "title": "ELDEN RING",
@@ -1219,7 +1219,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
     "imageAlt": "ELDEN RING Steam header art",
-    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4.",
+    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4, so it is a good moment to pick up the fantasy action RPG.",
     "facts": [
      [
       "Price",
@@ -1237,7 +1237,7 @@
     "link": "https://store.steampowered.com/app/1245620/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T18:39:27Z",
+    "date": "2026-12-23T00:44:46Z",
     "score": 88
    }
   },
@@ -1248,7 +1248,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
@@ -1260,7 +1260,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
     "imageAlt": "Baldur's Gate 3 Steam header art",
-    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4.",
+    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4, which is a good time to jump into the RPG.",
     "facts": [
      [
       "Price",
@@ -1278,7 +1278,7 @@
     "link": "https://store.steampowered.com/app/1086940/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T18:39:27Z",
+    "date": "2026-12-23T00:44:46Z",
     "score": 88
    }
   },
@@ -1289,7 +1289,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "steam-2288340",
     "title": "ACE COMBAT 8: WINGS OF THEVE",
@@ -1299,9 +1299,9 @@
     "deadline": "Ends Jan 4",
     "badge": "−30%",
     "badgeTone": "amber",
-    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797845772",
+    "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
     "imageAlt": "ACE COMBAT 8: WINGS OF THEVE Steam header art",
-    "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam at $48.99, down from $69.99. The sale ends Jan 4.",
+    "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam at $48.99, down from $69.99. The sale ends Jan 4, so it is worth a look if you want aerial combat.",
     "facts": [
      [
       "Price",
@@ -1319,7 +1319,7 @@
     "link": "https://store.steampowered.com/app/2288340/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T18:39:27Z",
+    "date": "2026-12-23T00:44:46Z",
     "score": 86
    }
   },
@@ -1413,7 +1413,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
@@ -1425,7 +1425,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
     "imageAlt": "Red Dead Redemption 2 Steam header art",
-    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Jan 4, so the discount will not last.",
+    "why": "Red Dead Redemption 2 is 75% off on Steam, down to $14.99 from $59.99. The sale ends Jan 4, so this is the cheapest window for a while.",
     "facts": [
      [
       "Price",
@@ -1443,7 +1443,7 @@
     "link": "https://store.steampowered.com/app/1174180/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-22T18:39:27Z",
+    "date": "2026-12-23T00:44:46Z",
     "score": 97
    }
   },
@@ -1744,7 +1744,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-18T23:10:49Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "patch-230410-1852363463739317",
     "title": "Warframe",
@@ -1756,7 +1756,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
     "imageAlt": "Warframe Steam header art",
-    "why": "Warframe's Tau Weekend Alerts are live until Dec 26 at 11 AM ET. Complete them to earn an Umbra Forma, a Primary Arcane Adapter, the Fornax Alliance Ace Card, and 20,000 Chips.",
+    "why": "Warframe's Tau Weekend Alerts are live until Dec 26 at 11 AM ET. Completing them earns an Umbra Forma, a Primary Arcane Adapter, the Fornax Alliance Ace Card, and 20,000 Chips.",
     "facts": [
      [
       "Released",
@@ -2241,7 +2241,7 @@
    "slug": "vampire-party",
    "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game f",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-20T12:36:44Z",
    "lastSeen": "2026-12-22T18:39:47Z",
    "snapshot": {
@@ -2274,7 +2274,8 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-19T22:55:00Z",
     "score": 92
-   }
+   },
+   "expiredRendered": true
   },
   "mystery-game-c556": {
    "id": "epic-74af9838712c44f7a8c3fd70a42b8acb",
@@ -2323,9 +2324,9 @@
    "slug": "silksongs-sea",
    "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
    "category": "patches",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-20T18:40:55Z",
-   "lastSeen": "2026-12-21T12:47:52Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "patch-news-baebad5ca9b3",
     "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
@@ -2337,7 +2338,7 @@
     "badgeTone": "amber",
     "image": "https://cdn.mos.cms.futurecdn.net/MDvWYErcw5XYAFncfJVqmN-1920-80.png",
     "imageAlt": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the eas announcement art",
-    "why": "PC Gamer calls Silksong's Sea of Sorrow the best DLC Team Cherry has made and the easiest. It released Dec 20 and sends players sailing on Pharloom's underseas.",
+    "why": "PC Gamer calls Silksong's Sea of Sorrow the best DLC Team Cherry has made and the easiest. It is dated Dec 20, so it is fresh if you are back in Pharloom.",
     "facts": [
      [
       "Released",
@@ -2355,9 +2356,8 @@
     "link": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
     "linkLabel": "Read announcement",
     "date": "2026-12-20T16:00:00Z",
-    "score": 94
-   },
-   "expiredRendered": true
+    "score": 92
+   }
   },
   "dragon-age": {
    "id": "patch-news-c9d8ea9a72a0",
@@ -2407,7 +2407,7 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-21T18:38:31Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "epic-b2472cbf4aba450cb3b11381e23636a8",
     "title": "Dungeon Clawler",
@@ -2419,7 +2419,7 @@
     "badgeTone": "lime",
     "image": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
     "imageAlt": "Key art for Dungeon Clawler",
-    "why": "Dungeon Clawler is free on the Epic Games Store right now. Claim it once by Wed, Dec 23 at 11 AM ET and it stays in your library forever.",
+    "why": "Dungeon Clawler is free on the Epic Games Store for PC until Wed, Dec 23 at 11 AM ET. Claim it once and it stays in your library for good.",
     "facts": [
      [
       "Price",
@@ -2487,7 +2487,7 @@
    "slug": "power-through",
    "title": "Power Through Silksong's Sea of Sorrow DLC With IGN's Interactive Map",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-22T00:44:35Z",
    "lastSeen": "2026-12-22T18:39:47Z",
    "snapshot": {
@@ -2520,7 +2520,8 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-21T19:00:00Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "anne-rice-68f0": {
    "id": "tv-59249-2026-12-28",
@@ -2529,7 +2530,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-22T06:52:25Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "tv-59249-2026-12-28",
     "title": "Anne Rice's Mayfair Witches · S3E2",
@@ -2542,7 +2543,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371382.jpg",
     "imageLayout": "poster",
     "imageAlt": "Anne Rice's Mayfair Witches poster",
-    "why": "Anne Rice's Mayfair Witches S3E2 streams Mon, Dec 28 on AMC+. The supernatural drama follows a neurosurgeon who learns she is heir to a family of witches.",
+    "why": "Anne Rice's Mayfair Witches S3E2 streams Mon, Dec 28 on AMC+. If you are watching the season, mark the date for the next episode.",
     "facts": [
      [
       "Date",
@@ -2570,7 +2571,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-22T06:52:25Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "tv-78966-2026-12-28",
     "title": "Here Come the Irish · S3E3",
@@ -2583,7 +2584,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626531.jpg",
     "imageLayout": "poster",
     "imageAlt": "Here Come the Irish poster",
-    "why": "Here Come the Irish S3E3 streams Mon, Dec 28 on Peacock. The sports series documents Notre Dame Fighting Irish football on and off the field.",
+    "why": "Here Come the Irish S3E3 streams Mon, Dec 28 on Peacock. If you follow the Notre Dame football series, the next episode has a date.",
     "facts": [
      [
       "Date",
@@ -2611,7 +2612,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-22T12:45:55Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "movie-apple-1-spider-man-brand-new-day",
     "title": "Spider-Man: Brand New Day",
@@ -2624,7 +2625,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "Spider-Man: Brand New Day movie poster",
-    "why": "Spider-Man: Brand New Day is the #1 movie on Apple TV. You can rent or buy it digitally for $9.99.",
+    "why": "Spider-Man: Brand New Day is the number one movie on Apple TV and costs $9.99 to rent or buy. It is the top chart pick if you want a movie tonight.",
     "facts": [
      [
       "Chart",
@@ -2652,7 +2653,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-22T12:45:55Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "movie-apple-2-i-play-rocky",
     "title": "I Play Rocky",
@@ -2665,7 +2666,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/8e/6a/6c/8e6a6c8f-0233-0351-72d0-d29f6086cbae/2000x3000_IPlayRocky.jpg/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "I Play Rocky movie poster",
-    "why": "I Play Rocky is the #2 movie on Apple TV. You can rent or buy it digitally for $24.99.",
+    "why": "I Play Rocky is the number two movie on Apple TV and costs $24.99 to rent or buy. It is the true story of Sylvester Stallone betting on himself for Rocky.",
     "facts": [
      [
       "Chart",
@@ -2693,7 +2694,7 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-22T18:39:47Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "epic-86cc1add6fcb4338a3507126ecb8c12b",
     "title": "Mystery Game 8 — Holiday Sale 2026",
@@ -2705,7 +2706,7 @@
     "badgeTone": "amber",
     "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
     "imageAlt": "Epic Games Store mystery giveaway teaser art",
-    "why": "Epic's next free game is still a mystery. It unlocks Wed, Dec 23 at 11 AM ET and stays free for 24 hours only.",
+    "why": "Epic's next giveaway is still a mystery title, unlocking Wed, Dec 23 at 11 AM ET. The window is 24 hours only, so check back right when it opens.",
     "facts": [
      [
       "Price",
@@ -2734,7 +2735,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-22T18:39:47Z",
-   "lastSeen": "2026-12-22T18:39:47Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
    "snapshot": {
     "id": "patch-news-98dec689c4ad",
     "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Parado",
@@ -2746,7 +2747,7 @@
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announc announcement art",
-    "why": "The Elden Kings 2 mod team for Crusader Kings 3 is dropping compatibility patches after Paradox admitted to using generative AI tools in development.",
+    "why": "The team behind Elden Kings 2, a Crusader Kings 3 Elder Scrolls total conversion mod, will stop making compatibility patches after Paradox admitted to using generative AI tools. Development continues but forks its own way.",
     "facts": [
      [
       "Released",
@@ -2765,6 +2766,46 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-22T15:43:30Z",
     "score": 94
+   }
+  },
+  "you-re": {
+   "id": "patch-news-26f53869c84f",
+   "slug": "you-re",
+   "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-23T00:45:07Z",
+   "lastSeen": "2026-12-23T00:45:07Z",
+   "snapshot": {
+    "id": "patch-news-26f53869c84f",
+    "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on",
+    "category": "patches",
+    "source": "Eurogamer",
+    "eyebrow": "DLC & announcements",
+    "deadline": "New Release · Dec 22",
+    "badge": "NEW RELEASE",
+    "badgeTone": "lime",
+    "image": "https://assetsio.gnwcdn.com/Fortnite-Chapter-7-Season-2-trailer.jpg?width=690&quality=85&format=jpg&auto=webp",
+    "imageAlt": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trai announcement art",
+    "why": "Epic released new terms of service for games like Fortnite and Fall Guys that prohibit training language models on them. It is a Dec 22 policy change worth knowing.",
+    "facts": [
+     [
+      "Released",
+      "Dec 22, 2026"
+     ],
+     [
+      "Source",
+      "Eurogamer"
+     ],
+     [
+      "Focus",
+      "\"You're reading more into this than is…"
+     ]
+    ],
+    "link": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
+    "linkLabel": "Read announcement",
+    "date": "2026-12-22T11:07:10Z",
+    "score": 92
    }
   }
  }
