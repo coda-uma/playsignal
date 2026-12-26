@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T00:43:21Z",
+ "updatedAt": "2026-12-26T06:41:27Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
@@ -260,7 +260,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
@@ -272,7 +272,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
     "imageAlt": "Resident Evil Requiem Steam header art",
-    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Jan 4.",
+    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The discount ends Jan 4, so the holiday sale is the time to buy.",
     "facts": [
      [
       "Price",
@@ -290,7 +290,7 @@
     "link": "https://store.steampowered.com/app/3764200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-26T00:43:21Z",
+    "date": "2026-12-26T06:41:27Z",
     "score": 91
    }
   },
@@ -553,7 +553,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "movie-apple-2-spider-man-brand-new-day",
     "title": "Spider-Man: Brand New Day",
@@ -566,7 +566,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "Spider-Man: Brand New Day movie poster",
-    "why": "Spider-Man: Brand New Day is the number two movie on Apple TV. You can rent or buy it digitally for $9.99.",
+    "why": "Spider-Man: Brand New Day is the #2 movie on Apple TV, available to rent or buy for $9.99. Peter Parker fights crime in a world that forgot him.",
     "facts": [
      [
       "Chart",
@@ -594,19 +594,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Anti-Cheat Enforcement Update - 12/16/2026",
+    "eyebrow": "Anti-cheat enforcement update",
     "deadline": "Patched Dec 16",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
     "imageAlt": "Apex Legends Steam header art",
-    "why": "Apex Legends patched its anti-cheat on Dec 16, targeting unauthorized controller hardware. Recent enforcement hit 366,504 high-ranking players on Xbox and PlayStation.",
+    "why": "Apex Legends expanded anti-cheat enforcement across all platforms, focusing on unauthorized controller hardware and software. A recent wave targeted 366,504 high-ranking players.",
     "facts": [
      [
       "Released",
@@ -634,19 +634,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Counter-Strike 2 Update",
+    "eyebrow": "Counter-Strike 2 update",
     "deadline": "Patched Dec 16",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
     "imageAlt": "Counter-Strike 2 Steam header art",
-    "why": "Counter-Strike 2 patched on Dec 16 with map fixes and Major Shop changes. FURIA Champions Autograph Stickers are now available, and all Major Shop stickers are on sale.",
+    "why": "Counter-Strike 2 patched map fixes for Cache, Mirage, and Inferno, plus Major Shop sticker sales and new service medals starting January 1, 2027.",
     "facts": [
      [
       "Released",
@@ -1169,7 +1169,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
@@ -1181,7 +1181,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "imageAlt": "Cyberpunk 2077 Steam header art",
-    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The sale ends Jan 4.",
+    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Jan 4, so the holiday sale is the moment.",
     "facts": [
      [
       "Price",
@@ -1199,7 +1199,7 @@
     "link": "https://store.steampowered.com/app/1091500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-26T00:43:21Z",
+    "date": "2026-12-26T06:41:27Z",
     "score": 97
    }
   },
@@ -1210,7 +1210,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "steam-1245620",
     "title": "ELDEN RING",
@@ -1222,7 +1222,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
     "imageAlt": "ELDEN RING Steam header art",
-    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4.",
+    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The discount ends Jan 4, so the holiday sale is the time to buy.",
     "facts": [
      [
       "Price",
@@ -1240,7 +1240,7 @@
     "link": "https://store.steampowered.com/app/1245620/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-26T00:43:21Z",
+    "date": "2026-12-26T06:41:27Z",
     "score": 88
    }
   },
@@ -1251,7 +1251,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
@@ -1263,7 +1263,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
     "imageAlt": "Baldur's Gate 3 Steam header art",
-    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4.",
+    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The discount ends Jan 4, so the holiday sale is the moment.",
     "facts": [
      [
       "Price",
@@ -1281,7 +1281,7 @@
     "link": "https://store.steampowered.com/app/1086940/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-26T00:43:21Z",
+    "date": "2026-12-26T06:41:27Z",
     "score": 88
    }
   },
@@ -1290,9 +1290,9 @@
    "slug": "ace-combat",
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "category": "steam",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-25T12:41:14Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "steam-2288340",
     "title": "ACE COMBAT 8: WINGS OF THEVE",
@@ -1304,7 +1304,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
     "imageAlt": "ACE COMBAT 8: WINGS OF THEVE Steam header art",
-    "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam at $48.99, down from $69.99, until Jan 4. Aerial combat with a $21 saving.",
+    "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam at $48.99, down from $69.99. The discount ends Jan 4, so the holiday sale is the time to buy.",
     "facts": [
      [
       "Price",
@@ -1322,17 +1322,16 @@
     "link": "https://store.steampowered.com/app/2288340/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-25T12:40:54Z",
+    "date": "2026-12-26T06:41:27Z",
     "score": 86
-   },
-   "expiredRendered": true
+   }
   },
   "star-wars": {
    "id": "steam-4078430",
    "slug": "star-wars",
    "title": "STAR WARS: Galactic Racer",
    "category": "steam",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-18T00:43:26Z",
    "lastSeen": "2026-12-26T00:43:41Z",
    "snapshot": {
@@ -1366,7 +1365,8 @@
     "expires": "2027-01-04T18:00:00Z",
     "date": "2026-12-26T00:43:21Z",
     "score": 86
-   }
+   },
+   "expiredRendered": true
   },
   "helldivers-deb5": {
    "id": "patch-553850-1852363463733773",
@@ -1416,7 +1416,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
@@ -1428,7 +1428,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
     "imageAlt": "Red Dead Redemption 2 Steam header art",
-    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Jan 4.",
+    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Jan 4, so the holiday window is the time to buy.",
     "facts": [
      [
       "Price",
@@ -1446,7 +1446,7 @@
     "link": "https://store.steampowered.com/app/1174180/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-26T00:43:21Z",
+    "date": "2026-12-26T06:41:27Z",
     "score": 97
    }
   },
@@ -2578,7 +2578,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-22T06:52:25Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "tv-78966-2026-12-28",
     "title": "Here Come the Irish · S3E3",
@@ -2591,7 +2591,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626531.jpg",
     "imageLayout": "poster",
     "imageAlt": "Here Come the Irish poster",
-    "why": "Here Come the Irish S3E3 streams Monday, Dec 28 on Peacock. It's a behind-the-scenes look at Notre Dame football.",
+    "why": "Here Come the Irish returns with S3E3 on Peacock, streaming Monday, Dec 28. It is behind-the-scenes access to the Notre Dame football program.",
     "facts": [
      [
       "Date",
@@ -2827,7 +2827,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-23T06:51:58Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "tv-48830-2026-12-29",
     "title": "Only Murders in the Building · S6E6",
@@ -2840,7 +2840,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
     "imageLayout": "poster",
     "imageAlt": "Only Murders in the Building poster",
-    "why": "Only Murders in the Building S6E6 streams Tuesday, Dec 29 on Hulu. The comedy mystery series is back with a new episode.",
+    "why": "Only Murders in the Building returns with S6E6 on Hulu, streaming Tuesday, Dec 29. The comedy mystery keeps three amateur sleuths on the case.",
     "facts": [
      [
       "Date",
@@ -2868,7 +2868,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-23T06:51:58Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "tv-33234-2026-12-29",
     "title": "The Boulet Brothers' Dragula · S7E10",
@@ -2881,7 +2881,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Boulet Brothers' Dragula poster",
-    "why": "The Boulet Brothers' Dragula S7E10 streams Tuesday, Dec 29 on Shudder. The drag competition pushes the envelope with themes like Zombie.",
+    "why": "The Boulet Brothers' Dragula returns with S7E10 on Shudder, streaming Tuesday, Dec 29. It is a drag competition that pushes past the usual envelope.",
     "facts": [
      [
       "Date",
@@ -2951,7 +2951,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-23T12:46:39Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "patch-news-e04f7a0dce1b",
     "title": "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assassin Sharpe",
@@ -2963,7 +2963,7 @@
     "badgeTone": "amber",
     "image": "https://assets-prd.ignimgs.com/2026/12/23/sharpe-silksong-1798019065313.png",
     "imageAlt": "Hollow Knight: Silksong Announces Steelslayer, a New Free DLC Built Around Assas announcement art",
-    "why": "Hollow Knight: Silksong is getting another free DLC called Steelslayer in 2027. It pits you against a trio of shadowy assassins.",
+    "why": "Hollow Knight: Silksong is getting another free DLC in 2027 called Steelslayer. It pits you against a trio of shadowy assassins.",
     "facts": [
      [
       "Released",
@@ -2991,7 +2991,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-23T12:46:39Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "patch-news-ef0aa3002950",
     "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
@@ -3003,7 +3003,7 @@
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer-promo.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by myste announcement art",
-    "why": "Hollow Knight: Silksong's next expansion, Steelslayer, sees Hornet hunted by mysterious assassins. It releases next year and costs nothing.",
+    "why": "Team Cherry revealed Steelslayer, the next Silksong expansion, due next year and free. It promises lethal boss fights, new tools, and new music.",
     "facts": [
      [
       "Released",
@@ -3073,7 +3073,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-23T18:40:31Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "patch-news-b315730405f7",
     "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
@@ -3085,7 +3085,7 @@
     "badgeTone": "amber",
     "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg",
     "imageAlt": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next y announcement art",
-    "why": "Team Cherry confirmed a new Silksong expansion, Steelslayer, is coming next year. Like Sea of Sorrow, it will be free for all players.",
+    "why": "Team Cherry confirmed Steelslayer, the next Silksong expansion, is coming next year. Like Sea of Sorrow before it, it will be free for all players.",
     "facts": [
      [
       "Released",
@@ -3155,19 +3155,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-24T00:43:39Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "patch-440-1852363463756878",
     "title": "Team Fortress 2",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Team Fortress 2 Update Released",
+    "eyebrow": "Team Fortress 2 update released",
     "deadline": "Patched Dec 23",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 patched on Dec 23 with map script fixes and item updates. Several community-reported fixes are included, from Boreal Maelstrom to Captain Kringle.",
+    "why": "Team Fortress 2 patched map scripts, item sounds, and several Unusual effects. It also fixed paint regions and rigging on a few hats.",
     "facts": [
      [
       "Released",
@@ -3277,19 +3277,19 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-24T18:36:39Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "epic-b147a2be906141109b85a94b5a8d54e0",
     "title": "DEATHLOOP",
     "category": "free",
     "source": "Epic Games Store",
     "eyebrow": "Free now · keep forever",
-    "deadline": "Ends tomorrow · 11 AM ET",
+    "deadline": "Ends today · 11 AM ET",
     "badge": "FREE NOW",
     "badgeTone": "lime",
     "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
     "imageAlt": "Key art for DEATHLOOP",
-    "why": "Epic is giving away DEATHLOOP for free, and you keep it forever. Claim it on PC before Saturday, Dec 26 at 11 AM ET.",
+    "why": "DEATHLOOP is free on the Epic Games Store, and the clock is nearly out. Claim it by 11 AM ET today and it stays in your library forever.",
     "facts": [
      [
       "Price",
@@ -3318,19 +3318,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-25T00:43:53Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "patch-230410-1852363463760547",
     "title": "Warframe",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Warframe Over the Holidays",
+    "eyebrow": "Warframe over the holidays",
     "deadline": "Patched Dec 24",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
     "imageAlt": "Warframe Steam header art",
-    "why": "Warframe patched on Dec 24 with a holiday message from Digital Extremes. The post points players to things to do in the Origin and Tau Systems over the break.",
+    "why": "Digital Extremes posted a holiday message for Warframe players, with suggestions for things to do in the Origin and Tau Systems over the break.",
     "facts": [
      [
       "Released",
@@ -3358,7 +3358,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-25T06:54:14Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "tv-95352-2026-12-31",
     "title": "El laberinto de las mariposas · S1E8",
@@ -3371,7 +3371,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624100.jpg",
     "imageLayout": "poster",
     "imageAlt": "El laberinto de las mariposas poster",
-    "why": "El laberinto de las mariposas S1E8 streams Thursday, Dec 31 on AMC+. It's a romance thriller series with a new episode.",
+    "why": "El laberinto de las mariposas returns with S1E8 on AMC+, streaming Thursday, Dec 31. It is a romance thriller, and this is the next episode.",
     "facts": [
      [
       "Date",
@@ -3399,7 +3399,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-25T06:54:14Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "movie-apple-1-the-odyssey-2026",
     "title": "The Odyssey (2026)",
@@ -3412,7 +3412,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Odyssey (2026) movie poster",
-    "why": "The Odyssey (2026) is the number one movie on Apple TV. You can rent or buy it digitally for $19.99.",
+    "why": "The Odyssey (2026) is the #1 movie on Apple TV, available to rent or buy for $19.99. Christopher Nolan turns Homer's saga into a mythic action epic.",
     "facts": [
      [
       "Chart",
@@ -3440,19 +3440,19 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-25T18:37:10Z",
-   "lastSeen": "2026-12-26T00:43:41Z",
+   "lastSeen": "2026-12-26T06:42:00Z",
    "snapshot": {
     "id": "epic-a8e2ea044b3940f5ac72d4a6b287f3b4",
     "title": "Mystery Game 11 — Holiday Sale 2026",
     "category": "free",
     "source": "Epic Games Store",
     "eyebrow": "Next up · mystery drop",
-    "deadline": "Starts tomorrow · 11 AM ET",
+    "deadline": "Starts today · 11 AM ET",
     "badge": "NEXT UP",
     "badgeTone": "amber",
     "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
     "imageAlt": "Epic Games Store mystery giveaway teaser art",
-    "why": "Epic's next free game is still a mystery, and it unlocks Saturday, Dec 26 at 11 AM ET. The window is only 24 hours.",
+    "why": "Epic's next holiday giveaway unlocks today at 11 AM ET, and the title stays a mystery until then. The window is 24 hours only.",
     "facts": [
      [
       "Price",
