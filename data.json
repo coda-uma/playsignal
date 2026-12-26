@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-26T12:36:46Z",
+  "updatedAt": "2026-12-26T18:30:08Z",
   "ticker": [
     {
       "tag": "EPIC",
       "tone": "free",
-      "text": "DEATHLOOP free on Epic until 11 AM ET today, then the next mystery game drops"
+      "text": "UNBEATABLE is free on Epic until Sun, Dec 27 at 11 AM ET, keep forever"
     },
     {
       "tag": "EPIC",
       "tone": "free",
-      "text": "Mystery Game 11 unlocks today at 11 AM ET, free for 24 hours only"
+      "text": "Next Epic mystery game unlocks Sun, Dec 27 at 11 AM ET for 24 hours"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "Red Dead Redemption 2 is 75% off at $14.99, down from $59.99, through Jan 4"
+      "text": "Red Dead Redemption 2 is 75% off at $14.99, ends Jan 4"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "Cyberpunk 2077 is 70% off at $17.99, down from $59.99, through Jan 4"
+      "text": "Cyberpunk 2077 is 70% off at $17.99, ends Jan 4"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "Resident Evil Requiem is 43% off at $39.89, down from $69.99, through Jan 4"
+      "text": "Resident Evil Requiem is 43% off at $39.89, ends Jan 4"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "Baldur's Gate 3 and ELDEN RING are each 35% off at $38.99 through Jan 4"
+      "text": "Baldur's Gate 3 and ELDEN RING are 35% off at $38.99 each, ends Jan 4"
     },
     {
       "tag": "APPLE TV",
       "tone": "stream",
-      "text": "The Odyssey (2026) is the #1 movie on Apple TV, rent or buy for $19.99"
+      "text": "The Odyssey is the #1 movie on Apple TV, rent or buy for $19.99"
     },
     {
-      "tag": "APPLE TV",
-      "tone": "stream",
-      "text": "Spider-Man: Brand New Day is the #2 movie on Apple TV, rent or buy for $9.99"
+      "tag": "PATCH",
+      "tone": "patch",
+      "text": "Apex Legends banned 366,504 high-ranking players for controller cheating"
     }
   ],
   "affiliateDisclosure": "",
@@ -47,17 +47,17 @@
   "alerts": {},
   "signals": [
     {
-      "id": "epic-b147a2be906141109b85a94b5a8d54e0",
+      "id": "epic-a8e2ea044b3940f5ac72d4a6b287f3b4",
       "category": "free",
-      "title": "DEATHLOOP",
+      "title": "UNBEATABLE",
       "source": "Epic Games Store",
       "eyebrow": "Free now · keep forever",
-      "deadline": "Ends today · 11 AM ET",
+      "deadline": "Ends tomorrow · 11 AM ET",
       "badge": "FREE NOW",
       "badgeTone": "lime",
-      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-      "imageAlt": "Key art for DEATHLOOP",
-      "why": "DEATHLOOP is free on the Epic Games Store until 11 AM ET today, and once claimed it is yours to keep. That deadline is hours away, so do not sleep on it.",
+      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+      "imageAlt": "Key art for UNBEATABLE",
+      "why": "UNBEATABLE is free on the Epic Games Store right now. Claim it before Sunday at 11 AM ET and it stays in your library for good.",
       "facts": [
         [
           "Price",
@@ -65,46 +65,46 @@
         ],
         [
           "Claim by",
-          "Sat, Dec 26 · 11 AM ET"
+          "Sun, Dec 27 · 11 AM ET"
         ],
         [
           "Where",
           "Epic Games Store · PC"
         ]
       ],
-      "link": "https://store.epicgames.com/en-US/p/deathloop",
+      "link": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
       "linkLabel": "Claim on Epic",
       "score": 94,
-      "date": "2026-12-25T16:00:00Z",
-      "expires": "2026-12-26T16:00:00Z",
-      "tags": "deathloop epic free giveaway keep forever ",
+      "date": "2026-12-26T16:00:00Z",
+      "expires": "2026-12-27T16:00:00Z",
+      "tags": "unbeatable epic free giveaway keep forever ",
       "pitch": {
-        "hook": "DEATHLOOP is free on Epic, but only until 11 AM Eastern today.",
-        "context": "Epic Games Store is giving away DEATHLOOP on PC. Claim it once and the game is yours to keep forever, no subscription required.",
-        "payoff": "The catch is timing. The giveaway ends Saturday, December 26 at 11 AM ET, and then a new mystery game takes its place.",
-        "cta": "Claim DEATHLOOP on Epic before 11 AM Eastern today.",
+        "hook": "UNBEATABLE is free on Epic right now, but not for long.",
+        "context": "Epic Games Store is giving away UNBEATABLE on PC. You claim it once and it is yours to keep forever, no subscription needed.",
+        "payoff": "The giveaway ends Sunday, December 27 at 11 AM ET. After that it goes back to normal pricing, so grab it while it costs nothing.",
+        "cta": "Head to the Epic Games Store and claim UNBEATABLE before Sunday morning.",
         "altHooks": [
-          "You have until 11 AM ET today to grab DEATHLOOP free.",
-          "Free DEATHLOOP on Epic, and the clock is almost out."
+          "Free game alert: UNBEATABLE costs nothing on Epic until Sunday.",
+          "You have until Sunday morning to grab UNBEATABLE for free."
         ],
         "altCtas": [
-          "Open Epic Games Store now and add DEATHLOOP to your library.",
-          "Head to Epic and claim it before the giveaway flips."
+          "Open Epic now and add UNBEATABLE to your library.",
+          "Claim it on Epic before 11 AM ET Sunday."
         ]
       }
     },
     {
-      "id": "epic-a8e2ea044b3940f5ac72d4a6b287f3b4",
+      "id": "epic-c44e9c5a41fd409baca8acb28887ecd8",
       "category": "free",
-      "title": "Mystery Game 11 — Holiday Sale 2026",
+      "title": "Mystery Game 12 — Holiday Sale 2026",
       "source": "Epic Games Store",
       "eyebrow": "Next up · mystery drop",
-      "deadline": "Starts today · 11 AM ET",
+      "deadline": "Starts tomorrow · 11 AM ET",
       "badge": "NEXT UP",
       "badgeTone": "amber",
       "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
       "imageAlt": "Epic Games Store mystery giveaway teaser art",
-      "why": "Epic's next holiday giveaway unlocks today at 11 AM ET and stays free for 24 hours only. The title is still a mystery, so check back the moment it flips.",
+      "why": "Epic's next holiday giveaway is still a mystery title. It unlocks Sunday at 11 AM ET and only stays up for 24 hours.",
       "facts": [
         [
           "Price",
@@ -112,7 +112,7 @@
         ],
         [
           "Unlocks",
-          "Sat, Dec 26 · 11 AM ET"
+          "Sun, Dec 27 · 11 AM ET"
         ],
         [
           "Window",
@@ -122,21 +122,21 @@
       "link": "https://store.epicgames.com/en-US/free-games",
       "linkLabel": "Open Epic free games",
       "score": 88,
-      "date": "2026-12-26T16:00:00Z",
-      "expires": "2026-12-26T16:00:00Z",
-      "tags": "mystery game 11 — holiday sale 2026 epic free giveaway next up ",
+      "date": "2026-12-27T16:00:00Z",
+      "expires": "2026-12-27T16:00:00Z",
+      "tags": "mystery game 12 — holiday sale 2026 epic free giveaway next up ",
       "pitch": {
-        "hook": "Epic's next free game is a mystery, and it unlocks today.",
-        "context": "Mystery Game 11 is part of the Epic Games Store Holiday Sale 2026. The title stays hidden until the giveaway goes live.",
-        "payoff": "It unlocks Saturday, December 26 at 11 AM ET and is free for 24 hours only. Miss the window and you miss the game.",
-        "cta": "Open Epic's free games page at 11 AM ET to see the reveal.",
+        "hook": "Epic's next free game is a mystery, and it drops tomorrow.",
+        "context": "The Epic Games Store holiday sale continues with a mystery giveaway. The title stays secret until it unlocks on Sunday, December 27 at 11 AM ET.",
+        "payoff": "The window is just 24 hours, so if you miss it, it is gone. Check back right at 11 AM ET to see what the free game is.",
+        "cta": "Open the Epic free games page Sunday at 11 AM ET.",
         "altHooks": [
-          "Another mystery game drops on Epic today at 11 AM ET.",
-          "Epic is hiding its next free game until 11 AM Eastern."
+          "Another mystery game is coming to Epic tomorrow morning.",
+          "Epic is hiding its next free game until Sunday at 11 AM ET."
         ],
         "altCtas": [
-          "Set a reminder and check Epic at 11 AM ET today.",
-          "Bookmark the Epic free games page before the drop."
+          "Set a reminder for Sunday at 11 AM ET and check Epic.",
+          "Bookmark the Epic free games page for tomorrow."
         ]
       }
     },
@@ -151,7 +151,7 @@
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "imageAlt": "Red Dead Redemption 2 Steam header art",
-      "why": "Red Dead Redemption 2 is down to $14.99 from $59.99, a 75% cut on Steam through Jan 4. That is the lowest kind of price for a huge open-world action adventure.",
+      "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends January 4, so the window is short.",
       "facts": [
         [
           "Price",
@@ -169,21 +169,21 @@
       "link": "https://store.steampowered.com/app/1174180/",
       "linkLabel": "Open on Steam",
       "score": 97,
-      "date": "2026-12-26T12:36:46Z",
+      "date": "2026-12-26T18:30:08Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "red dead redemption 2 steam deal discount action adventure arthur morgan and the van der linde gang are outlaws on the run. with federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
       "pitch": {
         "hook": "Red Dead Redemption 2 is 75% off on Steam right now.",
-        "context": "Arthur Morgan and the Van der Linde Gang are outlaws on the run, robbing and fighting across the rugged heartland to survive.",
-        "payoff": "The price is $14.99, down from $59.99, and the deal ends Jan 4. That is a lot of game for under fifteen dollars.",
-        "cta": "Open Steam and grab Red Dead Redemption 2 before Jan 4.",
+        "context": "Rockstar's outlaw epic follows Arthur Morgan and the Van der Linde Gang as they rob, steal, and fight across the heartland to survive.",
+        "payoff": "It is $14.99, down from $59.99, and the deal ends January 4. That is the lowest this price cut gets, so do not sleep on it.",
+        "cta": "Open Steam and grab Red Dead Redemption 2 before January 4.",
         "altHooks": [
-          "Seventy-five percent off Red Dead Redemption 2, but not for long.",
-          "Fifteen dollars for Red Dead Redemption 2 on Steam through Jan 4."
+          "You can get Red Dead Redemption 2 for $14.99 on Steam.",
+          "Steam has Red Dead Redemption 2 at 75% off until January 4."
         ],
         "altCtas": [
-          "Check the Steam listing and add it to your cart.",
-          "Head to Steam before the Jan 4 deadline."
+          "Add it to your cart on Steam before the sale ends.",
+          "Check the Steam listing and buy it for $14.99."
         ]
       }
     },
@@ -198,7 +198,7 @@
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "imageAlt": "Cyberpunk 2077 Steam header art",
-      "why": "Cyberpunk 2077 is $17.99 on Steam, down from $59.99, a 70% discount through Jan 4. A big open-world RPG at that price is an easy pickup.",
+      "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The sale runs through January 4.",
       "facts": [
         [
           "Price",
@@ -216,21 +216,21 @@
       "link": "https://store.steampowered.com/app/1091500/",
       "linkLabel": "Open on Steam",
       "score": 97,
-      "date": "2026-12-26T12:36:46Z",
+      "date": "2026-12-26T18:30:08Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "cyberpunk 2077 steam deal discount rpg cyberpunk 2077 is an open-world, action-adventure rpg set in the dark future of night city — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
       "pitch": {
-        "hook": "Cyberpunk 2077 is 70% off on Steam until Jan 4.",
-        "context": "It is an open-world action-adventure RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
-        "payoff": "The price is $17.99, down from $59.99. The discount runs through Jan 4, so there is still time to decide.",
-        "cta": "Open Steam and pick up Cyberpunk 2077 before Jan 4.",
+        "hook": "Cyberpunk 2077 is 70% off on Steam, down to $17.99.",
+        "context": "It is an open-world, action-adventure RPG set in Night City, a megalopolis obsessed with power, glamor, and ceaseless body modification.",
+        "payoff": "The price drops from $59.99 to $17.99 and the sale ends January 4. That is a big discount on a full RPG, so it is worth a look.",
+        "cta": "Open Steam and pick up Cyberpunk 2077 before January 4.",
         "altHooks": [
-          "Night City for seventeen dollars, seventy percent off on Steam.",
-          "Cyberpunk 2077 is cheaper than ever on Steam through Jan 4."
+          "Night City is on sale: Cyberpunk 2077 is $17.99 on Steam.",
+          "Steam has Cyberpunk 2077 at 70% off until January 4."
         ],
         "altCtas": [
-          "Check the Steam page and add it to your library.",
-          "Grab the discount on Steam before the sale ends."
+          "Check the Steam page and buy it at $17.99.",
+          "Grab the deal on Steam before the January 4 cutoff."
         ]
       }
     },
@@ -245,7 +245,7 @@
       "badgeTone": "amber",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
       "imageAlt": "Resident Evil Requiem Steam header art",
-      "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99, through Jan 4. If you were waiting on the price, this is the window.",
+      "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The discount ends January 4.",
       "facts": [
         [
           "Price",
@@ -263,21 +263,21 @@
       "link": "https://store.steampowered.com/app/3764200/",
       "linkLabel": "Open on Steam",
       "score": 91,
-      "date": "2026-12-26T12:36:46Z",
+      "date": "2026-12-26T18:30:08Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "resident evil requiem steam deal discount action adventure requiem for the dead. nightmare for the living. prepare to escape death in a heart-stopping experience that will chill you to your core.",
       "pitch": {
         "hook": "Resident Evil Requiem is 43% off on Steam right now.",
-        "context": "Requiem for the dead, nightmare for the living. It is an action adventure built to escape death and chill you to your core.",
-        "payoff": "The price is $39.89, down from $69.99, and the deal ends Jan 4. That is a solid cut on a recent release.",
-        "cta": "Open Steam and check Resident Evil Requiem before Jan 4.",
+        "context": "It is an action and adventure horror game. The tagline says it all: requiem for the dead, nightmare for the living.",
+        "payoff": "The price is $39.89, down from $69.99, and the sale ends January 4. That is a solid cut on a recent release, so check it before it goes.",
+        "cta": "Open Steam and grab Resident Evil Requiem before January 4.",
         "altHooks": [
-          "Resident Evil Requiem drops to $39.89 on Steam through Jan 4.",
-          "Forty-three percent off Resident Evil Requiem, but the clock is running."
+          "Resident Evil Requiem drops to $39.89 on Steam.",
+          "Steam has Resident Evil Requiem at 43% off until January 4."
         ],
         "altCtas": [
-          "Head to Steam and grab it before the sale ends.",
-          "Check the Steam listing and add it to your cart."
+          "Check the Steam listing and buy it at $39.89.",
+          "Add Resident Evil Requiem to your library before the sale ends."
         ]
       }
     },
@@ -292,7 +292,7 @@
       "badgeTone": "amber",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
       "imageAlt": "Baldur's Gate 3 Steam header art",
-      "why": "Baldur's Gate 3 is $38.99 on Steam, down from $59.99, a 35% cut through Jan 4. A story-rich party RPG at that price is worth a look.",
+      "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends January 4.",
       "facts": [
         [
           "Price",
@@ -310,21 +310,21 @@
       "link": "https://store.steampowered.com/app/1086940/",
       "linkLabel": "Open on Steam",
       "score": 88,
-      "date": "2026-12-26T12:36:46Z",
+      "date": "2026-12-26T18:30:08Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "baldur's gate 3 steam deal discount adventure rpg strategy baldur’s gate 3 is a story-rich, party-based rpg set in the universe of dungeons & dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
       "pitch": {
-        "hook": "Baldur's Gate 3 is 35% off on Steam until Jan 4.",
-        "context": "It is a story-rich, party-based RPG set in the Dungeons and Dragons universe, where your choices shape a tale of fellowship and betrayal.",
-        "payoff": "The price is $38.99, down from $59.99. The discount runs through Jan 4, so there is time to plan a party.",
-        "cta": "Open Steam and add Baldur's Gate 3 before Jan 4.",
+        "hook": "Baldur's Gate 3 is 35% off on Steam right now.",
+        "context": "It is a story-rich, party-based RPG set in the Dungeons and Dragons universe, where your choices shape fellowship, betrayal, and survival.",
+        "payoff": "It is $38.99, down from $59.99, and the sale ends January 4. If you have been waiting on this RPG, this is a good moment to jump in.",
+        "cta": "Open Steam and get Baldur's Gate 3 before January 4.",
         "altHooks": [
-          "Baldur's Gate 3 drops to $38.99 on Steam through Jan 4.",
-          "Thirty-five percent off Baldur's Gate 3, one of the big RPGs."
+          "Baldur's Gate 3 is $38.99 on Steam until January 4.",
+          "Steam has Baldur's Gate 3 at 35% off for a limited time."
         ],
         "altCtas": [
-          "Check the Steam page and grab the discount now.",
-          "Head to Steam before the Jan 4 deadline."
+          "Check the Steam page and buy it at $38.99.",
+          "Grab Baldur's Gate 3 on Steam before the sale ends."
         ]
       }
     },
@@ -339,7 +339,7 @@
       "badgeTone": "amber",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "imageAlt": "ELDEN RING Steam header art",
-      "why": "ELDEN RING is $38.99 on Steam, down from $59.99, a 35% discount through Jan 4. The fantasy action RPG is a big pickup at that price.",
+      "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The discount ends January 4.",
       "facts": [
         [
           "Price",
@@ -357,21 +357,21 @@
       "link": "https://store.steampowered.com/app/1245620/",
       "linkLabel": "Open on Steam",
       "score": 88,
-      "date": "2026-12-26T12:36:46Z",
+      "date": "2026-12-26T18:30:08Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "elden ring steam deal discount action rpg the critically acclaimed fantasy action rpg. rise, tarnished, and be guided by grace to brandish the power of the elden ring and become an elden lord in the lands between.",
       "pitch": {
-        "hook": "ELDEN RING is 35% off on Steam until Jan 4.",
-        "context": "It is the critically acclaimed fantasy action RPG. Rise, Tarnished, and be guided by grace to become an Elden Lord in the Lands Between.",
-        "payoff": "The price is $38.99, down from $59.99, and the deal ends Jan 4. That is a strong cut on a massive RPG.",
-        "cta": "Open Steam and grab ELDEN RING before Jan 4.",
+        "hook": "ELDEN RING is 35% off on Steam right now.",
+        "context": "It is the acclaimed fantasy action RPG where you rise as Tarnished, guided by grace, to become Elden Lord in the Lands Between.",
+        "payoff": "The price is $38.99, down from $59.99, and the sale ends January 4. That is a good entry point if you have not played it yet.",
+        "cta": "Open Steam and grab ELDEN RING before January 4.",
         "altHooks": [
-          "ELDEN RING drops to $38.99 on Steam through Jan 4.",
-          "Thirty-five percent off ELDEN RING, but only until Jan 4."
+          "ELDEN RING drops to $38.99 on Steam until January 4.",
+          "Steam has ELDEN RING at 35% off for a limited time."
         ],
         "altCtas": [
-          "Check the Steam listing and add it to your cart.",
-          "Head to Steam and claim the discount before it ends."
+          "Check the Steam listing and buy it at $38.99.",
+          "Add ELDEN RING to your library before the sale ends."
         ]
       }
     },
@@ -386,7 +386,7 @@
       "badgeTone": "amber",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
       "imageAlt": "ACE COMBAT 8: WINGS OF THEVE Steam header art",
-      "why": "ACE COMBAT 8: WINGS OF THEVE is $48.99 on Steam, down from $69.99, a 30% cut through Jan 4. A rare discount on a new aerial combat release.",
+      "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam at $48.99, down from $69.99. The sale ends January 4.",
       "facts": [
         [
           "Price",
@@ -404,21 +404,21 @@
       "link": "https://store.steampowered.com/app/2288340/",
       "linkLabel": "Open on Steam",
       "score": 86,
-      "date": "2026-12-26T12:36:46Z",
+      "date": "2026-12-26T18:30:08Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "ace combat 8: wings of theve steam deal discount action soar through the skies and rise above every challenge to earn your place among the elite. engage in intense aerial combat to dominate the battlefield with powerful weapons. experience a breathtaking campaign filled with high-stakes missions, hard choices, and…",
       "pitch": {
         "hook": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam.",
-        "context": "Soar through the skies and rise above every challenge. Engage in intense aerial combat with powerful weapons across a high-stakes campaign.",
-        "payoff": "The price is $48.99, down from $69.99, and the deal ends Jan 4. That is a solid cut on a recent release.",
-        "cta": "Open Steam and check ACE COMBAT 8 before Jan 4.",
+        "context": "It is an action flight combat game. You soar through the skies, engage in intense aerial combat, and take on high-stakes missions.",
+        "payoff": "The price is $48.99, down from $69.99, and the sale ends January 4. That is a decent cut on a new entry, so check it soon.",
+        "cta": "Open Steam and grab ACE COMBAT 8 before January 4.",
         "altHooks": [
-          "ACE COMBAT 8 drops to $48.99 on Steam through Jan 4.",
-          "Thirty percent off ACE COMBAT 8: WINGS OF THEVE on Steam."
+          "ACE COMBAT 8 is $48.99 on Steam until January 4.",
+          "Steam has ACE COMBAT 8: WINGS OF THEVE at 30% off."
         ],
         "altCtas": [
-          "Head to Steam and add it to your cart.",
-          "Check the Steam page before the Jan 4 deadline."
+          "Check the Steam page and buy it at $48.99.",
+          "Add ACE COMBAT 8 to your library before the sale ends."
         ]
       }
     },
@@ -434,7 +434,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626531.jpg",
       "imageLayout": "poster",
       "imageAlt": "Here Come the Irish poster",
-      "why": "Here Come the Irish S3E3 streams Monday, Dec 28 on Peacock. The series follows Notre Dame Fighting Irish football with behind-the-scenes footage and interviews.",
+      "why": "Here Come the Irish season 3, episode 3 streams Monday, December 28 on Peacock. It goes behind the scenes with Notre Dame football.",
       "facts": [
         [
           "Date",
@@ -456,17 +456,17 @@
       "expires": null,
       "tags": "here come the irish peacock streaming upcoming new episode sports here come the irish documents life on and off the field of the legendary university of notre dame fighting irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
       "pitch": {
-        "hook": "Here Come the Irish returns with S3E3 on Peacock Monday.",
-        "context": "The series documents life on and off the field for the Notre Dame Fighting Irish football team, with exclusive behind-the-scenes footage and interviews.",
-        "payoff": "Episode three streams Monday, December 28 on Peacock. If you follow the program, this is the next chapter to catch.",
-        "cta": "Open Peacock on Dec 28 and stream the new episode.",
+        "hook": "Here Come the Irish returns with a new episode on Peacock.",
+        "context": "The series documents life on and off the field for the Notre Dame Fighting Irish football team, with behind-the-scenes footage and interviews.",
+        "payoff": "Season 3, episode 3 streams Monday, December 28 on Peacock. If you follow college football, this is the next episode to queue up.",
+        "cta": "Open Peacock on Monday, December 28 to watch the new episode.",
         "altHooks": [
-          "Notre Dame football gets another episode on Peacock Dec 28.",
-          "S3E3 of Here Come the Irish lands Monday on Peacock."
+          "Notre Dame football gets another Peacock episode on December 28.",
+          "Season 3, episode 3 of Here Come the Irish drops Monday."
         ],
         "altCtas": [
-          "Check the show page and set a reminder for Dec 28.",
-          "Head to Peacock Monday for the new episode."
+          "Check the Peacock listing and set a reminder for Monday.",
+          "Queue up Here Come the Irish on Peacock for December 28."
         ]
       }
     },
@@ -482,7 +482,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
       "imageLayout": "poster",
       "imageAlt": "Only Murders in the Building poster",
-      "why": "Only Murders in the Building S6E6 streams Tuesday, Dec 29 on Hulu. Three New Yorkers keep their amateur sleuthing to murders in their own building.",
+      "why": "Only Murders in the Building season 6, episode 6 streams Tuesday, December 29 on Hulu. The amateur sleuths are back on the case.",
       "facts": [
         [
           "Date",
@@ -504,17 +504,17 @@
       "expires": null,
       "tags": "only murders in the building hulu streaming upcoming new episode comedy crime mystery only murders in the building follows three new yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
       "pitch": {
-        "hook": "Only Murders in the Building returns with S6E6 on Hulu.",
-        "context": "The show follows three New Yorkers with a mutual interest in solving true crime, limiting their amateur sleuthing to murders in their building.",
-        "payoff": "Episode six streams Tuesday, December 29 on Hulu. If you are following the mystery, this is the next piece.",
-        "cta": "Open Hulu on Dec 29 and stream the new episode.",
+        "hook": "Only Murders in the Building has a new episode on Hulu.",
+        "context": "The show follows three New Yorkers with a mutual interest in true crime, who limit their amateur sleuthing to murders in their own building.",
+        "payoff": "Season 6, episode 6 streams Tuesday, December 29 on Hulu. If you are caught up, this is the next episode to watch this week.",
+        "cta": "Open Hulu on Tuesday, December 29 to stream the new episode.",
         "altHooks": [
-          "S6E6 of Only Murders in the Building lands Tuesday on Hulu.",
-          "The amateur sleuths are back on Hulu Dec 29."
+          "Season 6, episode 6 of Only Murders in the Building drops Tuesday.",
+          "Hulu has a new Only Murders in the Building episode on December 29."
         ],
         "altCtas": [
-          "Check the show page and set a reminder for Dec 29.",
-          "Head to Hulu Tuesday for the new episode."
+          "Check the Hulu listing and set a reminder for Tuesday.",
+          "Queue up the new episode on Hulu for December 29."
         ]
       }
     },
@@ -530,7 +530,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
       "imageLayout": "poster",
       "imageAlt": "The Boulet Brothers' Dragula poster",
-      "why": "The Boulet Brothers' Dragula S7E10 streams Tuesday, Dec 29 on Shudder. The competition pushes drag performers through themes like Zombie and challenges like being buried alive.",
+      "why": "The Boulet Brothers' Dragula season 7, episode 10 streams Tuesday, December 29 on Shudder. The drag competition keeps pushing the envelope.",
       "facts": [
         [
           "Date",
@@ -552,17 +552,17 @@
       "expires": null,
       "tags": "the boulet brothers' dragula shudder streaming upcoming new episode  the boulet brothers host a competition of drag performers who don't just push the envelope - they chew it up and spit it out. with themes like zombie and challenges like being buried alive, this ain't your momma's drag competition.",
       "pitch": {
-        "hook": "The Boulet Brothers' Dragula brings S7E10 to Shudder Tuesday.",
-        "context": "The Boulet Brothers host a drag competition that chews up the envelope, with themes like Zombie and challenges like being buried alive.",
-        "payoff": "Episode ten streams Tuesday, December 29 on Shudder. If you follow the competition, this is the next round to catch.",
-        "cta": "Open Shudder on Dec 29 and stream the new episode.",
+        "hook": "The Boulet Brothers' Dragula has a new episode on Shudder.",
+        "context": "The Boulet Brothers host a drag competition that pushes the envelope with themes like Zombie and challenges like being buried alive.",
+        "payoff": "Season 7, episode 10 streams Tuesday, December 29 on Shudder. If you are following the season, this is the next episode to watch.",
+        "cta": "Open Shudder on Tuesday, December 29 to stream the new episode.",
         "altHooks": [
-          "Dragula S7E10 lands on Shudder this Tuesday.",
-          "The Boulet Brothers are back on Shudder Dec 29."
+          "Dragula season 7, episode 10 arrives on Shudder this Tuesday.",
+          "Shudder has a new Dragula episode on December 29."
         ],
         "altCtas": [
-          "Check the show page and set a reminder for Dec 29.",
-          "Head to Shudder Tuesday for the new episode."
+          "Check the Shudder listing and set a reminder for Tuesday.",
+          "Queue up the new Dragula episode on Shudder for December 29."
         ]
       }
     },
@@ -578,7 +578,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/649/1624100.jpg",
       "imageLayout": "poster",
       "imageAlt": "El laberinto de las mariposas poster",
-      "why": "El laberinto de las mariposas S1E8 streams Thursday, Dec 31 on AMC+. It is a romance thriller, and this is the next episode to catch.",
+      "why": "El laberinto de las mariposas season 1, episode 8 streams Thursday, December 31 on AMC+. It is a romance thriller.",
       "facts": [
         [
           "Date",
@@ -600,17 +600,17 @@
       "expires": null,
       "tags": "el laberinto de las mariposas amc+ streaming upcoming new episode romance thriller ",
       "pitch": {
-        "hook": "El laberinto de las mariposas brings S1E8 to AMC+ Thursday.",
-        "context": "The series is a romance thriller streaming on AMC+. Episode eight is the next installment in the first season.",
-        "payoff": "It streams Thursday, December 31 on AMC+. If you are following the season, this is the next episode to catch.",
-        "cta": "Open AMC+ on Dec 31 and stream the new episode.",
+        "hook": "El laberinto de las mariposas has a new episode on AMC+.",
+        "context": "It is a romance thriller series. Season 1, episode 8 is the next episode coming to AMC+ this week.",
+        "payoff": "It streams Thursday, December 31 on AMC+. If you have been following the season, this is the episode to catch before the new year.",
+        "cta": "Open AMC+ on Thursday, December 31 to stream the new episode.",
         "altHooks": [
-          "S1E8 of El laberinto de las mariposas lands on AMC+ Dec 31.",
-          "A romance thriller gets a new episode on AMC+ Thursday."
+          "El laberinto de las mariposas returns to AMC+ on December 31.",
+          "AMC+ has a new El laberinto de las mariposas episode Thursday."
         ],
         "altCtas": [
-          "Check the show page and set a reminder for Dec 31.",
-          "Head to AMC+ Thursday for the new episode."
+          "Check the AMC+ listing and set a reminder for Thursday.",
+          "Queue up the new episode on AMC+ for December 31."
         ]
       }
     },
@@ -626,7 +626,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/600x900bb.jpg",
       "imageLayout": "poster",
       "imageAlt": "The Odyssey (2026) movie poster",
-      "why": "The Odyssey (2026) is the #1 movie on Apple TV, rent or buy for $19.99. Christopher Nolan directs Homer's saga as a mythic action epic with a big cast.",
+      "why": "The Odyssey is the number one movie on Apple TV. You can rent or buy it digitally for $19.99.",
       "facts": [
         [
           "Chart",
@@ -649,16 +649,16 @@
       "tags": "the odyssey (2026) apple tv movie streaming trending top chart christopher nolan brings homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic shot around the globe. an…",
       "pitch": {
         "hook": "The Odyssey is the number one movie on Apple TV right now.",
-        "context": "Christopher Nolan brings Homer's foundational saga of heroes, gods, and monsters to the screen as a mythic action epic shot around the globe.",
-        "payoff": "It is number one on Apple TV's top movies chart, and you can rent or buy it for $19.99. A big cast leads the film.",
+        "context": "Christopher Nolan brings Homer's saga of heroes, gods, and monsters to the screen as a mythic action epic shot around the globe, led by Matt Damon.",
+        "payoff": "It is $19.99 to rent or buy digitally on Apple TV. If you missed it in theaters, this is the way to watch it at home.",
         "cta": "Open Apple TV and rent or buy The Odyssey for $19.99.",
         "altHooks": [
-          "Christopher Nolan's The Odyssey tops Apple TV's movie chart.",
-          "The number one movie on Apple TV costs $19.99 to rent or buy."
+          "Christopher Nolan's The Odyssey is topping the Apple TV chart.",
+          "The Odyssey is the #1 movie on Apple TV at $19.99."
         ],
         "altCtas": [
-          "Check the Apple TV listing and watch it tonight.",
-          "Head to Apple TV to rent or buy the film."
+          "Check the Apple TV listing and rent it for $19.99.",
+          "Add The Odyssey to your Apple TV library tonight."
         ]
       }
     },
@@ -674,7 +674,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/1d/28/d7/1d28d78b-a9e3-b0de-fb36-de221d09e2c6/DP_10459864_SPIDER-MANBRANDNEWDAY_2000x3000_PreorderKeyArt_English.png/600x900bb.jpg",
       "imageLayout": "poster",
       "imageAlt": "Spider-Man: Brand New Day movie poster",
-      "why": "Spider-Man: Brand New Day is the #2 movie on Apple TV, rent or buy for $9.99. Peter Parker fights crime in a world that does not remember him.",
+      "why": "Spider-Man: Brand New Day is the number two movie on Apple TV. You can rent or buy it digitally for $9.99.",
       "facts": [
         [
           "Chart",
@@ -697,63 +697,16 @@
       "tags": "spider-man: brand new day apple tv movie streaming trending top chart it's a brand new day for peter parker. fighting crime full-time as spider-man in a world that doesn't remember him—and the pressure of seeing his old…",
       "pitch": {
         "hook": "Spider-Man: Brand New Day is the number two movie on Apple TV.",
-        "context": "Peter Parker fights crime full-time as Spider-Man in a world that does not remember him, and his old friends are moving on without him.",
-        "payoff": "It is number two on Apple TV's top movies chart, and you can rent or buy it for $9.99. A new threat is waiting.",
-        "cta": "Open Apple TV and rent or buy Spider-Man for $9.99.",
+        "context": "Peter Parker fights crime full-time in a world that does not remember him, while old friends move on and a new threat emerges.",
+        "payoff": "It is $9.99 to rent or buy digitally on Apple TV. That is a low price for a recent superhero movie, so it is worth a look.",
+        "cta": "Open Apple TV and rent or buy Spider-Man: Brand New Day for $9.99.",
         "altHooks": [
-          "Spider-Man: Brand New Day is number two on Apple TV.",
-          "A new day for Peter Parker, now on Apple TV for $9.99."
+          "Spider-Man: Brand New Day is #2 on Apple TV at $9.99.",
+          "You can rent Spider-Man: Brand New Day on Apple TV for $9.99."
         ],
         "altCtas": [
-          "Check the Apple TV listing and watch it tonight.",
-          "Head to Apple TV to rent or buy the film."
-        ]
-      }
-    },
-    {
-      "id": "patch-news-b315730405f7",
-      "category": "patches",
-      "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-      "source": "PC Gamer",
-      "eyebrow": "DLC & announcements",
-      "deadline": "Dlc · Dec 23",
-      "badge": "DLC",
-      "badgeTone": "amber",
-      "image": "https://cdn.mos.cms.futurecdn.net/XhzM96SBnwvZNqobaFNQVY-1920-80.jpg",
-      "imageAlt": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next y announcement art",
-      "why": "Team Cherry announced a new Hollow Knight: Silksong expansion called Steelslayer, coming next year and free for all players. PC Gamer reported it Dec 23.",
-      "facts": [
-        [
-          "Released",
-          "Dec 23, 2026"
-        ],
-        [
-          "Source",
-          "PC Gamer"
-        ],
-        [
-          "Focus",
-          "Team Cherry delivers for the holidays: A…"
-        ]
-      ],
-      "link": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-      "linkLabel": "Read announcement",
-      "score": 92,
-      "date": "2026-12-23T18:29:09Z",
-      "expires": null,
-      "tags": "team cherry delivers for the holidays: a new silksong expansion is coming next year steelslayer, like sea of sorrow before it, will be free for all players. pc gamer dlc dlc expansion announcement release news",
-      "pitch": {
-        "hook": "Silksong is getting another free expansion next year.",
-        "context": "Team Cherry announced Steelslayer, a new expansion for Hollow Knight: Silksong coming next year. PC Gamer reported the news on December 23.",
-        "payoff": "Like Sea of Sorrow before it, Steelslayer will be free for all players. That means no extra purchase when it arrives next year.",
-        "cta": "Read the PC Gamer announcement for the full details.",
-        "altHooks": [
-          "Team Cherry confirms a new Silksong expansion called Steelslayer.",
-          "A second free Silksong expansion is coming next year."
-        ],
-        "altCtas": [
-          "Open the announcement and check what is coming.",
-          "Head to PC Gamer to read the report."
+          "Check the Apple TV listing and rent it for $9.99.",
+          "Add Spider-Man: Brand New Day to your Apple TV library."
         ]
       }
     },
@@ -768,7 +721,7 @@
       "badgeTone": "amber",
       "image": "https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Steelslayer.png?width=690&quality=85&format=jpg&auto=webp",
       "imageAlt": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next yea announcement art",
-      "why": "Eurogamer reports Silksong's second free expansion, Steelslayer, arrives next year with new lethal boss fights and new tools. It follows the Sea of Sorrow DLC.",
+      "why": "Team Cherry announced Steelslayer, a second free expansion for Hollow Knight: Silksong, coming next year. It follows the Sea of Sorrow DLC.",
       "facts": [
         [
           "Released",
@@ -790,17 +743,17 @@
       "expires": null,
       "tags": "hollow knight: silksong's second free expansion, steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more team cherry has announced a second expansion coming to hollow knight: silksong next year, just weeks after dropping the awesome and unsurprisingly beefy sea of sorrow dlc. it's called steelslayer, and eurogamer dlc dlc expansion announcement release news",
       "pitch": {
-        "hook": "Silksong's second free expansion is called Steelslayer.",
-        "context": "Eurogamer reports Team Cherry announced it next year, weeks after dropping the beefy Sea of Sorrow DLC. It brings new lethal boss fights and new tools.",
-        "payoff": "Steelslayer will be totally free for all players. That means the next Silksong content lands without an extra purchase.",
-        "cta": "Read the Eurogamer report for the full details.",
+        "hook": "Hollow Knight: Silksong is getting a second free expansion.",
+        "context": "Team Cherry announced Steelslayer, coming next year, just weeks after releasing the Sea of Sorrow DLC. It will be free for all players.",
+        "payoff": "The expansion is coming next year and costs nothing. The announcement mentions new lethal boss fights and new tools, so there is more to come.",
+        "cta": "Read the Eurogamer announcement for the Steelslayer details.",
         "altHooks": [
-          "Steelslayer brings new lethal boss fights to Silksong next year.",
-          "Eurogamer has details on Silksong's second free expansion."
+          "Silksong's next free expansion is called Steelslayer.",
+          "Team Cherry has another free Silksong expansion coming next year."
         ],
         "altCtas": [
-          "Open the report and check what is coming.",
-          "Head to Eurogamer to read the announcement."
+          "Check the Eurogamer post for what Steelslayer adds.",
+          "Open the announcement to see the Steelslayer details."
         ]
       }
     },
@@ -815,7 +768,7 @@
       "badgeTone": "amber",
       "image": "https://assets-prd.ignimgs.com/2026/12/23/echoes-of-spencer-dlc-canine-poster-1798057906706.jpg",
       "imageAlt": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s  announcement art",
-      "why": "IGN reports you probably will not play as Chris Redfield in Resident Evil Requiem's Echoes of Spencer DLC. Capcom chose a new character in Canine instead.",
+      "why": "Capcom explained why Resident Evil Requiem's Echoes of Spencer DLC introduces a new character instead of Chris or Leon. Do not expect to play as Chris Redfield.",
       "facts": [
         [
           "Released",
@@ -837,17 +790,17 @@
       "expires": null,
       "tags": "no, you probably won’t get to play as chris redfield in resident evil requiem’s echoes of spencer dlc speaking with karim chaoui, senior brand marketing manager at capcom, producer masato kumazawa explained why the team chose to introduce a new character in canine as opposed to sticking with a tried-a ign dlc dlc expansion announcement release news",
       "pitch": {
-        "hook": "Do not expect Chris Redfield in Resident Evil Requiem's new DLC.",
-        "context": "IGN reports Capcom's Echoes of Spencer DLC introduces a new character in Canine. Producer Masato Kumazawa explained why they did not use a fan favorite.",
-        "payoff": "The team chose a new character over Chris or Leon. That is the plan for Echoes of Spencer, per the IGN report.",
-        "cta": "Read the IGN report for the full explanation.",
+        "hook": "You probably will not play as Chris Redfield in Resident Evil Requiem's DLC.",
+        "context": "Capcom's Masato Kumazawa explained why the Echoes of Spencer DLC introduces a new character instead of a fan favorite like Chris or Leon.",
+        "payoff": "The DLC is called Echoes of Spencer, and the answer is a new character. If you were hoping for Chris Redfield, temper that expectation.",
+        "cta": "Read the IGN interview for the full explanation from Capcom.",
         "altHooks": [
-          "Capcom explains why Chris Redfield is not in the new DLC.",
-          "A new character leads Echoes of Spencer, not Chris or Leon."
+          "Resident Evil Requiem's Echoes of Spencer DLC has a new character.",
+          "Capcom explains why Chris Redfield is not in the new DLC."
         ],
         "altCtas": [
-          "Open the IGN report and read the producer's reasoning.",
-          "Head to IGN for the full story."
+          "Open the IGN piece to hear Capcom's reasoning.",
+          "Check the IGN interview for the Echoes of Spencer details."
         ]
       }
     },
@@ -862,7 +815,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
       "imageAlt": "Apex Legends Steam header art",
-      "why": "Apex Legends expanded anti-cheat enforcement across all platforms, targeting unauthorized controller hardware and software. The Dec 16 wave hit 366,504 high-ranking players on Xbox and PlayStation.",
+      "why": "Apex Legends expanded anti-cheat enforcement, targeting unauthorized controller hardware and software. A recent wave hit 366,504 high-ranking players on Xbox and PlayStation.",
       "facts": [
         [
           "Released",
@@ -884,17 +837,17 @@
       "expires": null,
       "tags": "apex legends patch notes update update anti-cheat enforcement update - 12/16/2026 we are continuing to expand our anti-cheat efforts across all platforms, with a particular focus on addressing unauthorized controller hardware and software that provide unfair gam",
       "pitch": {
-        "hook": "Apex Legends banned 366,504 high-ranking players in one wave.",
-        "context": "The Dec 16 anti-cheat update targets unauthorized controller hardware and software that give an unfair advantage. New detection tools strengthened enforcement across all platforms.",
-        "payoff": "The recent wave hit 366,504 high-ranking players across Xbox and PlayStation. If you play ranked, that is a notable cleanup.",
-        "cta": "Read the full patch notes for the enforcement details.",
+        "hook": "Apex Legends just banned 366,504 high-ranking players for controller cheating.",
+        "context": "The anti-cheat update targets unauthorized controller hardware and software that give unfair gameplay advantages, across all platforms.",
+        "payoff": "The recent enforcement wave hit 366,504 high-ranking players on Xbox and PlayStation. New detection tools are now strengthening enforcement actions against controller cheating.",
+        "cta": "Read the full patch notes on Steam for the enforcement details.",
         "altHooks": [
-          "Apex Legends is cracking down on controller cheating.",
-          "New detection tools hit 366,504 Apex accounts on consoles."
+          "Apex Legends is cracking down on controller cheating hardware.",
+          "366,504 high-ranking Apex players were hit in a new ban wave."
         ],
         "altCtas": [
-          "Open the patch notes and check the full update.",
-          "Head to Steam News for the enforcement breakdown."
+          "Open the Steam patch notes to see the anti-cheat update.",
+          "Check the full patch notes for the enforcement wave details."
         ]
       }
     },
@@ -909,7 +862,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
       "imageAlt": "Counter-Strike 2 Steam header art",
-      "why": "Counter-Strike 2 patched Dec 16 with Cache and Mirage fixes, Inferno visibility tweaks, and Major Shop autograph stickers on sale. New service medals start Jan 1, 2027.",
+      "why": "Counter-Strike 2 patched map gaps on Cache, Mirage, and Inferno, added Major Shop stickers, and added service medals starting January 1, 2027.",
       "facts": [
         [
           "Released",
@@ -931,17 +884,64 @@
       "expires": null,
       "tags": "counter-strike 2 patch notes update update counter-strike 2 update \\champions autograph stickers are now available for purchase in the major shop, congratulations to furia!all stickers in the major shop are now on sale.\\cachefixed a pixel gap on a",
       "pitch": {
-        "hook": "Counter-Strike 2 patched Cache, Mirage, and Inferno this week.",
-        "context": "The Dec 16 update fixes pixel gaps on Cache and Mirage, adjusts Inferno visibility, and adds grenade clips under a manhole cover.",
-        "payoff": "Major Shop autograph stickers are on sale, and new service medals start January 1, 2027. If you play those maps, the fixes matter.",
-        "cta": "Read the full patch notes for the map changes.",
+        "hook": "Counter-Strike 2 just patched maps and added new service medals.",
+        "context": "The update fixes pixel gaps on Cache, Mirage, and Inferno, adds grenade clips, and brings Champions Autograph Stickers to the Major Shop.",
+        "payoff": "All Major Shop stickers are on sale now, and the next collection of service medals becomes available starting January 1, 2027. Stability fixes are included too.",
+        "cta": "Read the full patch notes on Steam for the CS2 update.",
         "altHooks": [
-          "Cache and Mirage get pixel fixes in the new CS2 update.",
-          "CS2 Major Shop stickers are on sale after the Dec 16 patch."
+          "CS2 patched Cache, Mirage, and Inferno in a new update.",
+          "Counter-Strike 2 has new Major Shop stickers and service medals."
         ],
         "altCtas": [
-          "Open the patch notes and check the full list.",
-          "Head to Steam News for the update details."
+          "Open the Steam patch notes to see every CS2 fix.",
+          "Check the full patch notes for the sticker sale and medal dates."
+        ]
+      }
+    },
+    {
+      "id": "patch-news-3a9a5773fc52",
+      "category": "patches",
+      "title": "Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu",
+      "source": "Eurogamer",
+      "eyebrow": "DLC & announcements",
+      "deadline": "Dlc · Dec 17",
+      "badge": "DLC",
+      "badgeTone": "amber",
+      "image": "https://assetsio.gnwcdn.com/vampire-survivors-final-update-trailer-grab-2.jpeg?width=690&quality=85&format=jpg&auto=webp",
+      "imageAlt": "Vampire Survivors announces Final Update that's not actually its final update be announcement art",
+      "why": "Vampire Survivors announced a Final Update expansion, but it is not actually the last content. The roguelite auto-shooter keeps getting new stuff.",
+      "facts": [
+        [
+          "Released",
+          "Dec 17, 2026"
+        ],
+        [
+          "Source",
+          "Eurogamer"
+        ],
+        [
+          "Focus",
+          "Vampire Survivors announces Final Update…"
+        ]
+      ],
+      "link": "https://www.eurogamer.net/vampire-survivors-final-update-expansion-details",
+      "linkLabel": "Read announcement",
+      "score": 90,
+      "date": "2026-12-17T09:48:30Z",
+      "expires": null,
+      "tags": "vampire survivors announces final update that's not actually its final update because it's going to keep getting new stuff throughout 2027 vampire survivors is embarking on the path to end its years of support, starting with one final expansion called final update. this is actually not the last piece of content in development for the rog eurogamer dlc dlc expansion announcement release news",
+      "pitch": {
+        "hook": "Vampire Survivors announced a Final Update that is not final.",
+        "context": "The roguelite auto-shooter is starting to wind down years of support with an expansion called Final Update, which has an absurd amount of stuff.",
+        "payoff": "Despite the name, this is not the last piece of content in development. More is coming, so do not treat this as the end of the road.",
+        "cta": "Read the Eurogamer announcement for the Final Update details.",
+        "altHooks": [
+          "Vampire Survivors' Final Update is not actually the final update.",
+          "Vampire Survivors has one more expansion, and more after that."
+        ],
+        "altCtas": [
+          "Check the Eurogamer post to see what the expansion adds.",
+          "Open the announcement for the full Final Update breakdown."
         ]
       }
     },
@@ -956,7 +956,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
       "imageAlt": "Team Fortress 2 Steam header art",
-      "why": "Team Fortress 2 patched Dec 23 with map script fixes, updated pickup and drop sounds, and fixes for several Unusual effects and hats. A community fix from Chickenman is included.",
+      "why": "Team Fortress 2 patched map scripts, item sounds, and several cosmetic fixes. It is a maintenance update with community fixes included.",
       "facts": [
         [
           "Released",
@@ -978,17 +978,17 @@
       "expires": null,
       "tags": "team fortress 2 patch notes update update team fortress 2 update released fixed some map scripts not being able to read certain player information updated item_type_name and pickup/drop sounds for many items (community fix from chickenman) updated boreal",
       "pitch": {
-        "hook": "Team Fortress 2 pushed a Dec 23 update with map and item fixes.",
-        "context": "The patch fixes map scripts reading player information, updates item pickup and drop sounds, and corrects several Unusual effects and hats.",
-        "payoff": "Boreal Maelstrom and Company Gift effects got fixes, along with Smokey Sombrero, Captain Kringle, and Celestial items. Community fix from Chickenman included.",
-        "cta": "Read the full patch notes for the item changes.",
+        "hook": "Team Fortress 2 just shipped a maintenance update with fixes.",
+        "context": "The patch fixes map scripts that could not read player information, updates item sounds, and corrects several cosmetic and rigging issues.",
+        "payoff": "It also fixes the Boreal Maelstrom and Company Gift Unusual effects and the Captain Kringle rigging. Community fixes from Chickenman are included too.",
+        "cta": "Read the full patch notes on Steam for the TF2 update.",
         "altHooks": [
-          "TF2 fixes Unusual effects and hats in the Dec 23 patch.",
-          "Map scripts and pickup sounds updated in Team Fortress 2."
+          "TF2 patched map scripts, item sounds, and cosmetics.",
+          "A new Team Fortress 2 update fixes several community-reported issues."
         ],
         "altCtas": [
-          "Open the patch notes and check the full list.",
-          "Head to Steam News for the update details."
+          "Open the Steam patch notes to see every TF2 fix.",
+          "Check the full patch notes for the cosmetic and sound changes."
         ]
       }
     },
@@ -1003,7 +1003,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
       "imageAlt": "Warframe Steam header art",
-      "why": "Warframe patched Dec 24 with a holiday message from Digital Extremes and suggestions for what to do in the Origin and Tau Systems over the break. A good time to catch up.",
+      "why": "Digital Extremes posted a holiday message and a list of things to do in Warframe over the break. It points players to the Origin and Tau Systems.",
       "facts": [
         [
           "Released",
@@ -1025,17 +1025,17 @@
       "expires": null,
       "tags": "warframe patch notes update update warframe over the holidays the whole team at digital extremes wishes you and your loved ones a safe, relaxing and very happy holiday season! whether your schedule is jam-packed with visits to family and frie",
       "pitch": {
-        "hook": "Warframe's holiday update points you to things to do over the break.",
-        "context": "Digital Extremes posted a Dec 24 update wishing players a happy holiday season and suggesting places to start in the Origin and Tau Systems.",
-        "payoff": "The team says this is a great time to catch up and recharge, both in real life and in game. Explore the Tau System if you are back.",
-        "cta": "Read the full patch notes for the holiday suggestions.",
+        "hook": "Warframe's holiday post points players to the Origin and Tau Systems.",
+        "context": "Digital Extremes wished players a happy holiday season and shared places to start if you are looking for things to do over the break.",
+        "payoff": "The post suggests exploring the Tau System and catching up in-game. If your schedule is packed or quiet, it is a good time to recharge.",
+        "cta": "Read the full patch notes on Steam for the holiday suggestions.",
         "altHooks": [
-          "Digital Extremes shares holiday plans for Warframe players.",
-          "Warframe's Dec 24 update suggests where to start over the break."
+          "Digital Extremes shared Warframe holiday plans for players.",
+          "Warframe has holiday suggestions for the Origin and Tau Systems."
         ],
         "altCtas": [
-          "Open the patch notes and check the suggestions.",
-          "Head to Steam News for the holiday update."
+          "Open the Steam post to see where to start in Warframe.",
+          "Check the full patch notes for the holiday list."
         ]
       }
     }
