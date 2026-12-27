@@ -1,6 +1,6 @@
 # PlaySignal — 7-Day Posting Calendar
 
-_Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
+_Generated from `data.json` (snapshot 2026-12-27T12:39:09Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
 
 **How to use:** open a card on the site → Quick Pitch → Copy script → film/record with voiceover → post with the short link below (`play-signal.org/<deal>`). Displayed links stay clean; tracking runs on the short-link page and platform entry redirects.
 
@@ -8,11 +8,11 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Free Games: UNBEATABLE
 - **Status:** FREE NOW — Ends today · 11 AM ET
-- **Why it matters:** Epic is giving away UNBEATABLE free on PC until 11 AM ET today. Claim it once and it stays in your library for good.
-- **Hook:** Epic is giving away UNBEATABLE free, but the clock runs out today.
-- **Context:** UNBEATABLE is free on the Epic Games Store for PC right now. You claim it once and it is yours to keep forever.
-- **Payoff:** The deadline is Sunday, December 27 at 11 AM ET. After that the price goes back up, so grab it while it costs nothing.
-- **CTA:** Head to Epic and claim UNBEATABLE before 11 AM ET today.
+- **Why it matters:** Epic is giving UNBEATABLE away free on PC, and you keep it forever once claimed. The clock is tight: the offer ends today at 11 AM ET.
+- **Hook:** Epic is giving away UNBEATABLE free, but the clock is almost out.
+- **Context:** UNBEATABLE is free right now on the Epic Games Store for PC. Claim it once and it stays in your library forever.
+- **Payoff:** The giveaway ends today, Sunday December 27, at 11 AM Eastern. After that, it is gone, so grab it before the morning runs out.
+- **CTA:** Open Epic now and claim UNBEATABLE before 11 AM ET.
 - **Short link:** https://play-signal.org/mystery-game-fc47  (play-signal.org/mystery-game-fc47)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-fc47; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/mystery-game-fc47; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -25,10 +25,10 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Steam Deals: Red Dead Redemption 2
 - **Status:** −75% — Ends Jan 4
-- **Why it matters:** Red Dead Redemption 2 is down to $14.99 on Steam, 75% off its $59.99 price. The sale ends Jan 4.
+- **Why it matters:** Red Dead Redemption 2 is down to $14.99 on Steam, 75% off its $59.99 list price. The discount ends Jan 4, so there is still time to grab it.
 - **Hook:** Red Dead Redemption 2 is 75% off on Steam right now.
-- **Context:** Rockstar's outlaw epic follows Arthur Morgan and the Van der Linde Gang as they rob, steal, and fight across the heartland to survive.
-- **Payoff:** It is $14.99, down from $59.99, and the sale ends Jan 4. That is a lot of open-world action for the price of a lunch.
+- **Context:** Red Dead Redemption 2 is an action adventure where Arthur Morgan and the Van der Linde Gang are outlaws on the run across the heartland.
+- **Payoff:** It is $14.99 on Steam, down from $59.99, a 75% cut. The deal ends Jan 4, so the price holds through the holiday week.
 - **CTA:** Open Steam and grab Red Dead Redemption 2 before Jan 4.
 - **Short link:** https://play-signal.org/red-dead-cc72  (play-signal.org/red-dead-cc72)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/red-dead-cc72; pinned comment = same link
@@ -44,10 +44,10 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Streaming Picks: The Odyssey (2026)
 - **Status:** #1 MOVIE — Top chart · #1 movie
-- **Why it matters:** The Odyssey (2026) is the #1 movie on Apple TV's top chart. You can rent or buy it digitally for $19.99.
-- **Hook:** Christopher Nolan's The Odyssey is the number one movie on Apple TV.
-- **Context:** Nolan brings Homer's saga of heroes, gods, and monsters to the screen as a mythic action epic shot around the globe.
-- **Payoff:** It is the #1 movie on Apple TV's top chart, and you can rent or buy it digitally for $19.99. The cast is led by Matt Damon, Tom Holland, and Anne Hathaway.
+- **Why it matters:** The Odyssey is the #1 movie on Apple TV's top chart, at $19.99 to rent or buy. Christopher Nolan directs the mythic action epic, led by Matt Damon.
+- **Hook:** The Odyssey is the number one movie on Apple TV right now.
+- **Context:** The Odyssey is Christopher Nolan's mythic action epic, bringing Homer's saga of heroes, gods, and monsters to the screen. Matt Damon leads the cast.
+- **Payoff:** It sits at number one on Apple TV's top movies chart, at $19.99 to rent or buy. It is the biggest title on the chart this week.
 - **CTA:** Open Apple TV and rent or buy The Odyssey for $19.99.
 - **Short link:** https://play-signal.org/odyssey-3339  (play-signal.org/odyssey-3339)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/odyssey-3339; pinned comment = same link
@@ -61,11 +61,11 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Patch Notes & DLC: Apex Legends
 - **Status:** UPDATE — Patched Dec 16
-- **Why it matters:** Apex Legends patched on Dec 16 with expanded anti-cheat enforcement. A recent wave targeted 366,504 high-ranking players on Xbox and PlayStation.
-- **Hook:** Apex Legends just banned 366,504 high-ranking players in one wave.
-- **Context:** The Dec 16 update expands anti-cheat efforts across all platforms, focusing on unauthorized controller hardware and software that give unfair advantages.
-- **Payoff:** New detection tools strengthened enforcement, and the recent wave hit 366,504 high-ranking players across Xbox and PlayStation. The message is clear: controller cheating is being watched.
-- **CTA:** Read the full Apex Legends patch notes on Steam.
+- **Why it matters:** Apex Legends pushed an anti-cheat enforcement update on Dec 16. It targets unauthorized controller hardware and software, with a wave against 366,504 high-ranking players on Xbox and PlayStation.
+- **Hook:** Apex Legends just banned a wave of high-ranking controller cheaters.
+- **Context:** Apex Legends released an anti-cheat enforcement update on December 16. It focuses on unauthorized controller hardware and software that give unfair gameplay advantages.
+- **Payoff:** New detection tools strengthened enforcement, and a recent wave targeted 366,504 high-ranking players across Xbox and PlayStation. The push continues across all platforms.
+- **CTA:** Read the full Apex Legends patch notes for the enforcement details.
 - **Short link:** https://play-signal.org/apex-legends  (play-signal.org/apex-legends)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/apex-legends; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/apex-legends; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -80,11 +80,11 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Free Games: Mystery Game 12 — Holiday Sale 2026
 - **Status:** NEXT UP — Starts today · 11 AM ET
-- **Why it matters:** Epic's next holiday giveaway unlocks today at 11 AM ET and lasts 24 hours only. The title stays a mystery until it goes live.
-- **Hook:** Epic's next holiday giveaway is a mystery, and it unlocks today.
-- **Context:** Mystery Game 12 is the next free drop in Epic's Holiday Sale 2026. The title stays hidden until the giveaway goes live.
-- **Payoff:** It unlocks Sunday, December 27 at 11 AM ET and stays free for 24 hours only. Miss the window and you miss the game.
-- **CTA:** Open Epic's free games page at 11 AM ET to see what drops.
+- **Why it matters:** Epic's next holiday giveaway unlocks today at 11 AM ET, and the title is still a mystery. It runs for 24 hours only, so check back right as it opens.
+- **Hook:** Epic's next free game is a mystery, and it unlocks very soon.
+- **Context:** Mystery Game 12 is the next holiday giveaway on the Epic Games Store. The title stays hidden until the giveaway unlocks today.
+- **Payoff:** It goes live today, Sunday December 27, at 11 AM Eastern, and the window is 24 hours only. Miss it and you miss the reveal.
+- **CTA:** Open Epic's free games page at 11 AM ET to see the reveal.
 - **Short link:** https://play-signal.org/mystery-game-3b7d  (play-signal.org/mystery-game-3b7d)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-3b7d; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/mystery-game-3b7d; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -97,10 +97,10 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Steam Deals: Cyberpunk 2077
 - **Status:** −70% — Ends Jan 4
-- **Why it matters:** Cyberpunk 2077 is $17.99 on Steam, 70% off its $59.99 price. The discount runs until Jan 4.
-- **Hook:** Cyberpunk 2077 is 70% off on Steam, down to $17.99.
-- **Context:** It is an open-world action-adventure RPG set in Night City, a megalopolis obsessed with power, glamor, and ceaseless body modification.
-- **Payoff:** The price drops from $59.99 to $17.99, and the sale ends Jan 4. If you have been waiting on Night City, this is the moment.
+- **Why it matters:** Cyberpunk 2077 is $17.99 on Steam, 70% off its $59.99 price. The sale ends Jan 4, which makes this a cheap way into Night City.
+- **Hook:** Cyberpunk 2077 is 70% off on Steam for the holiday sale.
+- **Context:** Cyberpunk 2077 is an open-world action RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and body modification.
+- **Payoff:** The price is $17.99 on Steam, down from $59.99, a 70% discount. The sale ends Jan 4, so Night City stays cheap through the week.
 - **CTA:** Open Steam and pick up Cyberpunk 2077 before Jan 4.
 - **Short link:** https://play-signal.org/cyberpunk  (play-signal.org/cyberpunk)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/cyberpunk; pinned comment = same link
@@ -116,11 +116,11 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Streaming Picks: Only Murders in the Building · S6E6
 - **Status:** DEC 29 — Streams Tue, Dec 29
-- **Why it matters:** Only Murders in the Building S6E6 streams Tue, Dec 29 on Hulu. The comedy-mystery follows three New Yorkers who solve crimes in their building.
-- **Hook:** Only Murders in the Building S6E6 hits Hulu on Tue, Dec 29.
-- **Context:** The comedy-mystery follows three New Yorkers with a mutual interest in solving true crime, limited to murders in their own building.
-- **Payoff:** S6E6 streams Tuesday, December 29 on Hulu. If you are following the season, this is the next episode to watch.
-- **CTA:** Open Hulu on Tue, Dec 29 and stream S6E6.
+- **Why it matters:** Only Murders in the Building continues with S6E6 on Tuesday, Dec 29 on Hulu. The comedy mystery follows three New Yorkers who limit their sleuthing to their own building.
+- **Hook:** Only Murders in the Building is back Tuesday on Hulu with S6E6.
+- **Context:** Only Murders in the Building follows three New Yorkers with a mutual interest in solving true crime, who keep their amateur sleuthing to murders in their building.
+- **Payoff:** Season 6, episode 6 streams Tuesday, December 29 on Hulu. It is the midseason return for anyone following the comedy mystery week to week.
+- **CTA:** Open Hulu on Tuesday, Dec 29 and queue up S6E6.
 - **Short link:** https://play-signal.org/only-murders-3d15  (play-signal.org/only-murders-3d15)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/only-murders-3d15; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/only-murders-3d15; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -133,10 +133,10 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Patch Notes & DLC: Counter-Strike 2
 - **Status:** UPDATE — Patched Dec 16
-- **Why it matters:** Counter-Strike 2 patched on Dec 16 with Champions Autograph Stickers in the Major Shop and map fixes. New service medals start January 1, 2027.
-- **Hook:** Counter-Strike 2 just added Champions Autograph Stickers to the Major Shop.
-- **Context:** The Dec 16 update brings stickers, map fixes for Cache, Mirage, and Inferno, and a new collection of service medals.
-- **Payoff:** All stickers in the Major Shop are on sale now, and the next collection of service medals becomes available starting January 1, 2027. FURIA gets a shoutout too.
+- **Why it matters:** Counter-Strike 2 patched on Dec 16 with Major Shop autograph stickers, map fixes, and new service medals starting Jan 1, 2027. All stickers in the Major Shop are on sale.
+- **Hook:** Counter-Strike 2 patched on December 16, and the Major Shop is on sale.
+- **Context:** The Counter-Strike 2 update adds Champions Autograph Stickers to the Major Shop, congratulates FURIA, and puts all Major Shop stickers on sale.
+- **Payoff:** It also fixes pixel gaps and bullet penetration on Cache, Mirage, and Inferno, and adds service medals starting January 1, 2027. Stability changes are included too.
 - **CTA:** Read the full Counter-Strike 2 patch notes on Steam.
 - **Short link:** https://play-signal.org/counter-strike  (play-signal.org/counter-strike)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/counter-strike; pinned comment = same link
@@ -152,11 +152,11 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Steam Deals: Ready or Not
 - **Status:** −60% — Ends Jan 4
-- **Why it matters:** Ready or Not is $19.99 on Steam, 60% off its $49.99 price. The sale ends Jan 4.
-- **Hook:** Ready or Not is 60% off on Steam, down to $19.99.
-- **Context:** It is an intense, tactical, first-person shooter where SWAT police units are called in to defuse hostile and confronting situations in a modern-day world.
-- **Payoff:** The price drops from $49.99 to $19.99, and the sale ends Jan 4. That is a solid discount on a tactical shooter.
-- **CTA:** Open Steam and grab Ready or Not before Jan 4.
+- **Why it matters:** Ready or Not is $19.99 on Steam, 60% off its $49.99 price. The deal ends Jan 4, so the tactical SWAT shooter is cheap for the week.
+- **Hook:** Ready or Not is 60% off on Steam right now.
+- **Context:** Ready or Not is an intense tactical first-person shooter where SWAT police units are called to defuse hostile and confronting situations in a modern-day world.
+- **Payoff:** It is $19.99 on Steam, down from $49.99, a 60% cut. The discount ends Jan 4, so you have until then to grab it.
+- **CTA:** Open Steam and add Ready or Not before Jan 4.
 - **Short link:** https://play-signal.org/ready-not  (play-signal.org/ready-not)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/ready-not; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/ready-not; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -169,11 +169,11 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Streaming Picks: Cook's Country from America's Test Kitchen · S19E12
 - **Status:** JAN 2 — Streams Sat, Jan 2
-- **Why it matters:** Cook's Country from America's Test Kitchen S19E12 streams Sat, Jan 2 on PBS. The half-hour cooking show is distributed to public television stations.
-- **Hook:** Cook's Country from America's Test Kitchen S19E12 streams Sat, Jan 2 on PBS.
-- **Context:** It is a half-hour cooking show from America's Test Kitchen, hosted by Julia Collin Davison and Bridget Lancaster and distributed to public television stations.
-- **Payoff:** S19E12 streams Saturday, January 2 on PBS. If you watch the show, this is the next episode to queue up.
-- **CTA:** Open PBS on Sat, Jan 2 and stream S19E12.
+- **Why it matters:** Cook's Country from America's Test Kitchen airs S19E12 on Saturday, Jan 2 on PBS. The half-hour cooking show is hosted by Julia Collin Davison and Bridget Lancaster.
+- **Hook:** Cook's Country from America's Test Kitchen returns Jan 2 on PBS.
+- **Context:** Cook's Country from America's Test Kitchen is a half-hour cooking show distributed to public television stations. Julia Collin Davison and Bridget Lancaster host.
+- **Payoff:** Season 19, episode 12 airs Saturday, January 2 on PBS. If you watch the show week to week, this is the first new episode of the year.
+- **CTA:** Open PBS on Saturday, Jan 2 and check the S19E12 listing.
 - **Short link:** https://play-signal.org/cook-s-f4cb  (play-signal.org/cook-s-f4cb)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/cook-s-f4cb; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/cook-s-f4cb; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -186,18 +186,18 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ## Day 6 — Friday, Jan 01
 
-### Patch Notes & DLC: Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu
+### Patch Notes & DLC: Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see
 - **Status:** DLC — Dlc · Dec 17
-- **Why it matters:** Vampire Survivors announced a Final Update expansion on Dec 17. It is not actually the last content, and it is packed with new stuff.
-- **Hook:** Vampire Survivors is ending support with a Final Update that is not final.
-- **Context:** The roguelite auto-shooter announced a Final Update expansion, the start of its path to end years of support. It is not the last content.
-- **Payoff:** The announcement came December 17. In typical Vampire Survivors fashion, the expansion has an absurd amount of stuff, and more is still in development.
-- **CTA:** Read the full Vampire Survivors announcement on Eurogamer.
-- **Short link:** https://play-signal.org/vampire-survivors  (play-signal.org/vampire-survivors)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/vampire-survivors; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/vampire-survivors; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/vampire-survivors; bio link = https://play-signal.org/instagram
-- **Source:** https://www.eurogamer.net/vampire-survivors-final-update-expansion-details
+- **Why it matters:** Methodical Games hired CJ Cowan, a 13-year Bungie veteran, as narrative design director on its unrevealed Halo game. He worked on Halo 2, Halo 3, ODST, and Reach.
+- **Hook:** The new Halo stewards just hired a 13-year Bungie veteran.
+- **Context:** Methodical Games, the new Halo stewards, brought in CJ Cowan as narrative design director on its as-yet-unrevealed Halo game, per Eurogamer.
+- **Payoff:** Cowan spent 13 years at Bungie, working on Halo 2, Halo 3, ODST, and Reach, then led story teams on Destiny and The Taken King. The announcement came December 17.
+- **CTA:** Read the full Eurogamer announcement for the details.
+- **Short link:** https://play-signal.org/methodical-games  (play-signal.org/methodical-games)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/methodical-games; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/methodical-games; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/methodical-games; bio link = https://play-signal.org/instagram
+- **Source:** https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -205,11 +205,11 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Steam Deals: Resident Evil Requiem
 - **Status:** −43% — Ends Jan 4
-- **Why it matters:** Resident Evil Requiem is $39.89 on Steam, 43% off its $69.99 price. The discount ends Jan 4.
-- **Hook:** Resident Evil Requiem is 43% off on Steam, down to $39.89.
-- **Context:** It is an action-adventure horror game with a simple promise: escape death in a heart-stopping experience that will chill you to your core.
-- **Payoff:** The price drops from $69.99 to $39.89, and the sale ends Jan 4. That is a rare cut on a newer release.
-- **CTA:** Open Steam and grab Resident Evil Requiem before Jan 4.
+- **Why it matters:** Resident Evil Requiem is $39.89 on Steam, 43% off its $69.99 price. The deal ends Jan 4, so the discount lasts through the holiday stretch.
+- **Hook:** Resident Evil Requiem is 43% off on Steam right now.
+- **Context:** Resident Evil Requiem is an action adventure that promises a heart-stopping experience meant to chill you to your core. Requiem for the dead, nightmare for the living.
+- **Payoff:** It is $39.89 on Steam, down from $69.99, a 43% cut. The sale ends Jan 4, so the price holds through the holiday week.
+- **CTA:** Open Steam and get Resident Evil Requiem before Jan 4.
 - **Short link:** https://play-signal.org/resident-evil  (play-signal.org/resident-evil)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/resident-evil; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/resident-evil; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -224,10 +224,10 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 
 ### Streaming Picks: Spider-Man: Brand New Day
 - **Status:** #2 MOVIE — Top chart · #2 movie
-- **Why it matters:** Spider-Man: Brand New Day is the #2 movie on Apple TV's top chart. You can rent or buy it digitally for $9.99.
-- **Hook:** Spider-Man: Brand New Day is the number two movie on Apple TV.
-- **Context:** Peter Parker fights crime full-time in a world that does not remember him, while a new threat he may not be able to control emerges.
-- **Payoff:** It is the #2 movie on Apple TV's top chart, and you can rent or buy it digitally for $9.99. That is the cheaper of the two top picks.
+- **Why it matters:** Spider-Man: Brand New Day is the #2 movie on Apple TV's top chart, at $9.99 to rent or buy. Peter Parker fights crime full-time in a world that forgot him.
+- **Hook:** Spider-Man: Brand New Day is number two on Apple TV.
+- **Context:** Spider-Man: Brand New Day follows Peter Parker fighting crime full-time in a world that does not remember him, while his old friends move on.
+- **Payoff:** It is number two on Apple TV's top movies chart, at $9.99 to rent or buy. That is the cheaper of the two chart leaders this week.
 - **CTA:** Open Apple TV and rent or buy Spider-Man: Brand New Day for $9.99.
 - **Short link:** https://play-signal.org/spider-man  (play-signal.org/spider-man)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/spider-man; pinned comment = same link
@@ -239,18 +239,18 @@ _Generated from `data.json` (snapshot 2026-12-27T06:42:18Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Patch Notes & DLC: Methodical Games, the new Halo stewards, hire a Bungie veteran of 13 years to lead new game's story, as Halo Studios see
-- **Status:** DLC — Dlc · Dec 17
-- **Why it matters:** Methodical Games hired Bungie veteran CJ Cowan as narrative design director on its unrevealed Halo game. The news came Dec 17.
-- **Hook:** The new Halo game just hired a 13-year Bungie veteran.
-- **Context:** CJ Cowan joined Methodical Games as narrative design director on its as-yet-unrevealed Halo game. He worked on Halo 2, Halo 3, ODST, and Reach.
-- **Payoff:** The news came December 17. Cowan also led story teams on the original Destiny and The Taken King, so the new Halo story is in experienced hands.
-- **CTA:** Read the full story on Eurogamer.
-- **Short link:** https://play-signal.org/methodical-games  (play-signal.org/methodical-games)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/methodical-games; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/methodical-games; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/methodical-games; bio link = https://play-signal.org/instagram
-- **Source:** https://www.eurogamer.net/halo-methodical-games-cj-cowan-veteran
+### Patch Notes & DLC: Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers amidst fan ba
+- **Status:** DLC — Dlc · Dec 18
+- **Why it matters:** Paradox Interactive reportedly introduced a generative AI mandate for its developers, per Eurogamer. The report follows fans finding its use in a recent DLC release.
+- **Hook:** Paradox reportedly told developers to use generative AI.
+- **Context:** Eurogamer reports that Paradox Interactive, the studio behind Crusader Kings, introduced a generative AI mandate forcing its use for future work.
+- **Payoff:** The report comes after fans discovered its use in a recent DLC release. The announcement landed December 18, and it affects the studio's future projects.
+- **CTA:** Read the full Eurogamer report on the Paradox mandate.
+- **Short link:** https://play-signal.org/crusader-kings-84df  (play-signal.org/crusader-kings-84df)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/crusader-kings-84df; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/crusader-kings-84df; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/crusader-kings-84df; bio link = https://play-signal.org/instagram
+- **Source:** https://www.eurogamer.net/paradox-interactive-ai-mandate-amidst-fan-backlash
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
