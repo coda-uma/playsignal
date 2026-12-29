@@ -914,7 +914,7 @@ def fetch_announcements(now: dt.datetime, limit: int) -> list[dict]:
 # Local fallback copy (used when DeepSeek is unavailable)
 # --------------------------------------------------------------------------
 def local_copy(card: dict) -> dict:
-    title, category = card["title"], card["category"]
+    title, category = str(card["title"]).replace(" — ", " - ").replace("—", "-"), card["category"]
     facts = {key: value for key, value in card["facts"]}
     desc = card.get("_rawDescription") or ""
 
@@ -939,72 +939,91 @@ def local_copy(card: dict) -> dict:
         now_price = price.split(" · ")[0]
         discount = facts.get("Discount", "a discount")
         ends = facts.get("Ends", "soon")
-        hook = f"{title} is down to {now_price} on Steam with {discount} off."
+        hook = f"{title} is down to {now_price} on Steam, {discount}."
         context = f"{title} is on sale on Steam at {price}."
         if desc:
             context += " " + fit_words(desc, 10)
-        payoff = f"{discount} off lasts until {ends}. That is the current Steam price, and it can reset when the timer runs out."
+        payoff = f"{discount} lasts until {ends}. That is the current Steam price, and it can reset when the timer runs out."
         cta = "Open Steam, check the deal, and grab it before the price resets."
-        alt_hooks = [f"{discount} off {title} on Steam, but the clock is running.",
-                     f"If {title} was on your wishlist, this discount is worth a look."]
+        alt_hooks = [f"{title} just dropped to {now_price} on Steam, {discount}.",
+                     f"Steam sale: {title} is {discount} right now."]
         alt_ctas = ["Tap the link, check the specs, and buy it before the discount ends.",
                     "Send this to your co-op partner and split the savings."]
     elif category == "streaming":
         show_name = title.split(" · ")[0]
-        hook = f"{title} is one of the streaming picks worth your attention right now."
-        context = f"{title} is featured on {card['source']}."
-        snippet = desc or card["why"]
-        if snippet:
-            context += " " + fit_words(snippet, 15)
+        platform = card["source"]
         if "Episode" in facts:
             date_text = facts.get("Date", "soon")
             if date_text in {"Today", "Tomorrow"}:
                 date_text = date_text.lower()
-            payoff = (f"{show_name} streams {date_text} on {facts.get('Platform', card['source'])}. "
-                      "Add it to your watchlist before the group chat moves on.")
+            when = date_text
+            plat = facts.get("Platform", platform)
+            hook = f"{title} streams {when} on {plat}."
+            alt_hooks = [f"{show_name} returns with a new episode {when} on {plat}.",
+                         f"New {show_name} lands {when} on {plat}."]
         elif "Chart" in facts:
             rank = facts["Chart"].split(" · ")[0]
-            payoff = (f"{show_name} holds the {rank} spot on {card['source']}. "
+            hook = f"{show_name} is {rank} on {platform} right now."
+            alt_hooks = [f"{show_name} just hit {rank} on {platform}.",
+                         f"Watching on {platform} right now: {show_name} at {rank}."]
+        else:
+            hook = f"{show_name} is streaming on {platform} right now."
+            alt_hooks = [f"A new streaming pick on {platform}: {show_name}.",
+                         f"{show_name} is available to watch on {platform} now."]
+        context = f"{title} is featured on {platform}."
+        snippet = desc or card["why"]
+        if snippet:
+            context += " " + fit_words(snippet, 15)
+        if "Episode" in facts:
+            payoff = (f"{show_name} streams {when} on {plat}. "
+                      "Add it to your watchlist before the group chat moves on.")
+        elif "Chart" in facts:
+            payoff = (f"{show_name} holds the {rank} spot on {platform}. "
                       f"It is listed at {facts.get('Price', 'the current price')}, so add it before the group chat moves on.")
         else:
             payoff = f"Check it out now. Here is the timing: {card['deadline']}. Add it before the group chat moves on."
         cta = "Open the link, add it to your watchlist, and send this to your watch buddy."
-        alt_hooks = [f"Your next watch might be {title}, and it is already getting attention.",
-                     f"{title} is trending on {card['source']}, so here is the quick version."]
         alt_ctas = ["Tap the link, add it to your list, and tell me what you think.",
                     "Share this with the friend who always asks what to watch."]
     else:
         released = facts.get("Released", "recently")
         focus = facts.get("Focus", "a new update")
         badge = card.get("badge", "")
+        why = str(card.get("why") or "").strip()
+        lead = re.split(r"(?<=[.!?])\s", why)[0].rstrip(".!? ") if why else ""
         if badge in ("DLC", "ANNOUNCED", "NEW RELEASE", "NEWS"):
-            hook = f"{title} is making waves in the games world right now."
+            hook = f"{lead}." if lead else f"New from {card.get('source', 'the news')}: {title}."
+            alt_hooks = [f"New from {card.get('source', 'the news')}: {title}.",
+                         f"{title}: {fit_words(lead or focus, 10)}."]
             context = f"{card.get('source', 'Game news')} reports on {title}."
             if desc:
                 context += " " + fit_words(desc, 14)
             payoff = f"The story landed on {released}. Check the full announcement before it gets buried in your feed."
             cta = "Open the announcement and see what is coming next."
-            alt_hooks = [f"New game announcement: {title}.", f"Here is the latest on {title}."]
             alt_ctas = ["Read the announcement and share it with your squad.",
                         "Tap the link for the full story and release details."]
         else:
-            hook = f"{title} just shipped a fresh update, and here is what changed."
+            hook = f"{lead}." if lead else f"{title} shipped a {released} update."
+            alt_hooks = [f"{title} players: a new {released} patch just landed.",
+                         f"New {title} patch notes are live from {released}."]
             context = f"The new {title} patch is live on Steam, focused on {fit_words(focus, 6)}"
             if desc:
                 context += " " + fit_words(desc, 12)
             payoff = f"The update arrived on {released}. Read the notes before you jump back in, then update the game and play."
             cta = "Open the patch notes, update the game, and tell me what changed."
-            alt_hooks = [f"New patch alert for {title}.", f"{title} players, take note: a fresh update is live."]
             alt_ctas = ["Check the full notes at the link, then update and jump in.",
                         "Update the game and see what changed for yourself."]
+
+    def flat(value) -> str:
+        return clean_text(value).replace(" — ", " - ").replace("—", "-")
 
     return {
         "eyebrow": card["eyebrow"],
         "why": card["why"],
         "pitch": {
-            "hook": clean_text(hook), "context": clean_text(context), "payoff": clean_text(payoff), "cta": cta,
-            "altHooks": [clean_text(alt_hooks[0]), clean_text(alt_hooks[1])],
-            "altCtas": [clean_text(alt_ctas[0]), clean_text(alt_ctas[1])],
+            "hook": flat(hook), "context": flat(context), "payoff": flat(payoff), "cta": flat(cta),
+            "altHooks": [flat(alt_hooks[0]), flat(alt_hooks[1])],
+            "altCtas": [flat(alt_ctas[0]), flat(alt_ctas[1])],
         },
     }
 
@@ -1036,11 +1055,20 @@ Return ONLY a valid JSON object with this exact shape:
 Rules:
 - Use ONLY facts present in the input JSON. Never invent features, genres, cast, prices, dates, percentages, deadlines, platforms, or reasons to care. If a description is missing, stick to the facts provided.
 - Never change a price, date, percentage, platform, or deadline. Keep exact values; you may spell numbers out for voiceover only if the value stays exact.
+- Every number in any script line (price, percent, date, count, year, day) must already appear in that card's facts, title, badge, or deadline. Never calculate, guess, or pull a number that appears only in the description; leave it out if it is not in those card fields.
 - US English, plain English, active voice. No emojis, hashtags, em dashes, or cliches such as "game-changer" or "you won't believe".
+- HUMAN VOICE: sound like a real person telling a friend about a deal, not a press release or a wiki. Use contractions (it's, you're, don't, won't), talk directly to "you", and mix one short punchy sentence with a normal one. Read each take in your head; if it sounds like an ad or a summary, rewrite it.
+- Vary sentence openings across cards. Do not start every hook with "[Title] is...", every payoff with "That is..." or "It is...", or every CTA with "Open...". Avoid AI filler: "here's the thing", "let's dive in", "the clock is running", "worth noting", "whether you're a fan or not", "look no further", "in today's gaming world".
+- Hook: say the exciting part the way a friend would text it (the price, the freebie, the surprise, the deadline). Context: explain what it is like the listener has never heard of it, in one breath. Payoff: the exact number or date plus one honest human reaction you can back up from the facts. CTA: a natural nudge that says where to tap and when it ends.
+- Voice examples (robotic -> human): "Red Dead Redemption 2 is 75% off on Steam right now." -> "Red Dead Redemption 2 is down to $14.99 on Steam, 75% off." | "The price is $14.99, down from $59.99, and the deal ends Jan 4." -> "You're paying $14.99 instead of $59.99, and the sale wraps up Jan 4." | "Open Epic Games Store and claim My Time at Sandrock before 11 AM ET." -> "Tap the link and claim it on Epic before 11 AM ET."
 - why: 1 to 2 sentences, 22 to 38 words, max 300 characters. Say what it is and why it matters right now.
-- pitch is a ready-to-read 30-second YouTube Short / TikTok script in four beats: hook grabs attention (8-16 words), context explains what it is (18-26 words), payoff gives the concrete price/date/deadline/release detail and why it matters (18-28 words), cta gives one clear action (8-14 words).
-- Word budget: for EVERY take, (hook or one altHook) + context + payoff + (cta or one altCta) must total 68 to 84 words, about 30 seconds aloud. Count the words before answering.
-- altHooks: 2 genuinely different hooks (8-16 words each). altCtas: 2 genuinely different CTAs (8-14 words each).
+- pitch is a ready-to-read 30-second YouTube Short / TikTok script in four beats: hook, context, payoff, cta.
+- FIRST-3-SECONDS GATE for hook and both altHooks: a viewer who reads only that line must know (1) which game, show, or studio the story is about and (2) the concrete stake, such as free, percent off, price, deadline/date, chart rank (#1), record number, or the specific twist. Name the title or a short recognizable form of it. Banned vague teases include "is worth your attention", "is making waves", "here is what changed", "here is what the update brings", "is back", "next week" without a date, "take note", and "stay tuned". Lead with the subject and the stake.
+- context explains what it is and where/when in one credibility line (18-26 words). Do not repeat the hook's number.
+- payoff gives the concrete price, date, deadline, rank, or twist and why it matters now (18-28 words). Every number must come from the card data.
+- cta gives one clear action (8-14 words) that fits the platform rules: open the store page, claim it, read the notes, or watch it. No unverifiable claims.
+- Word budget: for EVERY take, (hook or one altHook) + context + payoff + (cta or one altCta) must total 68 to 84 words, about 30 seconds aloud. Count the words before answering. If a take is over budget, cut filler, never facts.
+- altHooks: 2 genuinely different angles on the same facts (for example deadline angle, price angle, twist or record angle), not paraphrases of the main hook (8-16 words each). altCtas: 2 genuinely different CTAs (8-14 words each).
 - ticker: exactly 8 items ordered by urgency (hard deadlines and biggest picks first). tag is uppercase, max 14 characters. text is plain English, max 100 characters, self-contained, no trailing period. tone must be one of: steam, free, stream, patch, accent.
 - Include an entry for every candidate id exactly as given. Never invent ids or extra top-level keys. Output must be valid JSON."""
 

@@ -5,7 +5,11 @@ Usage:
     py make_carousel.py --out carousel
     py make_carousel.py --out carousel --index 1 --hook "FREE UNTIL THU 11 AM ET"
 
-Needs Pillow. Outputs slide-1.png, slide-2.png, slide-3.png, caption.txt.
+Needs Pillow. Outputs slide-1.png, slide-2.png, slide-3.png, caption.txt, and
+contrast.txt (measured text contrast). Before rendering, the selected card runs
+through content_check.py: expired cards and unverifiable numbers block the build
+unless --ignore-check is passed for a private draft. Layout stays inside the
+phone-safe text zone and adds a scrim to any text block under 4.5:1 contrast.
 """
 from __future__ import annotations
 
@@ -25,9 +29,16 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
+import content_check as cc
 import playsignal_links as pl
 
 W, H = 1080, 1920
+# Phone-safe text zone for 1080x1920 social posts: keeps copy clear of the
+# top status area, the right-hand action rail, and the bottom caption/UI area.
+SAFE_X0, SAFE_X1 = 90, 940
+SAFE_TOP, SAFE_BOTTOM = 130, 1600
+CONTRAST_MIN = 4.5
+CONTRAST_REPORT: list[dict] = []
 BG = (11, 17, 24)
 BG2 = (18, 29, 41)
 PANEL = (27, 40, 56)
@@ -73,6 +84,82 @@ def glow(canvas: Image.Image, center, radius: int, color, strength: int) -> None
     cx, cy = center
     ImageDraw.Draw(layer).ellipse([cx - radius, cy - radius, cx + radius, cy + radius], fill=tuple(color) + (strength,))
     canvas.alpha_composite(layer.filter(ImageFilter.GaussianBlur(radius * 0.55)))
+
+
+# ---- contrast measurement + legibility scrim -------------------------------
+
+def _srgb_to_linear(v: float) -> float:
+    return v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4
+
+
+def _rel_luminance(rgb) -> float:
+    r, g, b = (c / 255.0 for c in rgb[:3])
+    return 0.2126 * _srgb_to_linear(r) + 0.7152 * _srgb_to_linear(g) + 0.0722 * _srgb_to_linear(b)
+
+
+def contrast_ratio(fg, bg) -> float:
+    a, b = _rel_luminance(fg), _rel_luminance(bg)
+    hi, lo = max(a, b), min(a, b)
+    return (hi + 0.05) / (lo + 0.05)
+
+
+def _box_bg_luminance(canvas: Image.Image, box, pct: float = 0.95) -> float:
+    """95th-percentile background brightness inside box (worst-case busy art)."""
+    x0, y0, x1, y1 = (int(v) for v in box)
+    x0, y0 = max(0, x0), max(0, y0)
+    x1, y1 = min(canvas.width, x1), min(canvas.height, y1)
+    if x1 <= x0 or y1 <= y0:
+        return 0.0
+    hist = canvas.crop((x0, y0, x1, y1)).convert("L").histogram()
+    target = sum(hist) * pct
+    acc = 0
+    for level, count in enumerate(hist):
+        acc += count
+        if acc >= target:
+            return _srgb_to_linear(level / 255.0)
+    return 1.0
+
+
+def _worst_ratio(canvas: Image.Image, box, colors) -> tuple[float, str]:
+    bg = _box_bg_luminance(canvas, box)
+    worst, weakest = 999.0, ""
+    for rgb, name in colors:
+        fg = _rel_luminance(rgb)
+        hi, lo = max(fg, bg), min(fg, bg)
+        ratio = (hi + 0.05) / (lo + 0.05)
+        if ratio < worst:
+            worst, weakest = ratio, name
+    return worst, weakest
+
+
+def _scrim(canvas: Image.Image, box, alpha: float) -> None:
+    layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+    ImageDraw.Draw(layer).rounded_rectangle(
+        [int(v) for v in box], radius=28, fill=(5, 8, 12, int(alpha * 255))
+    )
+    canvas.alpha_composite(layer)
+
+
+def ensure_contrast(canvas: Image.Image, box, colors, label: str, min_ratio: float = CONTRAST_MIN) -> dict:
+    """Measure the real pixels behind a text block; add a dark scrim until legible."""
+    ratio, weakest = _worst_ratio(canvas, box, colors)
+    scrim = 0.0
+    while ratio < min_ratio and scrim < 0.8:
+        scrim += 0.1
+        _scrim(canvas, box, scrim)
+        ratio, weakest = _worst_ratio(canvas, box, colors)
+    entry = {"label": label, "ratio": round(ratio, 2), "min": min_ratio, "scrim": round(scrim, 2),
+             "pass": ratio >= min_ratio, "weakest": weakest}
+    CONTRAST_REPORT.append(entry)
+    return entry
+
+
+def record_contrast(canvas: Image.Image, box, colors, label: str, min_ratio: float = CONTRAST_MIN) -> dict:
+    ratio, weakest = _worst_ratio(canvas, box, colors)
+    entry = {"label": label, "ratio": round(ratio, 2), "min": min_ratio, "scrim": 0.0,
+             "pass": ratio >= min_ratio, "weakest": weakest}
+    CONTRAST_REPORT.append(entry)
+    return entry
 
 
 def fallback_art(w: int, h: int) -> Image.Image:
@@ -176,7 +263,7 @@ def draw_arrow(draw: ImageDraw.ImageDraw, x: int, y: int, size: int, color) -> N
 
 def draw_header(canvas: Image.Image, card: dict, page: str | None = None) -> None:
     d = ImageDraw.Draw(canvas)
-    x, y = 64, 86
+    x, y = SAFE_X0, 150
     dot = LIME if str(card.get("badgeTone", "")).lower() in ("lime", "green") else ACCENT
     d.ellipse([x, y + 10, x + 20, y + 30], fill=dot)
     fnt = load_font("impact.ttf", 46)
@@ -187,12 +274,15 @@ def draw_header(canvas: Image.Image, card: dict, page: str | None = None) -> Non
     badge = str(card.get("badge") or "").strip().replace("−", "-").replace("–", "-").upper()
     if badge and page is None:
         bf = load_font("bahnschrift.ttf", 32, bold=True)
+        tw = min(bf.getlength(badge), SAFE_X1 - SAFE_X0 - 260)
+        while bf.getlength(badge) > tw and bf.size > 20:
+            bf = load_font("bahnschrift.ttf", bf.size - 2, bold=True)
         tw = bf.getlength(badge)
-        x0, x1 = W - 64 - tw - 52, W - 64
+        x0, x1 = SAFE_X1 - tw - 52, SAFE_X1
         d.rounded_rectangle([x0, y + 2, x1, y + 60], radius=29, fill=dot)
         d.text(((x0 + x1) / 2, y + 31), badge, font=bf, fill=BG, anchor="mm")
     elif page:
-        d.text((W - 64, y + 12), page, font=load_font("consolab.ttf", 32), fill=SOFT, anchor="ra")
+        d.text((SAFE_X1, y + 12), page, font=load_font("consolab.ttf", 32), fill=SOFT, anchor="ra")
 
 
 # ---- card copy helpers -----------------------------------------------------
@@ -240,12 +330,19 @@ def fact_map(card: dict) -> dict:
 
 
 def build_hook(card: dict) -> str:
+    """Slide-1 hook must pass the first-3-seconds gate: name the subject and carry
+    a concrete stake (free, % off, price, rank, date, or the specific twist)."""
     cat = str(card.get("category") or "").lower()
     title = str(card.get("title") or "")
-    badge = str(card.get("badge") or "")
+    badge = str(card.get("badge") or "").strip()
+    badge_up = badge.upper()
     if cat == "free":
         name = short_title(title)
-        return f"{name} IS FREE" if name else "FREE GAME ALERT"
+        if not name:
+            return "FREE GAME ALERT"
+        if badge_up == "NEXT UP":
+            return f"{name} UNLOCKS {deadline_display(card).upper()}"
+        return f"{name} IS FREE"
     if cat == "steam":
         m = re.search(r"(\d+)\s*%", badge.replace("−", "-"))
         name = short_title(title)
@@ -253,18 +350,41 @@ def build_hook(card: dict) -> str:
             return f"{name} {m.group(1)}% OFF"
         if m:
             return f"{m.group(1)}% OFF RIGHT NOW"
+        if name:
+            return f"{name} ON SALE"
     if cat == "streaming":
         name = short_title(title, max_words=6, split_colon=False)
+        brand = str(card.get("source") or "").strip().upper()
+        if name and badge_up.startswith("#") and brand:
+            return f"{name} IS {badge_up} ON {brand}"
+        if name and badge_up == "TODAY":
+            return f"{name} STREAMS TODAY"
+        if name and re.match(r"^[A-Z]{3} \d{1,2}$", badge_up):
+            return f"{name} STREAMS {badge_up}"
         if name:
             return name
-    return badge.strip().upper() or "WORTH A LOOK"
+    if cat == "patches":
+        pitch_hook = str((card.get("pitch") or {}).get("hook") or "").strip().rstrip(".!?")
+        if pitch_hook and len(pitch_hook) <= 72:
+            return pitch_hook.upper()
+        line = short_line(card).rstrip(".!? ")
+        if line and len(line) <= 78:
+            return line.upper()
+        name = short_title(title, max_words=5)
+        if name:
+            return f"{name}: {badge_up or 'NEW UPDATE'}"
+    return badge_up or "WORTH A LOOK"
 
 
 def build_subline(card: dict) -> str:
     """Second-line detail under the slide-1 hook (deadline, price, or where/when)."""
     cat = str(card.get("category") or "").lower()
     fm = fact_map(card)
+    badge_up = str(card.get("badge") or "").strip().upper()
     if cat == "free":
+        if badge_up == "NEXT UP":
+            window = fm.get("window", "").upper()
+            return f"FREE · {window}" if window else f"FREE UNTIL {deadline_display(card).upper()}"
         return f"FREE UNTIL {deadline_display(card).upper()}"
     if cat == "steam":
         price = fm.get("price", "").split("·")[0].strip()
@@ -272,7 +392,7 @@ def build_subline(card: dict) -> str:
         parts = [p for p in (price, f"ENDS {ends}" if ends else "") if p]
         return "  ·  ".join(parts)
     if cat == "streaming":
-        badge = str(card.get("badge") or "").strip().upper()
+        badge = badge_up
         brand = str(card.get("source") or "").strip().upper()
         if badge and brand:
             return f"{badge} ON {brand}"
@@ -286,7 +406,7 @@ def short_line(card: dict) -> str:
         return re.split(r"(?<=[.!?])\s", why)[0]
     eyebrow = str(card.get("eyebrow") or "").strip()
     if eyebrow:
-        return " — ".join(p.strip() for p in eyebrow.split("·") if p.strip())
+        return " - ".join(p.strip() for p in eyebrow.split("·") if p.strip())
     return ""
 
 
@@ -348,12 +468,13 @@ def make_slide_1(card: dict, art: Image.Image | None, hook: str) -> Image.Image:
     if art is not None:
         canvas = cover(art, (W, H)).convert("RGBA")
         fade(canvas, (5, 8, 12), 0, 460, 170, 0)
-        fade(canvas, (5, 8, 12), 520, H, 0, 248)
+        fade(canvas, (5, 8, 12), 460, H, 0, 248)
     else:
         canvas = fallback_art(W, H)
     draw_header(canvas, card)
 
-    max_w = W - 128
+    x0 = SAFE_X0
+    max_w = SAFE_X1 - SAFE_X0
     fnt, lines = fit_wrapped(hook, "impact.ttf", max_w, 3, 236, 96)
     line_h = int(fnt.size * 1.04)
     title_f = load_font("bahnschrift.ttf", 58, bold=True)
@@ -364,74 +485,105 @@ def make_slide_1(card: dict, art: Image.Image | None, hook: str) -> Image.Image:
     sub_h = int(sub_f.size * 1.5) if sub else 0
     gap = 46
     block_h = len(lines) * line_h
-    y = max(680, 1650 - title_h - gap - block_h - sub_h)
+    top_limit = SAFE_TOP + 110
+    y = max(top_limit, SAFE_BOTTOM - title_h - gap - block_h - sub_h - (10 if sub else 0))
+    bottom = y + block_h + gap + title_h + (10 + sub_h if sub else 0)
+
+    # Measure the pixels behind the whole hook/title/sub block and scrim if needed.
+    ensure_contrast(
+        canvas,
+        (x0 - 28, y - 70, SAFE_X1 + 24, min(H - 8, bottom + 18)),
+        [(INK, "INK"), (SOFT, "SOFT"), (AMBER, "AMBER")],
+        "slide-1 hook block",
+    )
 
     d = ImageDraw.Draw(canvas)
-    d.rectangle([64, y - 52, 64 + 130, y - 38], fill=ACCENT)
+    d.rectangle([x0, y - 52, x0 + 130, y - 38], fill=ACCENT)
     for line in lines:
-        shadow_text(canvas, (64, y), line, fnt, INK, offset=7)
+        shadow_text(canvas, (x0, y), line, fnt, INK, offset=7)
         y += line_h
     y += gap
     d = ImageDraw.Draw(canvas)
     for line in title_lines:
-        d.text((66, y), line, font=title_f, fill=SOFT)
+        d.text((x0, y), line, font=title_f, fill=SOFT)
         y += int(title_f.size * 1.25)
     if sub:
         y += 10
-        d.text((66, y), sub, font=sub_f, fill=AMBER)
+        d.text((x0, y), sub, font=sub_f, fill=AMBER)
 
-    d.text((64, H - 92), "1 / 3", font=load_font("consolab.ttf", 32), fill=(199, 213, 224, 200))
+    footer_y = SAFE_BOTTOM - 40
+    d.text((SAFE_X0, footer_y), "1 / 3", font=load_font("consolab.ttf", 32), fill=(199, 213, 224, 200))
     swipe_f = load_font("consolab.ttf", 34)
-    d.text((W - 64, H - 92), "SWIPE", font=swipe_f, fill=ACCENT2, anchor="ra")
-    draw_arrow(d, W - 64 + 22, H - 92 + 20, 44, ACCENT2)
+    arrow_x = SAFE_X1 - 44
+    d.text((arrow_x - 16, footer_y), "SWIPE", font=swipe_f, fill=ACCENT2, anchor="ra")
+    draw_arrow(d, arrow_x, footer_y + 20, 44, ACCENT2)
     return canvas.convert("RGB")
 
 
 def make_slide_2(card: dict, art: Image.Image | None) -> Image.Image:
     canvas = Image.new("RGBA", (W, H), BG + (255,))
-    art_h = 840
+    art_h = 720
     if art is not None:
         canvas.paste(cover(art, (W, art_h), (0.5, 0.35)), (0, 0))
     else:
         canvas.alpha_composite(fallback_art(W, art_h), (0, 0))
     fade(canvas, (5, 8, 12), 0, 380, 170, 0)
-    fade(canvas, BG, art_h - 320, art_h, 0, 255)
+    fade(canvas, BG, art_h - 280, art_h, 0, 255)
     draw_header(canvas, card)
 
-    d = ImageDraw.Draw(canvas)
-    y = art_h - 56
     eyebrow = " · ".join(str(card.get("eyebrow") or "").upper().split(" · ")).strip()
+    fnt, lines = fit_wrapped(str(card.get("title") or ""), "impact.ttf", SAFE_X1 - SAFE_X0, 2, 92, 60)
+    title_step = int(fnt.size * 1.06)
+    y = art_h - 44
+    block_bottom = y + (56 if eyebrow else 0) + len(lines) * title_step + 10
+    ensure_contrast(
+        canvas,
+        (SAFE_X0 - 26, y - 22, SAFE_X1 + 26, min(H - 8, block_bottom)),
+        [(ACCENT2, "ACCENT2"), (INK, "INK")],
+        "slide-2 title block",
+    )
+
+    d = ImageDraw.Draw(canvas)
     if eyebrow:
-        draw_tracked(d, (64, y), eyebrow, load_font("consolab.ttf", 30), ACCENT2, tracking=3)
-        y += 62
+        draw_tracked(d, (SAFE_X0, y), eyebrow, load_font("consolab.ttf", 30), ACCENT2, tracking=3)
+        y += 56
 
-    fnt, lines = fit_wrapped(str(card.get("title") or ""), "impact.ttf", W - 128, 2, 104, 64)
     for line in lines:
-        d.text((64, y), line, font=fnt, fill=INK)
-        y += int(fnt.size * 1.06)
-    y += 34
+        d.text((SAFE_X0, y), line, font=fnt, fill=INK)
+        y += title_step
+    y += 30
 
-    d.rectangle([64, y, 64 + 90, y + 8], fill=ACCENT)
-    y += 34
+    d.rectangle([SAFE_X0, y, SAFE_X0 + 90, y + 8], fill=ACCENT)
+    y += 30
 
+    row_h, row_gap = 124, 16
+    CONTRAST_REPORT.append({
+        "label": "slide-2 fact panels",
+        "ratio": round(min(contrast_ratio(INK, PANEL), contrast_ratio(ACCENT2, PANEL)), 2),
+        "min": CONTRAST_MIN, "scrim": 0.0,
+        "pass": min(contrast_ratio(INK, PANEL), contrast_ratio(ACCENT2, PANEL)) >= CONTRAST_MIN,
+        "weakest": "ACCENT2" if contrast_ratio(ACCENT2, PANEL) < contrast_ratio(INK, PANEL) else "INK",
+    })
     for label, value in facts(card):
-        row_h = 132
-        d.rounded_rectangle([64, y, W - 64, y + row_h], radius=24, fill=PANEL + (235,))
-        d.rounded_rectangle([64, y, 78, y + row_h], radius=7, fill=ACCENT)
-        d.text((104, y + 20), label.upper(), font=load_font("consolab.ttf", 27), fill=ACCENT2)
-        vf = fit_single(value, "bahnschrift.ttf", W - 64 - 104 - 36, 56, 34, bold=True)
-        d.text((104, y + 60), value, font=vf, fill=INK)
-        y += row_h + 20
+        d.rounded_rectangle([SAFE_X0, y, SAFE_X1, y + row_h], radius=24, fill=PANEL + (235,))
+        d.rounded_rectangle([SAFE_X0, y, SAFE_X0 + 14, y + row_h], radius=7, fill=ACCENT)
+        d.text((SAFE_X0 + 38, y + 14), label.upper(), font=load_font("consolab.ttf", 26), fill=ACCENT2)
+        vf = fit_single(value, "bahnschrift.ttf", SAFE_X1 - (SAFE_X0 + 38) - 24, 52, 32, bold=True)
+        d.text((SAFE_X0 + 38, y + 50), value, font=vf, fill=INK)
+        y += row_h + row_gap
 
     line = short_line(card)
     if line:
-        y += 22
-        lf, llines = fit_wrapped(line, "bahnschrift.ttf", W - 128, 2, 50, 34)
+        y += 12
+        lf, llines = fit_wrapped(line, "bahnschrift.ttf", SAFE_X1 - SAFE_X0, 2, 44, 30)
         for ll in llines:
-            d.text((64, y), ll, font=lf, fill=AMBER)
+            d.text((SAFE_X0, y), ll, font=lf, fill=AMBER)
             y += int(lf.size * 1.3)
+    if y > SAFE_BOTTOM + 4:
+        print(f"[layout] warn: slide-2 content ends at y={y}, past safe zone {SAFE_BOTTOM}")
 
-    d.text((W - 64, H - 92), "2 / 3", font=load_font("consolab.ttf", 32), fill=(199, 213, 224, 200), anchor="ra")
+    footer_y = SAFE_BOTTOM - 40
+    d.text((SAFE_X1, footer_y), "2 / 3", font=load_font("consolab.ttf", 32), fill=(199, 213, 224, 200), anchor="ra")
     return canvas.convert("RGB")
 
 
@@ -445,36 +597,46 @@ def make_slide_3(card: dict, cta: str = "FOLLOW FOR DAILY DEALS", short_link: st
 
     d = ImageDraw.Draw(canvas)
     cx = W // 2
-    draw_tracked(d, (cx, 640), "FULL DETAILS ON", load_font("bahnschrift.ttf", 58, bold=True), SOFT, tracking=8, center=True)
+    draw_tracked(d, (cx, 590), "FULL DETAILS ON", load_font("bahnschrift.ttf", 58, bold=True), SOFT, tracking=8, center=True)
 
     name_f = load_font("impact.ttf", 190)
-    while name_f.getlength("PLAYSIGNAL") > W - 120 and name_f.size > 90:
+    while name_f.getlength("PLAYSIGNAL") > SAFE_X1 - SAFE_X0 and name_f.size > 90:
         name_f = load_font("impact.ttf", name_f.size - 6)
-    shadow_text(canvas, (cx - name_f.getlength("PLAYSIGNAL") / 2, 730), "PLAYSIGNAL", name_f, ACCENT, offset=8)
+    shadow_text(canvas, (cx - name_f.getlength("PLAYSIGNAL") / 2, 680), "PLAYSIGNAL", name_f, ACCENT, offset=8)
     d = ImageDraw.Draw(canvas)
-    d.rectangle([cx - 90, 980, cx + 90, 990], fill=ACCENT2)
+    d.rectangle([cx - 90, 930, cx + 90, 940], fill=ACCENT2)
 
     cta = cta.strip().upper() or "FOLLOW FOR DAILY DEALS"
     cf = load_font("impact.ttf", 74)
-    while cf.getlength(cta) + 150 > W - 110 and cf.size > 36:
+    while cf.getlength(cta) + 150 > SAFE_X1 - SAFE_X0 and cf.size > 36:
         cf = load_font("impact.ttf", cf.size - 2)
     tw = cf.getlength(cta)
     pill_w, pill_h = int(tw + 150), 132
-    x0, y0 = cx - pill_w // 2, 1110
+    x0, y0 = cx - pill_w // 2, 1060
     d.rounded_rectangle([x0, y0, x0 + pill_w, y0 + pill_h], radius=pill_h // 2, fill=INK)
     d.text((x0 + 56, y0 + pill_h / 2 - 2), cta, font=cf, fill=BG, anchor="lm")
     draw_arrow(d, x0 + 56 + int(tw) + 18, y0 + pill_h // 2, 46, ACCENT)
+    record_contrast(canvas, (x0 + 8, y0 + 8, x0 + pill_w - 8, y0 + pill_h - 8), [(BG, "BG on pill")], "slide-3 CTA pill")
 
     display_link = short_link or pl.short_display(pl.resolve_slug(card))
-    lf = fit_single(display_link, "consolab.ttf", W - 120, 40, 24)
-    d.text((cx, y0 + pill_h + 58), display_link, font=lf, fill=(255, 255, 255), anchor="ma")
-    d.text((cx, y0 + pill_h + 118), "Free drops · Steam deals · Streaming picks", font=load_font("bahnschrift.ttf", 34), fill=(199, 213, 224, 170), anchor="ma")
+    link_y = y0 + pill_h + 52
+    lf = fit_single(display_link, "consolab.ttf", SAFE_X1 - SAFE_X0, 40, 24)
+    record_contrast(canvas, (SAFE_X0, link_y, SAFE_X1, link_y + 52), [(INK, "INK")], "slide-3 short link")
+    d.text((cx, link_y), display_link, font=lf, fill=INK, anchor="ma")
+    tagline_y = link_y + 62
+    record_contrast(canvas, (SAFE_X0, tagline_y, SAFE_X1, tagline_y + 46), [(SOFT, "SOFT")], "slide-3 tagline")
+    d.text((cx, tagline_y), "Free drops · Steam deals · Streaming picks", font=load_font("bahnschrift.ttf", 34), fill=(199, 213, 224), anchor="ma")
 
+    title_y = 1450
     title = str(card.get("title") or "").strip()
-    d.text((cx, 1638), title, font=fit_single(title, "bahnschrift.ttf", W - 140, 44, 28, bold=True), fill=INK, anchor="ma")
+    title_f = fit_single(title, "bahnschrift.ttf", SAFE_X1 - SAFE_X0, 44, 28, bold=True)
+    record_contrast(canvas, (SAFE_X0, title_y, SAFE_X1, title_y + 54), [(INK, "INK")], "slide-3 title")
+    d.text((cx, title_y), title, font=title_f, fill=INK, anchor="ma")
     meta = " · ".join(p for p in (str(card.get("source") or "").upper(), str(card.get("badge") or "").upper()) if p)
+    meta_y = 1516
     if meta:
-        draw_tracked(d, (cx, 1708), meta, load_font("consolab.ttf", 26), ACCENT2, tracking=3, center=True)
+        record_contrast(canvas, (SAFE_X0, meta_y, SAFE_X1, meta_y + 36), [(ACCENT2, "ACCENT2")], "slide-3 meta")
+        draw_tracked(d, (cx, meta_y), meta, load_font("consolab.ttf", 26), ACCENT2, tracking=3, center=True)
     return canvas.convert("RGB")
 
 
@@ -486,6 +648,7 @@ def main() -> int:
     ap.add_argument("--hook", default="", help="override slide 1 hook")
     ap.add_argument("--cta", default="", help="override slide 3 call-to-action pill text")
     ap.add_argument("--short-slug", default="", help="override short-link slug (e.g. spyro)")
+    ap.add_argument("--ignore-check", action="store_true", help="build a private draft even if the short-form checklist fails")
     args = ap.parse_args()
 
     try:
@@ -498,6 +661,30 @@ def main() -> int:
         print(f"Could not read card from data file ({type(exc).__name__}); aborting.")
         return 1
 
+    # Short-form checklist gate: block expired cards, unverifiable numbers, and
+    # broken scripts before a single pixel is rendered.
+    issues = cc.check_card(card)
+    override = args.hook.strip()
+    if override:
+        if not cc.names_subject(override, card.get("title") or ""):
+            issues["warnings"].append("hook override does not clearly name the game/show")
+        if not cc.STAKE_RE.search(override):
+            issues["warnings"].append("hook override has no concrete stake")
+        for phrase in cc.VAGUE_PHRASES:
+            if phrase in override.lower():
+                issues["warnings"].append(f"hook override uses vague teaser phrase: '{phrase}'")
+        if "—" in override:
+            issues["errors"].append("hook override contains an em dash")
+    for item in issues["warnings"]:
+        print(f"[check] warn: {item}")
+    if issues["errors"]:
+        for item in issues["errors"]:
+            print(f"[check] FAIL: {item}")
+        if not args.ignore_check:
+            print("[check] Blocked by short-form checklist. Fix the card or pass --ignore-check for a private draft.")
+            return 2
+        print("[check] --ignore-check set: building despite failures (do not post as-is).")
+
     hook = args.hook.strip() or build_hook(card)
     art = fetch_art(card.get("image"))
     out = Path(args.out)
@@ -505,17 +692,32 @@ def main() -> int:
 
     link_slug = pl.resolve_slug(card, args.short_slug)
     short_link = pl.short_display(link_slug)
+    CONTRAST_REPORT.clear()
     slides = [make_slide_1(card, art, hook), make_slide_2(card, art), make_slide_3(card, args.cta, short_link)]
     for i, img in enumerate(slides, 1):
         img.save(out / f"slide-{i}.png", "PNG", optimize=True)
     caption = build_caption(card, short_link)
     (out / "caption.txt").write_text(caption + "\n", encoding="utf-8")
 
+    report_lines = []
+    for entry in CONTRAST_REPORT:
+        status = "PASS" if entry["pass"] else "FAIL"
+        line = (f"{status} {entry['label']}: {entry['ratio']}:1 (min {entry['min']}, scrim {entry['scrim']}, "
+                f"weakest {entry['weakest']})")
+        report_lines.append(line)
+        print(f"[contrast] {line}")
+    if report_lines:
+        (out / "contrast.txt").write_text("\n".join(report_lines) + "\n", encoding="utf-8")
+    contrast_failed = [e for e in CONTRAST_REPORT if not e["pass"]]
+
     print(f"Card: {card['title']} ({card.get('source', '')})")
     print(f"Hook: {hook}")
     print(f"Short link: {short_link}  (page: {pl.short_url(link_slug)})")
     print(f"Caption:\n{caption}")
     print(f"Wrote 3 slides + caption.txt to {out}")
+    if contrast_failed:
+        print(f"[contrast] {len(contrast_failed)} text block(s) failed contrast after max scrim; review before posting.")
+        return 3
     return 0
 
 

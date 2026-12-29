@@ -9,10 +9,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Free Games: My Time at Sandrock
 - **Status:** FREE NOW — Ends today · 11 AM ET
 - **Why it matters:** My Time at Sandrock is free on Epic Games Store right now, but the claim window closes today at 11 AM ET. Claim it once and it stays in your library for good.
-- **Hook:** Epic is giving away My Time at Sandrock, but the clock is almost out.
-- **Context:** My Time at Sandrock is free on the Epic Games Store for PC right now, and you only need to claim it once to keep it forever.
-- **Payoff:** The deadline is today, Friday, December 18 at 11 AM ET. After that the giveaway is gone, so grab it while it still costs nothing.
-- **CTA:** Open Epic Games Store and claim My Time at Sandrock before 11 AM ET.
+- **Hook:** My Time at Sandrock is free on Epic, but only until 11 AM ET.
+- **Context:** Yep, it's completely yours to keep on PC as long as you claim it before this Epic giveaway closes today.
+- **Payoff:** Today is Friday, December 18, and the cutoff is 11 AM ET. Miss that window and it goes back to full price.
+- **CTA:** Tap the link and claim it on Epic before 11 AM ET.
 - **Short link:** https://play-signal.org/my-time-at-sandrock  (play-signal.org/my-time-at-sandrock)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/my-time-at-sandrock; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/my-time-at-sandrock; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -26,10 +26,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Steam Deals: Red Dead Redemption 2
 - **Status:** −75% — Ends Jan 4
 - **Why it matters:** Red Dead Redemption 2 is down to $14.99 from $59.99 on Steam, a 75% cut. The sale ends Jan 4, so the price is temporary.
-- **Hook:** Red Dead Redemption 2 is 75% off on Steam right now.
-- **Context:** Red Dead Redemption 2 is an action adventure game about Arthur Morgan and the Van der Linde Gang, outlaws on the run across the rugged heartland.
-- **Payoff:** The price is $14.99, down from $59.99, and the deal ends Jan 4. That is the lowest it gets for a game this size, so the window matters.
-- **CTA:** Open Red Dead Redemption 2 on Steam and grab it before Jan 4.
+- **Hook:** Red Dead Redemption 2 is down to $14.99 on Steam, 75% off.
+- **Context:** It's the outlaw epic about Arthur Morgan and the Van der Linde gang, a huge open-world game you can sink hours into.
+- **Payoff:** You're paying $14.99 instead of $59.99, and the sale wraps up Jan 4. If you've been waiting on a price drop, this is a good one.
+- **CTA:** Tap the link and grab it on Steam before the sale ends Jan 4.
 - **Short link:** https://play-signal.org/red-dead-cc72  (play-signal.org/red-dead-cc72)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/red-dead-cc72; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/red-dead-cc72; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -45,10 +45,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Streaming Picks: Anne Rice's Mayfair Witches · Season 3
 - **Status:** DEC 21 — Streams Mon, Dec 21
 - **Why it matters:** Anne Rice's Mayfair Witches Season 3 premieres Monday, Dec 21 on AMC+. The show follows a neurosurgeon who learns she is heir to a family of witches.
-- **Hook:** Mayfair Witches is back for Season 3 on AMC+ next week.
-- **Context:** Anne Rice's Mayfair Witches centers on a young neurosurgeon who discovers she is the unlikely heir to a family of witches and must face a sinister presence.
-- **Payoff:** Season 3 premieres Monday, December 21 on AMC+. If you have been waiting on the family's haunted history, this is the date to mark before the week fills up.
-- **CTA:** Open AMC+ on Monday, Dec 21 and start Season 3.
+- **Hook:** Mayfair Witches Season 3 premieres Monday, Dec 21 on AMC+.
+- **Context:** The show follows a young neurosurgeon who finds out she is the heir to a family of witches, and things get dark fast.
+- **Payoff:** Season 3 lands Monday, December 21 on AMC+. If you've been waiting to see where this haunted family tree goes next, mark the date.
+- **CTA:** Tap the link and set a reminder for Monday, Dec 21 on AMC+.
 - **Short link:** https://play-signal.org/anne-rice  (play-signal.org/anne-rice)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/anne-rice; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/anne-rice; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -62,10 +62,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Patch Notes & DLC: Vampire Survivors announces Final Update that's not actually its final update because it's going to keep getting new stu
 - **Status:** DLC — Dlc · Dec 17
 - **Why it matters:** Vampire Survivors announced a Final Update expansion on Dec 17, but it is not actually the last content in development. The roguelite auto-shooter keeps getting new stuff.
-- **Hook:** Vampire Survivors says Final Update, but it is not the final update.
-- **Context:** Vampire Survivors announced a Final Update expansion on December 17, described as the start of a path to end support, with an absurd amount of stuff in it.
-- **Payoff:** The twist is that this is not the last content in development for the roguelite auto-shooter. If you stopped playing, there is still more coming after this expansion.
-- **CTA:** Read the announcement and see what is in the Final Update.
+- **Hook:** Vampire Survivors says Final Update, but it's not actually the final update.
+- **Context:** The studio announced a Final Update expansion on Dec 17, billed as the start of a path toward ending support.
+- **Payoff:** The twist is that this isn't the last content in development for the roguelite auto-shooter. If you quit playing, there is still more coming after this expansion.
+- **CTA:** Tap the link and read the full announcement on Eurogamer.
 - **Short link:** https://play-signal.org/vampire-survivors  (play-signal.org/vampire-survivors)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/vampire-survivors; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/vampire-survivors; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -81,10 +81,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Free Games: Mystery Game 3 — Holiday Sale 2026
 - **Status:** NEXT UP — Starts today · 11 AM ET
 - **Why it matters:** Epic's Holiday Sale 2026 mystery giveaway unlocks today at 11 AM ET, and the title stays secret until then. The window is 24 hours only.
-- **Hook:** Epic's next free game is still a mystery, and it unlocks today.
-- **Context:** Mystery Game 3 is part of Epic's Holiday Sale 2026 giveaway. The title stays secret until the drop unlocks, and it will be free on Epic Games Store.
-- **Payoff:** It unlocks today, Friday, December 18 at 11 AM ET, and the window is 24 hours only. Miss it and you wait for the next mystery drop.
-- **CTA:** Check the Epic free games page at 11 AM ET to see what drops.
+- **Hook:** Epic's next mystery freebie unlocks today at 11 AM ET.
+- **Context:** Nobody knows the title yet. It's part of Epic's Holiday Sale 2026 giveaway on PC, and it stays a secret until the drop goes live.
+- **Payoff:** Once it unlocks at 11 AM ET, you've got 24 hours only to claim it. Miss it and you're waiting on the next mystery drop.
+- **CTA:** Set a reminder for 11 AM ET and check Epic's free games page.
 - **Short link:** https://play-signal.org/mystery-game-3  (play-signal.org/mystery-game-3)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-3; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/mystery-game-3; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -98,10 +98,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Steam Deals: Cyberpunk 2077
 - **Status:** −70% — Ends Jan 4
 - **Why it matters:** Cyberpunk 2077 is $17.99 on Steam, down from $59.99, a 70% discount. The sale runs until Jan 4.
-- **Hook:** Cyberpunk 2077 is 70% off on Steam, and the clock is running.
-- **Context:** Cyberpunk 2077 is an open-world action-adventure RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.
-- **Payoff:** It is $17.99, down from $59.99, and the discount ends Jan 4. That is a steep cut on a full open-world RPG, so decide before the sale closes.
-- **CTA:** Open Cyberpunk 2077 on Steam and buy it before Jan 4.
+- **Hook:** Cyberpunk 2077 is $17.99 on Steam right now, 70% off.
+- **Context:** That's the full open-world RPG set in Night City, and it's a ton of game for the price of a cheap lunch.
+- **Payoff:** It's $17.99 instead of $59.99, and the deal ends Jan 4. If Night City has been on your list, this is a tough price to pass up.
+- **CTA:** Tap the link and grab Cyberpunk 2077 on Steam before Jan 4.
 - **Short link:** https://play-signal.org/cyberpunk  (play-signal.org/cyberpunk)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/cyberpunk; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/cyberpunk; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -117,10 +117,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Streaming Picks: Spidey and His Amazing Friends · Season 5
 - **Status:** TODAY — Streams today
 - **Why it matters:** Spidey and His Amazing Friends Season 5 streams today on Disney+, with episodes S5E23 and S5E24. It is a same-day watch if you follow the show.
-- **Hook:** Spidey and His Amazing Friends returns to Disney+ today.
-- **Context:** Spidey and His Amazing Friends follows Peter Parker, Miles Morales, and Gwen, also known as Ghost-Spider, as they team up with heroes like Hulk and Black Panther.
-- **Payoff:** Season 5 episodes S5E23 and S5E24 stream today on Disney+. It is a same-day drop for anyone following the show, so queue it before the day gets away.
-- **CTA:** Open Disney+ today and watch the new Spidey episodes.
+- **Hook:** Spidey and His Amazing Friends drops new episodes on Disney+ today.
+- **Context:** Season 5 continues with Peter Parker, Miles Morales, and Gwen, who team up with big heroes like Hulk and Black Panther.
+- **Payoff:** Episodes S5E23 and S5E24 are both streaming today on Disney+. If you follow the show, queue them up before the day gets away from you.
+- **CTA:** Tap the link and stream the new episodes on Disney+ today.
 - **Short link:** https://play-signal.org/spidey  (play-signal.org/spidey)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/spidey; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/spidey; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -135,9 +135,9 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 - **Status:** DLC — Dlc · Dec 17
 - **Why it matters:** Methodical Games hired CJ Cowan, a 13-year Bungie veteran, as narrative design director on its unrevealed Halo game. He worked on Halo 2, Halo 3, ODST, and Reach.
 - **Hook:** The new Halo stewards just hired a 13-year Bungie veteran.
-- **Context:** Methodical Games has brought in CJ Cowan as narrative design director on its as-yet-unrevealed Halo game. Cowan worked on Halo 2, Halo 3, ODST, and Reach.
-- **Payoff:** He spent 13 years at Bungie and led story teams on the original Destiny and The Taken King. That is a strong signal for the story side of the new Halo game.
-- **CTA:** Read the Eurogamer report for the full hiring details.
+- **Context:** Methodical Games brought in CJ Cowan as narrative design director on its unrevealed Halo game, and his resume is stacked.
+- **Payoff:** He worked on Halo 2, Halo 3, ODST, and Reach, then spent 13 years at Bungie leading story teams on the original Destiny and The Taken King.
+- **CTA:** Tap the link and read the full Eurogamer report for the details.
 - **Short link:** https://play-signal.org/methodical-games  (play-signal.org/methodical-games)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/methodical-games; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/methodical-games; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -153,10 +153,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Steam Deals: Resident Evil Requiem
 - **Status:** −43% — Ends Jan 4
 - **Why it matters:** Resident Evil Requiem is $39.89 on Steam, down from $69.99, a 43% cut. The discount ends Jan 4.
-- **Hook:** Resident Evil Requiem just dropped 43% on Steam.
-- **Context:** Resident Evil Requiem is an action adventure game that promises a heart-stopping experience built to chill you to your core. It is on sale on Steam right now.
-- **Payoff:** The price is $39.89, down from $69.99, and the deal ends Jan 4. That is a solid cut on a recent release, so the timing is worth noting.
-- **CTA:** Check Resident Evil Requiem on Steam before the Jan 4 deadline.
+- **Hook:** Resident Evil Requiem just got a 43% price cut on Steam.
+- **Context:** It's a brand-new survival horror ride that's built to scare you silly, and it's already marked down on Steam.
+- **Payoff:** You'd normally pay $69.99, but right now it's $39.89 until Jan 4. For a recent release, that's a solid chunk off, and the discount won't stick around.
+- **CTA:** Tap the link and grab it on Steam before the Jan 4 deadline.
 - **Short link:** https://play-signal.org/resident-evil  (play-signal.org/resident-evil)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/resident-evil; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/resident-evil; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -170,10 +170,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Streaming Picks: I Play Rocky
 - **Status:** #1 MOVIE — Top chart · #1 movie
 - **Why it matters:** I Play Rocky is the #1 movie on Apple TV's top movies chart. It tells how Sylvester Stallone bet everything on himself to play the lead in Rocky. Rent or buy for $24.99.
-- **Hook:** I Play Rocky is the number one movie on Apple TV right now.
-- **Context:** I Play Rocky is the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.
-- **Payoff:** It sits at number one on Apple TV's top movies chart and costs $24.99 to rent or buy. That chart spot is why it is worth a look tonight.
-- **CTA:** Open Apple TV and rent or buy I Play Rocky for $24.99.
+- **Hook:** I Play Rocky just took the number one spot on Apple TV.
+- **Context:** It's the true story of how Sylvester Stallone bet everything on himself to play the lead in Rocky, against all odds.
+- **Payoff:** You can rent or buy it for $24.99, and it's number one on Apple TV's top movies chart. That's a strong sign it's worth a movie night.
+- **CTA:** Tap the link and rent I Play Rocky on Apple TV tonight.
 - **Short link:** https://play-signal.org/rocky  (play-signal.org/rocky)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/rocky; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/rocky; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -189,10 +189,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Patch Notes & DLC: Atomic Heart: The Cube Is a Compelling, Solo-Friendly Take on Destiny | IGN Preview
 - **Status:** DLC — Dlc · Dec 17
 - **Why it matters:** IGN previewed Atomic Heart: The Cube, calling it a compelling, solo-friendly take on Destiny. Mundfish has shipped four DLC expansions and announced a sequel since 2023.
-- **Hook:** Atomic Heart: The Cube is a solo-friendly take on Destiny, per IGN.
-- **Context:** Atomic Heart: The Cube is Mundfish's multiplayer swing at translating its retro-sci-fi shooter concept. IGN previewed it and called it compelling and solo-friendly.
-- **Payoff:** Since Atomic Heart launched in 2023, Mundfish has shipped four sizable DLC expansions and announced a sequel. The Cube is the next big swing, so the preview is worth reading.
-- **CTA:** Read the IGN preview to see how The Cube plays.
+- **Hook:** Atomic Heart: The Cube is a solo-friendly spin on Destiny, and IGN has a first look.
+- **Context:** It's Mundfish's multiplayer take on its retro sci-fi shooter, and IGN's preview calls it compelling and surprisingly solo-friendly.
+- **Payoff:** Since Atomic Heart launched in 2023, Mundfish has shipped four sizable DLC expansions and announced a sequel. The Cube is next, so go read IGN's preview.
+- **CTA:** Tap the link and read the IGN preview for yourself.
 - **Short link:** https://play-signal.org/atomic-heart  (play-signal.org/atomic-heart)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/atomic-heart; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/atomic-heart; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -206,10 +206,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Steam Deals: ELDEN RING
 - **Status:** −35% — Ends Jan 4
 - **Why it matters:** ELDEN RING is $38.99 on Steam, down from $59.99, a 35% discount. The sale ends Jan 4.
-- **Hook:** ELDEN RING is 35% off on Steam right now.
-- **Context:** ELDEN RING is a critically acclaimed fantasy action RPG where you rise as Tarnished and follow grace to become an Elden Lord in the Lands Between.
-- **Payoff:** It is $38.99, down from $59.99, and the deal ends Jan 4. If you have held off on the Lands Between, this is a cheaper way in.
-- **CTA:** Open ELDEN RING on Steam and buy it before Jan 4.
+- **Hook:** ELDEN RING is 35% off on Steam, down to $38.99.
+- **Context:** It's the massive fantasy action RPG where you rise as Tarnished and chase grace through the Lands Between.
+- **Payoff:** You're paying $38.99 instead of $59.99, and the sale ends Jan 4. If you've been holding off on the Lands Between, this is a cheaper way in.
+- **CTA:** Tap the link and grab ELDEN RING on Steam before the Jan 4 deadline.
 - **Short link:** https://play-signal.org/elden-ring  (play-signal.org/elden-ring)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/elden-ring; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/elden-ring; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -225,10 +225,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Streaming Picks: Only Murders in the Building · S6E5
 - **Status:** DEC 22 — Streams Tue, Dec 22
 - **Why it matters:** Only Murders in the Building S6E5 streams Tuesday, Dec 22 on Hulu. The show follows three New Yorkers who solve true crime in their own building.
-- **Hook:** Only Murders in the Building has a new episode on Hulu Tuesday.
-- **Context:** Only Murders in the Building follows three New Yorkers with a mutual interest in solving true crime, though they limit their amateur sleuthing to murders in their building.
-- **Payoff:** Episode S6E5 streams Tuesday, December 22 on Hulu. It is the next piece of the season, so catch up before the holiday week gets busy.
-- **CTA:** Open Hulu on Tuesday, Dec 22 and watch S6E5.
+- **Hook:** Only Murders in the Building returns with a new episode Tuesday on Hulu.
+- **Context:** It's the comedy mystery show about three New Yorkers who get way too invested in solving true crime in their own building.
+- **Payoff:** Episode S6E5 drops Tuesday, December 22 on Hulu. It's the next piece of the season, so catch up before the holiday week swallows your watchlist.
+- **CTA:** Tap the link and queue S6E5 on Hulu for Tuesday night.
 - **Short link:** https://play-signal.org/only-murders  (play-signal.org/only-murders)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/only-murders; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/only-murders; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -242,10 +242,10 @@ _Generated from `data.json` (snapshot 2026-12-18T06:45:05Z). Refresh data every 
 ### Patch Notes & DLC: Dota 2
 - **Status:** MAJOR UPDATE — Patched Dec 9
 - **Why it matters:** Dota 2 added a new combined hero, BEX & BOGG, in a major update on Dec 9. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer.
-- **Hook:** Dota 2 has a new combined hero: BEX & BOGG.
-- **Context:** Dota 2's major update on December 9 introduced BEX & BOGG. Bex is a junior witch second class who summoned Bogg Shuggoth, the World Devourer, into our world.
-- **Payoff:** The joke is that Bogg only wanted to devour her friendship. It is Dota's newest combined hero, so if you play the game, the patch notes are worth a read.
-- **CTA:** Open the Dota 2 patch notes and check out BEX & BOGG.
+- **Hook:** Dota 2 just added a new combined hero called BEX & BOGG.
+- **Context:** The hero arrived in the major update on Dec 9. Bex is a junior witch who summoned Bogg Shuggoth, the World Devourer, into our world.
+- **Payoff:** The running joke is that Bogg only wanted to devour her friendship. It's Dota's newest combined hero, so if you play, the patch notes are worth a skim.
+- **CTA:** Tap the link and read the Dota 2 patch notes.
 - **Short link:** https://play-signal.org/dota  (play-signal.org/dota)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/dota; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/dota; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live

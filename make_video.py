@@ -10,12 +10,20 @@ Quick use:
     py make_video.py --id steam-996580 --hook "SPYRO 90% OFF" --script "..."
     py make_video.py --auto --slot morning --override my_edit.json --force
 
+Record your own voiceover (any audio file ffmpeg can read: wav, m4a, mp3):
+    py make_video.py --id steam-1174180 --voice-file path/to/take.m4a --script "exact words you read" --force
+Pass --voice-words words.json if you have word timings (same shape as vo.json).
+Otherwise captions align with local faster-whisper when available (install it in
+the active Python or set PLAYSIGNAL_WHISPER_PYTHON / PLAYSIGNAL_WHISPER_DIR),
+and fall back to estimated timing with a warning. No TTS is called when
+--voice-file (or queue field "voice_file") is set.
+
 On-the-fly edits: create/edit the slot queue file
     ~/Videos/playsignal/queue/YYYY-MM-DD-<slot>.json
 then rerun the same command with --force. Any field can be overridden:
 cardId, title, script, hook, pill, subline, cta, caption, hashtags, voice,
 rate, pitch, music, music_volume, trailer, clip_starts, out_name, date_label,
-badge_label, headline, headline_left, headline_right.
+badge_label, headline, headline_left, headline_right, voice_file, voice_words.
 
 Needs: Pillow, edge-tts, ffmpeg/ffprobe on PATH.
 """
@@ -50,9 +58,13 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 import playsignal_links as pl
 ASSETS = Path.home() / "Videos" / "playsignal"
+AUDIO_DIR = Path(os.environ.get("PLAYSIGNAL_AUDIO_DIR") or ASSETS)
 QUEUE_DIR = ASSETS / "queue"
 TRAILERS = ASSETS / "trailers"
-MUSIC_DIR = ASSETS / "music" / "tracks"
+MUSIC_DIR = AUDIO_DIR / "music" / "tracks"
+SFX_DIR = AUDIO_DIR / "sfx"
+AUDIO_MANIFEST = AUDIO_DIR / "audio-library.json"
+SFX_ROLES = ("whoosh", "tap", "chime", "click")
 TRACKER = ASSETS / "video-built.json"
 W, H = 1080, 1920
 ORANGE = (255, 109, 0)
@@ -377,6 +389,122 @@ def make_voice(text: str, mp3: Path, words_json: Path, voice: str, rate: str, pi
     return json.loads(words_json.read_text(encoding="utf-8"))
 
 
+# ------------------------------------------------- recorded voice support ---
+_WHISPER_SNIPPET = (
+    "import json, os, sys\n"
+    "from faster_whisper import WhisperModel\n"
+    "audio = sys.argv[1]\n"
+    "kw = {'device': 'cpu', 'compute_type': 'int8'}\n"
+    "model_dir = (os.environ.get('PLAYSIGNAL_WHISPER_DIR') or '').strip()\n"
+    "if model_dir:\n"
+    "    kw['download_root'] = model_dir\n"
+    "model = WhisperModel(os.environ.get('PLAYSIGNAL_WHISPER_MODEL') or 'base.en', **kw)\n"
+    "segments, _ = model.transcribe(audio, word_timestamps=True)\n"
+    "out = []\n"
+    "for seg in segments:\n"
+    "    for w in (seg.words or []):\n"
+    "        text = (w.word or '').strip()\n"
+    "        if text:\n"
+    "            out.append({'w': text, 's': round(float(w.start), 2), 'e': round(float(w.end), 2)})\n"
+    "print('WORDS_JSON=' + json.dumps(out))\n"
+)
+
+
+def transcribe_words(audio_path: Path) -> list[dict] | None:
+    """Word-level caption timings for a recorded take. Returns None if unavailable."""
+    try:
+        from faster_whisper import WhisperModel  # type: ignore
+    except Exception:
+        WhisperModel = None  # noqa: N806
+    if WhisperModel is not None:
+        try:
+            kw = {"device": "cpu", "compute_type": "int8"}
+            model_dir = (os.environ.get("PLAYSIGNAL_WHISPER_DIR") or "").strip()
+            if model_dir:
+                kw["download_root"] = model_dir
+            model = WhisperModel(os.environ.get("PLAYSIGNAL_WHISPER_MODEL") or "base.en", **kw)
+            segments, _ = model.transcribe(str(audio_path), word_timestamps=True)
+            words = []
+            for seg in segments:
+                for w in (seg.words or []):
+                    text = (w.word or "").strip()
+                    if text:
+                        words.append({"w": text, "s": round(float(w.start), 2), "e": round(float(w.end), 2)})
+            return words or None
+        except Exception as exc:
+            print(f"[voice] Whisper alignment failed ({type(exc).__name__}); trying fallback")
+    helper = (os.environ.get("PLAYSIGNAL_WHISPER_PYTHON") or "").strip()
+    if helper and Path(helper).exists():
+        try:
+            r = subprocess.run([helper, "-c", _WHISPER_SNIPPET, str(audio_path)], capture_output=True, text=True,
+                               encoding="utf-8", errors="replace", timeout=240)
+            for line in reversed((r.stdout or "").splitlines()):
+                if line.startswith("WORDS_JSON="):
+                    words = json.loads(line[len("WORDS_JSON="):])
+                    if words:
+                        return words
+        except Exception as exc:
+            print(f"[voice] external Whisper alignment failed ({type(exc).__name__})")
+    return None
+
+
+def estimate_words(text: str, duration: float) -> list[dict]:
+    """Proportional caption timings used only when real alignment is unavailable."""
+    tokens = [t for t in re.split(r"\s+", re.sub(r"\s+", " ", str(text or "")).strip()) if t]
+    if not tokens or duration <= 0:
+        return []
+    weights = [max(1, len(re.sub(r"[^A-Za-z0-9]", "", tok)) + 1) for tok in tokens]
+    total_w = float(sum(weights))
+    t, words = 0.0, []
+    for tok, weight in zip(tokens, weights):
+        span = duration * weight / total_w
+        words.append({"w": tok, "s": round(t, 2), "e": round(t + span * 0.94, 2)})
+        t += span
+    return words
+
+
+def prepare_recorded_voice(src: Path, work: Path, script: str, words_path: str = "") -> tuple[list[dict], str]:
+    """Normalize a recorded take to work/vo.mp3 and return (words, timing_source)."""
+    if not src.exists() or src.stat().st_size < 1024:
+        raise RuntimeError(f"recorded voice file missing or too small: {src.name}")
+    mp3 = work / "vo.mp3"
+    r = subprocess.run(
+        ["ffmpeg", "-y", "-v", "error", "-i", str(src), "-vn", "-ac", "1", "-ar", "48000",
+         "-c:a", "libmp3lame", "-b:a", "192k", str(mp3)],
+        capture_output=True, text=True, timeout=180,
+    )
+    if r.returncode != 0 or not mp3.exists() or mp3.stat().st_size < 2000:
+        raise RuntimeError("could not decode recorded voice file")
+    dur = probe_duration(mp3)
+    if dur < 1.0:
+        raise RuntimeError("recorded voice file is shorter than 1 second")
+    words, source = None, "estimated"
+    if words_path:
+        wp = Path(words_path)
+        if wp.exists():
+            try:
+                loaded = json.loads(wp.read_text(encoding="utf-8"))
+                if isinstance(loaded, list) and loaded and all(isinstance(w, dict) and w.get("w") for w in loaded):
+                    words, source = loaded, "voice-words-json"
+                else:
+                    print(f"[voice] {wp.name} has no usable word timings; ignoring")
+            except Exception as exc:
+                print(f"[voice] could not read {wp.name} ({type(exc).__name__}); ignoring")
+    if not words:
+        found = transcribe_words(mp3)
+        if found:
+            words, source = found, "whisper"
+    if not words:
+        words, source = estimate_words(script, dur), "estimated"
+    # Warn if the aligned word count is far from the script word count.
+    script_tokens = re.findall(r"[A-Za-z0-9]+", script)
+    if source != "estimated" and script_tokens:
+        got = sum(len(re.findall(r"[A-Za-z0-9]+", str(w["w"]))) for w in words)
+        if abs(got - len(script_tokens)) > max(3, int(len(script_tokens) * 0.22)):
+            print(f"[voice] warn: transcript has {got} words but the script has {len(script_tokens)}; caption timing may not match")
+    return words, source
+
+
 def probe_duration(path: Path) -> float:
     out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)])
     return float(out.decode().strip())
@@ -568,9 +696,56 @@ def apply_overrides(card: dict, ov: dict) -> tuple[dict, dict]:
             f"{str(card.get('source') or '').strip()} · {dl}" if card.get("source") else dl
         ),
         "hook": ov.get("hook") or str(card.get("title") or "").upper(),
-        "script": ov.get("script") or default_script(card),
+        "script": ov.get("script") or pitch_script(card),
     }
     return c, spec
+
+
+def pitch_script(card: dict) -> str:
+    """Prefer the card's human-voice Quick Pitch beats for the voiceover script."""
+    pitch = card.get("pitch") if isinstance(card.get("pitch"), dict) else {}
+    beats = [str(pitch.get(key) or "").strip() for key in ("hook", "context", "payoff", "cta")]
+    if all(beats):
+        return " ".join(beats)
+    return default_script(card)
+
+
+# ------------------------------------------------------- music + SFX library --
+def load_audio_manifest() -> dict:
+    try:
+        raw = json.loads(AUDIO_MANIFEST.read_text(encoding="utf-8"))
+        if isinstance(raw, dict):
+            return {"music": dict(raw.get("music") or {}), "sfx": dict(raw.get("sfx") or {})}
+    except Exception:
+        pass
+    return {"music": {}, "sfx": {}}
+
+
+def audio_credit(manifest: dict, kind: str, filename: str) -> str:
+    meta = (manifest.get(kind) or {}).get(filename) or {}
+    if not meta:
+        return "license not recorded (register with: py audio_tools.py add ...)"
+    if str(meta.get("attribution") or "").strip():
+        return str(meta["attribution"]).strip()
+    bits = [str(meta.get("title") or filename)]
+    if meta.get("artist"):
+        bits.append(f"by {meta['artist']}")
+    tail = " / ".join(str(x) for x in (meta.get("source"), meta.get("license")) if x)
+    if meta.get("source_url"):
+        tail = (tail + " " if tail else "") + str(meta["source_url"])
+    return " ".join(bits) + (f" ({tail})" if tail else "")
+
+
+def pick_sfx(role: str, seed: str = "") -> Path | None:
+    """Deterministically choose an SFX file whose stem starts with the role prefix."""
+    if not SFX_DIR.exists():
+        return None
+    files = sorted(p for p in SFX_DIR.iterdir()
+                   if p.is_file() and p.suffix.lower() in {".mp3", ".wav", ".ogg", ".m4a", ".aac", ".flac"}
+                   and (p.stem.lower() == role.lower() or p.stem.lower().startswith(role.lower() + "_")))
+    if not files:
+        return None
+    return files[sum(ord(ch) for ch in seed) % len(files)]
 
 
 def build_caption(card: dict, spec: dict, ov: dict) -> tuple[str, str]:
@@ -661,7 +836,10 @@ def main() -> int:
     ap.add_argument("--cta", default="")
     ap.add_argument("--music", default="")
     ap.add_argument("--no-music", action="store_true")
+    ap.add_argument("--no-sfx", action="store_true", help="disable automatic sound effects")
     ap.add_argument("--voice", default="")
+    ap.add_argument("--voice-file", default="", help="path to a recorded voiceover audio file (skips TTS)")
+    ap.add_argument("--voice-words", default="", help="optional JSON word timings for the recorded voice file")
     ap.add_argument("--rate", default="")
     ap.add_argument("--trailer", default="")
     ap.add_argument("--out-name", default="")
@@ -684,12 +862,15 @@ def main() -> int:
     if not isinstance(ov, dict):
         ov = {}
     for key, val in (("hook", args.hook), ("script", args.script), ("cta", args.cta), ("music", args.music),
-                     ("voice", args.voice), ("rate", args.rate), ("trailer", args.trailer), ("out_name", args.out_name),
+                     ("voice", args.voice), ("voice_file", args.voice_file), ("voice_words", args.voice_words),
+                     ("rate", args.rate), ("trailer", args.trailer), ("out_name", args.out_name),
                      ("short_slug", args.short_slug)):
         if val:
             ov[key] = val
     if args.no_music:
         ov["music"] = None
+    if args.no_sfx:
+        ov["sfx"] = False
 
     try:
         data = json.loads(Path(args.data).read_text(encoding="utf-8"))
@@ -756,16 +937,32 @@ def main() -> int:
     art = fetch_image(ccard.get("image"), work / "art.jpg")
     art.save(work / "art.png")
 
-    # 2) voiceover
+    # 2) voiceover (recorded take when --voice-file / "voice_file" is set, else TTS)
     voice = ov.get("voice") or VOICE
     rate = ov.get("rate") or "+15%"
     pitch = ov.get("pitch") or "-4Hz"
     script = re.sub(r"\s+", " ", spec["script"]).strip()
-    try:
-        words = make_voice(script, work / "vo.mp3", work / "vo.json", voice, rate, pitch)
-    except Exception as exc:
-        print(f"[voice] failed ({type(exc).__name__}: {exc}); aborting without touching existing output.")
-        return 1
+    voice_file = str(ov.get("voice_file") or "").strip()
+    voice_source = "tts"
+    if voice_file:
+        vp = Path(voice_file)
+        if not vp.is_absolute():
+            vp = ASSETS / vp
+        try:
+            words, timing_source = prepare_recorded_voice(vp, work, script, str(ov.get("voice_words") or ""))
+        except Exception as exc:
+            print(f"[voice] recorded file failed ({type(exc).__name__}: {exc}); aborting without touching existing output.")
+            return 1
+        voice_source = f"recorded ({vp.name}, captions: {timing_source})"
+        if timing_source == "estimated":
+            print("[voice] WARN: caption timing is estimated from script length; check captions-*.srt or pass --voice-words")
+        print(f"[voice] using recorded voice: {vp.name} [{timing_source}]")
+    else:
+        try:
+            words = make_voice(script, work / "vo.mp3", work / "vo.json", voice, rate, pitch)
+        except Exception as exc:
+            print(f"[voice] failed ({type(exc).__name__}: {exc}); aborting without touching existing output.")
+            return 1
     vo_dur = probe_duration(work / "vo.mp3")
     total = round(LEAD + vo_dur + TAIL, 2)
     intro = round(max(2.8, min(4.4, total * 0.20)), 2)
@@ -846,6 +1043,7 @@ def main() -> int:
         fc.append("[cat]null[v]")
 
     # audio
+    manifest = load_audio_manifest()
     music_file = ov.get("music")
     if music_file is None and "music" not in ov and not args.no_music:
         music_file = DEFAULT_MUSIC.get(slot or "midday")
@@ -859,14 +1057,49 @@ def main() -> int:
         else:
             print(f"[music] missing {mp}; continuing without music")
     vol = float(ov.get("music_volume", 0.12))
+
+    # SFX cues follow visible actions only: card lands, scene move, end card lands.
+    sfx_volume = float(ov.get("sfx_volume", 0.30))
+    sfx_on = ov.get("sfx", True) is not False and not args.no_sfx
+    sfx_cues: list[dict] = []
+    if sfx_on and sfx_volume > 0:
+        plan = [
+            ("tap", 0.18, sfx_volume * 0.75),
+            ("whoosh", intro, sfx_volume),
+            ("chime", min(total - 0.2, intro + mid), sfx_volume * 1.05),
+        ]
+        for role, at, cue_vol in plan:
+            path = pick_sfx(role, f"{card_id}:{slug}")
+            if path is None:
+                continue
+            sfx_cues.append({"role": role, "path": path, "t": round(max(0.0, at), 2), "volume": round(cue_vol, 3)})
+    for cue in sfx_cues:
+        print(f"[sfx] {cue['role']}: {cue['path'].name} @ {cue['t']:.2f}s vol={cue['volume']}")
+
     fc.append(f"[3:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay={int(LEAD * 1000)}:all=1,apad,atrim=0:{total},asetpts=PTS-STARTPTS,loudnorm=I=-15:TP=-1.5:LRA=13,aresample=48000[vo]")
+    next_input = 4
     if music_path:
+        music_index = next_input
+        next_input += 1
         fade_out = max(0.0, total - 1.4)
         fc.append(
-            f"[4:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,aloop=loop=-1:size=2147483647,atrim=0:{total},"
+            f"[{music_index}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,aloop=loop=-1:size=2147483647,atrim=0:{total},"
             f"asetpts=PTS-STARTPTS,loudnorm=I=-20:TP=-2:LRA=11,volume={vol},afade=t=in:st=0:d=0.6,afade=t=out:st={fade_out:.2f}:d=1.4[m]"
         )
-        fc.append("[vo][m]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.89[a]")
+    sfx_labels = []
+    for j, cue in enumerate(sfx_cues):
+        idx = next_input
+        next_input += 1
+        cue["index"] = idx
+        delay_ms = int(round(cue["t"] * 1000))
+        fc.append(
+            f"[{idx}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,atrim=0:1.5,asetpts=PTS-STARTPTS,"
+            f"volume={cue['volume']},adelay={delay_ms}:all=1,apad,atrim=0:{total}[s{j}]"
+        )
+        sfx_labels.append(f"[s{j}]")
+    mix_labels = ["[vo]"] + (["[m]"] if music_path else []) + sfx_labels
+    if len(mix_labels) > 1:
+        fc.append("".join(mix_labels) + f"amix=inputs={len(mix_labels)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,alimiter=limit=0.89[a]")
     else:
         fc.append("[vo]alimiter=limit=0.89[a]")
     graph = work / "filter.txt"
@@ -881,6 +1114,8 @@ def main() -> int:
     cmd += ["-loop", "1", "-t", str(end_dur + 0.5), "-r", "30", "-i", str(work / "endcard.png"), "-i", str(work / "vo.mp3")]
     if music_path:
         cmd += ["-i", str(music_path)]
+    for cue in sfx_cues:
+        cmd += ["-i", str(cue["path"])]
     tmp_out = work / f"out-{os.getpid()}.mp4"
     cmd += ["-/filter_complex", str(graph), "-map", "[v]", "-map", "[a]", "-t", str(total),
             "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", "30",
@@ -899,7 +1134,15 @@ def main() -> int:
             shutil.copy2(final_path, backup)
         except OSError:
             pass
-    tmp_out.replace(final_path)
+    try:
+        tmp_out.replace(final_path)
+    except OSError:
+        # Work dir and output dir can sit on different volumes (e.g. custom --out-dir).
+        shutil.copy2(tmp_out, final_path)
+        try:
+            tmp_out.unlink()
+        except OSError:
+            pass
 
     # 7) sidecar files
     srt_lines = []
@@ -927,6 +1170,14 @@ def main() -> int:
     first_line = body.splitlines()[0] if body else spec["title"]
     yt_title = f"{spec['title']} — {spec.get('subline') or ''} #Shorts".replace("  ", " ").strip()
     facts_txt = "\n".join(f"- {k.title()}: {v}" for k, v in fact_map(card).items())
+    music_credit = audio_credit(manifest, "music", music_path.name) if music_path else "No music track used."
+    if sfx_cues:
+        sfx_lines = "\n".join(
+            f"- {cue['role']}: {cue['path'].name} @ {cue['t']:.2f}s (vol {cue['volume']}) | {audio_credit(manifest, 'sfx', cue['path'].name)}"
+            for cue in sfx_cues
+        )
+    else:
+        sfx_lines = "- none (add files to sfx/ named whoosh_*, tap_*, chime_*, click_* or run audio_tools.py)"
     kit = f"""PLAYSIGNAL — VIDEO ({slot or 'manual'}) — {spec['date_label']}
 Card: {spec['title']} ({card.get('source', '')})
 Video: {final_path.name}  (1080x1920, {total:.2f}s, 30fps)
@@ -937,6 +1188,7 @@ Short slug: {link_slug}  (override with --short-slug or "short_slug" in the queu
 VOICEOVER SCRIPT
 ----------------
 {script}
+Voice source: {voice_source}
 
 POST CAPTION (shared body)
 --------------------------
@@ -978,13 +1230,19 @@ FACTS
 
 MUSIC
 -----
-{music_path.name if music_path else 'none'} (CC0 / public domain unless noted)
+{music_path.name if music_path else 'none'}
+{music_credit}
+
+SFX
+---
+{sfx_lines}
+Full library credits: {AUDIO_DIR / 'AUDIO_CREDITS.md'}
 
 ON-THE-FLY EDIT
 ---------------
 Edit ~/Videos/playsignal/queue/{today}-{slot or 'morning'}.json
 then rerun: py make_video.py --auto --slot {slot or 'morning'} --force
-or pass --hook / --script / --cta / --short-slug / --no-music / --override <file>.
+or pass --hook / --script / --cta / --short-slug / --voice-file <recording> / --no-music / --no-sfx / --override <file>.
 
 POST-PUBLISH CHECKLIST
 ----------------------

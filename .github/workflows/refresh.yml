@@ -46,6 +46,10 @@ jobs:
           python build_short_links.py
           python build_short_links.py --check
 
+      - name: Short-form checklist report (non-blocking)
+        continue-on-error: true
+        run: python content_check.py
+
       - name: Commit updated data, calendar, and short links
         run: |
           git add data.json CONTENT_CALENDAR.md links.json robots.txt sitemap.xml index.html
