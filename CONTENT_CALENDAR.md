@@ -1,179 +1,126 @@
 # PlaySignal — 7-Day Posting Calendar
 
-_Generated from `data.json` (snapshot 2026-12-17T12:39:42Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
+_Generated from `data.json` (snapshot 2026-12-19T18:39:50Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
 
 **How to use:** open a card on the site → Quick Pitch → Copy script → film/record with voiceover → post with the short link below (`play-signal.org/<deal>`). Displayed links stay clean; tracking runs on the short-link page and platform entry redirects.
 
-## Day 1 — Thursday, Dec 17
+## Day 1 — Sunday, Dec 20
 
-### Free Games: Skull and Bones Deluxe Edition
-- **Status:** FREE NOW — Ends today · 11 AM ET
-- **Why it matters:** Epic is giving away Skull and Bones Deluxe Edition free on PC. Claim it before 11 AM ET today and it stays in your library for good.
-- **Hook:** Epic is giving away Skull and Bones Deluxe Edition, but only until 11 AM ET today.
-- **Context:** The Deluxe Edition of Skull and Bones is free on the Epic Games Store for PC players right now.
-- **Payoff:** Claim it once before the 11 AM ET cutoff and the game is yours to keep forever. After that, the window closes and you pay.
-- **CTA:** Open Epic and claim Skull and Bones Deluxe Edition before 11 AM ET.
-- **Short link:** https://play-signal.org/skull-and-bones  (play-signal.org/skull-and-bones)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/skull-and-bones; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/skull-and-bones; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/skull-and-bones; bio link = https://play-signal.org/instagram
-- **Source:** https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition
+### Free Games: 1000xRESIST
+- **Status:** FREE NOW — Ends tomorrow · 11 AM ET
+- **Why it matters:** Epic Games Store is giving away 1000xRESIST free until Sun, Dec 20 · 11 AM ET. Claim it once and it is yours to keep.
+- **Hook:** 1000xRESIST is free on the Epic Games Store right now, and it is yours to keep.
+- **Context:** The current Epic giveaway is 1000xRESIST. The claim deadline is Sun, Dec 20 · 11 AM ET.
+- **Payoff:** That is zero dollars with no catch beyond the clock. Claim it once and it stays in your library for good.
+- **CTA:** Open Epic, claim it, and send this to a friend who loves free games.
+- **Short link:** https://play-signal.org/mystery-game-5569  (play-signal.org/mystery-game-5569)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-5569; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/mystery-game-5569; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/mystery-game-5569; bio link = https://play-signal.org/instagram
+- **Source:** https://store.epicgames.com/en-US/p/1000xresist-fd0537
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Steam Deals: Spyro Reignited Trilogy
-- **Status:** −90% — Ends today · 1 PM ET
-- **Why it matters:** Spyro Reignited Trilogy is 90% off at $3.99 on Steam, down from $39.99. The flash deal ends at 1 PM ET today, so act fast.
-- **Hook:** Spyro Reignited Trilogy is 90% off on Steam, but the deal dies at 1 PM ET.
-- **Context:** The bundle packs remastered versions of the original three Spyro games in HD, including Spyro the Dragon and Ripto's Rage.
-- **Payoff:** You pay $3.99 instead of $39.99, a 90% cut. That price only lasts until 1 PM ET today, so don't sit on it.
-- **CTA:** Open Steam and grab Spyro Reignited Trilogy before 1 PM ET.
-- **Short link:** https://play-signal.org/spyro  (play-signal.org/spyro)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/spyro; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/spyro; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/spyro; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/996580/
+### Steam Deals: Red Dead Redemption 2
+- **Status:** −75% — Ends Jan 4
+- **Why it matters:** Red Dead Redemption 2 is 75% off on Steam: $14.99 instead of $59.99. Arthur Morgan and the Van der Linde Gang are outlaws on the run. With federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive. Ends Jan 4.
+- **Hook:** Red Dead Redemption 2 is down to $14.99 on Steam with 75% off off.
+- **Context:** Red Dead Redemption 2 is on sale on Steam at $14.99 · was $59.99. Arthur Morgan and the Van der Linde Gang are outlaws.
+- **Payoff:** 75% off off lasts until Jan 4. That is the current Steam price, and it can reset when the timer runs out.
+- **CTA:** Open Steam, check the deal, and grab it before the price resets.
+- **Short link:** https://play-signal.org/red-dead-cc72  (play-signal.org/red-dead-cc72)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/red-dead-cc72; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/red-dead-cc72; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/red-dead-cc72; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/1174180/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 2 — Friday, Dec 18
+## Day 2 — Monday, Dec 21
 
-### Streaming Picks: Ted: The Animated Series · Season 1
-- **Status:** TODAY — Streams today
-- **Why it matters:** Ted: The Animated Series Season 1 premieres on Peacock today with 8 episodes. It is a sequel to the Ted and Ted 2 films.
-- **Hook:** Ted: The Animated Series premieres on Peacock today with 8 episodes.
-- **Context:** It is a sequel to the Ted and Ted 2 films, set twelve years later, with John and Ted as neighbors, both with families and dead-end jobs.
-- **Payoff:** The full first season of 8 episodes streams today on Peacock. It follows the two lovable stoners enabling each other's bad ideas about marriage and parenting.
-- **CTA:** Open Peacock today and start Ted: The Animated Series.
-- **Short link:** https://play-signal.org/ted  (play-signal.org/ted)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/ted; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/ted; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/ted; bio link = https://play-signal.org/instagram
-- **Source:** https://www.tvmaze.com/shows/84576/ted-the-animated-series
+### Streaming Picks: Anne Rice's Mayfair Witches · Season 3
+- **Status:** DEC 21 — Streams Mon, Dec 21
+- **Why it matters:** Anne Rice's Mayfair Witches arrives on AMC+ on Mon, Dec 21. Season 3 premieres. Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of…
+- **Hook:** Anne Rice's Mayfair Witches · Season 3 is one of the streaming picks worth your attention right now.
+- **Context:** Anne Rice's Mayfair Witches · Season 3 is featured on AMC+. Anne Rice's Mayfair Witches centers on an intuitive young neurosurgeon who discovers that she.
+- **Payoff:** Anne Rice's Mayfair Witches streams Mon, Dec 21 on AMC+. Add it to your watchlist before the group chat moves on.
+- **CTA:** Open the link, add it to your watchlist, and send this to your watch buddy.
+- **Short link:** https://play-signal.org/anne-rice  (play-signal.org/anne-rice)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/anne-rice; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/anne-rice; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/anne-rice; bio link = https://play-signal.org/instagram
+- **Source:** https://www.tvmaze.com/shows/59249/anne-rices-mayfair-witches
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Patch Notes & DLC: Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take 
-- **Status:** DLC — Dlc · Dec 16
-- **Why it matters:** Paradox released a promised update to Crusader Kings 3's Silk & Silver expansion on Dec 16, 2026. It rewrites events the game's director had used AI to slap together.
-- **Hook:** Crusader Kings 3 just rewrote the Silk & Silver events its director made with AI.
-- **Context:** Game director Alexander Oltner revealed the merchant-themed expansion included text he had slapped together with help from genAI, after players had already sunk hours in.
-- **Payoff:** Paradox released a previously promised update on Dec 16, 2026 that rewrites those Silk & Silver events. It follows the Pope-themed DLC By God Alone.
-- **CTA:** Read the announcement and check the new Silk & Silver update.
-- **Short link:** https://play-signal.org/crusader-kings  (play-signal.org/crusader-kings)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/crusader-kings; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/crusader-kings; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/crusader-kings; bio link = https://play-signal.org/instagram
-- **Source:** https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust
+### Patch Notes & DLC: New Halo Movie And Warcraft TV Series Announced By Skydance
+- **Status:** DLC — Dlc · Dec 19
+- **Why it matters:** GameSpot reports: New Halo Movie And Warcraft TV Series Announced By Skydance. Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the…
+- **Hook:** New Halo Movie And Warcraft TV Series Announced By Skydance is making waves in the games world right now.
+- **Context:** GameSpot reports on New Halo Movie And Warcraft TV Series Announced By Skydance. Skydance and Xbox announced a deal on Friday to expand their existing partnership.
+- **Payoff:** The story landed on Dec 19, 2026. Check the full announcement before it gets buried in your feed.
+- **CTA:** Open the announcement and see what is coming next.
+- **Short link:** https://play-signal.org/halo-movie  (play-signal.org/halo-movie)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/halo-movie; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/halo-movie; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/halo-movie; bio link = https://play-signal.org/instagram
+- **Source:** https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 3 — Saturday, Dec 19
+## Day 3 — Tuesday, Dec 22
 
-### Free Games: Mystery Game 2 — Holiday Sale 2026
-- **Status:** NEXT UP — Starts today · 11 AM ET
-- **Why it matters:** Epic's next free game is still a mystery and unlocks at 11 AM ET today. The window is 24 hours only, so check back fast.
-- **Hook:** Epic's next free game is a mystery, and it unlocks at 11 AM ET today.
-- **Context:** The title stays secret until the giveaway goes live on the Epic Games Store. Nobody knows what it is yet.
-- **Payoff:** It unlocks at 11 AM ET and the window is 24 hours only. Miss it and the mystery stays a mystery for you.
-- **CTA:** Open Epic's free games page at 11 AM ET and see what drops.
-- **Short link:** https://play-signal.org/mystery  (play-signal.org/mystery)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/mystery; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/mystery; bio link = https://play-signal.org/instagram
+### Free Games: Mystery Game 5 — Holiday Sale 2026
+- **Status:** NEXT UP — Starts tomorrow · 11 AM ET
+- **Why it matters:** Epic's next mystery giveaway unlocks Sun, Dec 20 · 11 AM ET and stays free for 24 hours only. Nobody knows the title yet.
+- **Hook:** Epic's next giveaway is Mystery Game 5 — Holiday Sale 2026, and the clock is already ticking.
+- **Context:** Mystery Game 5 — Holiday Sale 2026 unlocks on Epic soon. The unlock time is Sun, Dec 20 · 11 AM ET.
+- **Payoff:** The listing says 24 hours only, so there is not much time to claim it. Set a reminder now.
+- **CTA:** Open Epic, claim it, and send this to a friend who loves free games.
+- **Short link:** https://play-signal.org/mystery-game-5a1d  (play-signal.org/mystery-game-5a1d)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-5a1d; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/mystery-game-5a1d; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/mystery-game-5a1d; bio link = https://play-signal.org/instagram
 - **Source:** https://store.epicgames.com/en-US/free-games
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Steam Deals: Red Dead Redemption
-- **Status:** −60% — Ends today · 1 PM ET
-- **Why it matters:** Red Dead Redemption is 60% off at $19.99 on Steam, down from $49.99. The flash deal ends at 1 PM ET today.
-- **Hook:** Red Dead Redemption is 60% off on Steam, ending at 1 PM ET today.
-- **Context:** This is the PC debut of the predecessor to Red Dead Redemption 2, following former outlaw John Marston as he hunts the Van der Linde Gang.
-- **Payoff:** It drops to $19.99 from $49.99, a 60% cut. That price ends at 1 PM ET today, so the window is short.
-- **CTA:** Open Steam and pick up Red Dead Redemption before 1 PM ET.
-- **Short link:** https://play-signal.org/red-dead  (play-signal.org/red-dead)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/red-dead; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/red-dead; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/red-dead; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/2668510/
+### Steam Deals: Cyberpunk 2077
+- **Status:** −70% — Ends Jan 4
+- **Why it matters:** Cyberpunk 2077 is 70% off on Steam: $17.99 instead of $59.99. Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification. Ends Jan 4.
+- **Hook:** Cyberpunk 2077 is down to $17.99 on Steam with 70% off off.
+- **Context:** Cyberpunk 2077 is on sale on Steam at $17.99 · was $59.99. Cyberpunk 2077 is an open-world, action-adventure RPG set in.
+- **Payoff:** 70% off off lasts until Jan 4. That is the current Steam price, and it can reset when the timer runs out.
+- **CTA:** Open Steam, check the deal, and grab it before the price resets.
+- **Short link:** https://play-signal.org/cyberpunk  (play-signal.org/cyberpunk)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/cyberpunk; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/cyberpunk; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/cyberpunk; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/1091500/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 4 — Sunday, Dec 20
-
-### Streaming Picks: Spidey and His Amazing Friends · Season 5
-- **Status:** TOMORROW — Streams tomorrow
-- **Why it matters:** Spidey and His Amazing Friends Season 5 continues on Disney+ tomorrow with S5E23–E24. It is a kids' action and adventure series.
-- **Hook:** Spidey and His Amazing Friends returns to Disney+ tomorrow with two new episodes.
-- **Context:** Peter Parker teams with Miles Morales and Gwen, also known as Ghost-Spider, plus heroes like Hulk, Black Panther, and Ms. Marvel.
-- **Payoff:** S5E23 and S5E24 stream tomorrow on Disney+. It is a kids' action and adventure show about teamwork being the best way to save the day.
-- **CTA:** Open Disney+ tomorrow and queue up the new Spidey episodes.
-- **Short link:** https://play-signal.org/spidey  (play-signal.org/spidey)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/spidey; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/spidey; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/spidey; bio link = https://play-signal.org/instagram
-- **Source:** https://www.tvmaze.com/shows/43708/spidey-and-his-amazing-friends
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
-
-### Patch Notes & DLC: Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like th
-- **Status:** DLC — Dlc · Dec 16
-- **Why it matters:** Vampire Survivors announced what its final update will be on Dec 16, 2026. The studio says it is not hiding how much content is packed into the expansion.
-- **Hook:** Vampire Survivors has announced what its final update will be.
-- **Context:** The studio behind the game revealed the plan for its last update, and it is framed as a final expansion rather than a quiet send-off.
-- **Payoff:** The announcement landed on Dec 16, 2026. The team says it is not even trying to hide how much content it packed into the expansion.
-- **CTA:** Read the announcement to see what the final update includes.
-- **Short link:** https://play-signal.org/vampire-survivors-30fc  (play-signal.org/vampire-survivors-30fc)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/vampire-survivors-30fc; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/vampire-survivors-30fc; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/vampire-survivors-30fc; bio link = https://play-signal.org/instagram
-- **Source:** https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
-
-## Day 5 — Monday, Dec 21
-
-### Steam Deals: ARMORED CORE VI FIRES OF RUBICON
-- **Status:** −50% — Ends today · 1 PM ET
-- **Why it matters:** ARMORED CORE VI FIRES OF RUBICON is 50% off at $29.99 on Steam, down from $59.99. The flash deal ends at 1 PM ET today.
-- **Hook:** ARMORED CORE VI FIRES OF RUBICON is half off on Steam until 1 PM ET.
-- **Context:** It is a new action game built on the ARMORED CORE series concept, using what FromSoftware learned from its recent action games.
-- **Payoff:** The price is $29.99 instead of $59.99, a 50% cut. That deal ends at 1 PM ET today, so decide before then.
-- **CTA:** Open Steam and grab ARMORED CORE VI before 1 PM ET.
-- **Short link:** https://play-signal.org/armored-core  (play-signal.org/armored-core)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/armored-core; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/armored-core; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/armored-core; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/1888160/
-- [ ] Script copied
-- [ ] Clip filmed / edited
-- [ ] Posted (TikTok / Shorts / Reels)
-- [ ] Pinned comment: short link + support link
+## Day 4 — Wednesday, Dec 23
 
 ### Streaming Picks: I Play Rocky
 - **Status:** #1 MOVIE — Top chart · #1 movie
-- **Why it matters:** I Play Rocky is the #1 movie on Apple TV's top movies chart. It is $24.99 to rent or buy digitally.
-- **Hook:** I Play Rocky is the number one movie on Apple TV right now.
-- **Context:** It tells the true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds.
-- **Payoff:** It is $24.99 to rent or buy digitally on Apple TV. It sits at number one on the top movies chart, so it is the pick of the moment.
-- **CTA:** Open Apple TV and rent or buy I Play Rocky for $24.99.
+- **Why it matters:** I Play Rocky sits at No. 1 on the Apple TV top-movie chart. The electrifying true story of how Sylvester Stallone bet everything on himself to play the lead role in Rocky against seemingly impossible odds. It is available to rent or buy digitally.
+- **Hook:** I Play Rocky is one of the streaming picks worth your attention right now.
+- **Context:** I Play Rocky is featured on Apple TV. The electrifying true story of how Sylvester Stallone bet everything on himself to play.
+- **Payoff:** I Play Rocky holds the #1 spot on Apple TV. It is listed at $24.99 · rent or buy, so add it before the group chat moves on.
+- **CTA:** Open the link, add it to your watchlist, and send this to your watch buddy.
 - **Short link:** https://play-signal.org/rocky  (play-signal.org/rocky)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/rocky; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/rocky; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -184,51 +131,49 @@ _Generated from `data.json` (snapshot 2026-12-17T12:39:42Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-## Day 6 — Tuesday, Dec 22
-
-### Patch Notes & DLC: What to Expect from GTA 6 in 2027
-- **Status:** DLC — Dlc · Dec 16
-- **Why it matters:** IGN laid out what to expect from GTA 6 in 2027 on Dec 16, 2026. It covers a sideways expansion, story DLC, a PC version, and Online.
-- **Hook:** Here is what to expect from GTA 6 in 2027, according to IGN.
-- **Context:** Grand Theft Auto 6 may have already launched on console, but Rockstar's latest still has plenty more coming, according to the report.
-- **Payoff:** The Dec 16, 2026 report lists a sideways expansion, story DLC, a PC version, and Online for 2027. That is the roadmap to watch if you are waiting.
-- **CTA:** Read the IGN report on what GTA 6 has coming in 2027.
-- **Short link:** https://play-signal.org/gta  (play-signal.org/gta)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/gta; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/gta; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/gta; bio link = https://play-signal.org/instagram
-- **Source:** https://www.ign.com/articles/what-to-expect-from-gta-6-in-2027
+### Patch Notes & DLC: Four years since it left early access, popular survival sim Raft is getting its first expansion
+- **Status:** DLC — Dlc · Dec 19
+- **Why it matters:** PC Gamer reports: Four years since it left early access, popular survival sim Raft is getting its first expansion. Redbeet Interactive invites players to explore The Deep early next year.
+- **Hook:** Four years since it left early access, popular survival sim Raft is getting its first expansion is making waves in the games world right now.
+- **Context:** PC Gamer reports on Four years since it left early access, popular survival sim Raft is getting its first expansion. Redbeet Interactive invites players to explore The Deep early next year.
+- **Payoff:** The story landed on Dec 19, 2026. Check the full announcement before it gets buried in your feed.
+- **CTA:** Open the announcement and see what is coming next.
+- **Short link:** https://play-signal.org/four-years  (play-signal.org/four-years)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/four-years; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/four-years; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/four-years; bio link = https://play-signal.org/instagram
+- **Source:** https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Steam Deals: Marathon
-- **Status:** −50% — Ends today · 1 PM ET
-- **Why it matters:** Marathon is 50% off at $19.99 on Steam, down from $39.99. The flash deal ends at 1 PM ET today.
-- **Hook:** Bungie's Marathon is 50% off on Steam, but only until 1 PM ET today.
-- **Context:** It is Bungie's multiplayer sci-fi shooter where you download your consciousness into a bio-cybernetic shell and fight on Tau Ceti IV.
-- **Payoff:** The price drops to $19.99 from $39.99, a 50% cut. Every run is a chance to go further, and that price ends at 1 PM ET.
-- **CTA:** Open Steam and pick up Marathon before 1 PM ET today.
-- **Short link:** https://play-signal.org/marathon  (play-signal.org/marathon)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/marathon; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/marathon; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/marathon; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/3065800/
+## Day 5 — Thursday, Dec 24
+
+### Steam Deals: Resident Evil Requiem
+- **Status:** −43% — Ends Jan 4
+- **Why it matters:** Resident Evil Requiem is 43% off on Steam: $39.89 instead of $69.99. Requiem for the dead. Nightmare for the living. Prepare to escape death in a heart-stopping experience that will chill you to your core. Ends Jan 4.
+- **Hook:** Resident Evil Requiem is down to $39.89 on Steam with 43% off off.
+- **Context:** Resident Evil Requiem is on sale on Steam at $39.89 · was $69.99. Requiem for the dead. Nightmare for the living. Prepare.
+- **Payoff:** 43% off off lasts until Jan 4. That is the current Steam price, and it can reset when the timer runs out.
+- **CTA:** Open Steam, check the deal, and grab it before the price resets.
+- **Short link:** https://play-signal.org/resident-evil  (play-signal.org/resident-evil)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/resident-evil; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/resident-evil; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/resident-evil; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/3764200/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
-
-## Day 7 — Wednesday, Dec 23
 
 ### Streaming Picks: Only Murders in the Building · S6E5
 - **Status:** DEC 22 — Streams Tue, Dec 22
-- **Why it matters:** Only Murders in the Building S6E5 streams on Hulu Tuesday, Dec 22. The comedy, crime, and mystery series follows three New Yorkers solving murders in their building.
-- **Hook:** Only Murders in the Building returns with S6E5 on Hulu Tuesday, Dec 22.
-- **Context:** The comedy, crime, and mystery series follows three New Yorkers with a mutual interest in solving true crime, limited to murders in their building.
-- **Payoff:** S6E5 streams Tuesday, Dec 22 on Hulu. It is the next episode in the series about amateur sleuthing that stays inside their own building.
-- **CTA:** Open Hulu on Tuesday, Dec 22 for the new episode.
+- **Why it matters:** Only Murders in the Building arrives on Hulu on Tue, Dec 22. The new episode is S6E5. Only Murders in the Building follows three New Yorkers who find they have a mutual interest in solving true crime – but limit their…
+- **Hook:** Only Murders in the Building · S6E5 is one of the streaming picks worth your attention right now.
+- **Context:** Only Murders in the Building · S6E5 is featured on Hulu. Only Murders in the Building follows three New Yorkers who find they have a mutual.
+- **Payoff:** Only Murders in the Building streams Tue, Dec 22 on Hulu. Add it to your watchlist before the group chat moves on.
+- **CTA:** Open the link, add it to your watchlist, and send this to your watch buddy.
 - **Short link:** https://play-signal.org/only-murders  (play-signal.org/only-murders)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/only-murders; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/only-murders; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -239,18 +184,73 @@ _Generated from `data.json` (snapshot 2026-12-17T12:39:42Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Patch Notes & DLC: Apex Legends
-- **Status:** UPDATE — Patched Dec 16
-- **Why it matters:** Apex Legends patched on Dec 16, 2026 with an anti-cheat enforcement update. It targets unauthorized controller hardware and software, including 366,504 high-ranking players on Xbox and PlayStation.
-- **Hook:** Apex Legends just banned 366,504 high-ranking players in an anti-cheat wave.
-- **Context:** The Dec 16, 2026 update expands anti-cheat across all platforms, focusing on unauthorized controller hardware and software that give unfair gameplay advantages.
-- **Payoff:** New detection tools strengthened enforcement against controller cheating, and the recent wave hit 366,504 high-ranking players across Xbox and PlayStation. The patch is live now.
-- **CTA:** Read the full patch notes for the Apex Legends update.
-- **Short link:** https://play-signal.org/apex-legends  (play-signal.org/apex-legends)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/apex-legends; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/apex-legends; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/apex-legends; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/news/app/1172470/view/1852363463725892
+## Day 6 — Friday, Dec 25
+
+### Patch Notes & DLC: Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken c
+- **Status:** DLC — Dlc · Dec 19
+- **Why it matters:** Rock Paper Shotgun reports: Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities. As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out)…
+- **Hook:** Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken c is making waves in the games world right now.
+- **Context:** Rock Paper Shotgun reports on Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken c. As a child myself and a friend were treated to a trip to Legoland.
+- **Payoff:** The story landed on Dec 19, 2026. Check the full announcement before it gets buried in your feed.
+- **CTA:** Open the announcement and see what is coming next.
+- **Short link:** https://play-signal.org/raft-s  (play-signal.org/raft-s)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/raft-s; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/raft-s; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/raft-s; bio link = https://play-signal.org/instagram
+- **Source:** https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+### Steam Deals: ELDEN RING
+- **Status:** −35% — Ends Jan 4
+- **Why it matters:** ELDEN RING is 35% off on Steam: $38.99 instead of $59.99. THE CRITICALLY ACCLAIMED FANTASY ACTION RPG. Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between. Ends Jan 4.
+- **Hook:** ELDEN RING is down to $38.99 on Steam with 35% off off.
+- **Context:** ELDEN RING is on sale on Steam at $38.99 · was $59.99. THE CRITICALLY ACCLAIMED FANTASY ACTION RPG. Rise, Tarnished, and be.
+- **Payoff:** 35% off off lasts until Jan 4. That is the current Steam price, and it can reset when the timer runs out.
+- **CTA:** Open Steam, check the deal, and grab it before the price resets.
+- **Short link:** https://play-signal.org/elden-ring  (play-signal.org/elden-ring)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/elden-ring; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/elden-ring; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/elden-ring; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/1245620/
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+## Day 7 — Saturday, Dec 26
+
+### Streaming Picks: You Can See Everything
+- **Status:** #2 MOVIE — Top chart · #2 movie
+- **Why it matters:** You Can See Everything sits at No. 2 on the Apple TV top-movie chart. Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites Nathan Fielder (The Rehearsal) and a… It is available to rent or buy digitally.
+- **Hook:** You Can See Everything is one of the streaming picks worth your attention right now.
+- **Context:** You Can See Everything is featured on Apple TV. Thirty-four days before she’s sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites Nathan.
+- **Payoff:** You Can See Everything holds the #2 spot on Apple TV. It is listed at $24.99 · rent or buy, so add it before the group chat moves on.
+- **CTA:** Open the link, add it to your watchlist, and send this to your watch buddy.
+- **Short link:** https://play-signal.org/you-can  (play-signal.org/you-can)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/you-can; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/you-can; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/you-can; bio link = https://play-signal.org/instagram
+- **Source:** https://itunes.apple.com/us/movie/you-can-see-everything/id6829126960?uo=2
+- [ ] Script copied
+- [ ] Clip filmed / edited
+- [ ] Posted (TikTok / Shorts / Reels)
+- [ ] Pinned comment: short link + support link
+
+### Patch Notes & DLC: Dota 2
+- **Status:** MAJOR UPDATE — Patched Dec 9
+- **Why it matters:** Dota 2 shipped a new update on Dec 9, 2026: {STEAM_CLAN_LOC_IMAGE}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png Her whole life, everyone's told Bex (junior witch second class) not to summon Bogg Shuggoth (the…
+- **Hook:** Dota 2 just shipped a fresh update, and here is what changed.
+- **Context:** The new Dota 2 patch is live on Steam, focused on NEW HERO: BEX & BOGG. {STEAM_CLAN_LOC_IMAGE}/3703047/ab0dd63358e892d3d412a0f9864ad8ce5fb7276b.png Her whole life, everyone's told Bex (junior witch second class) not.
+- **Payoff:** The update arrived on Dec 9, 2026. Read the notes before you jump back in, then update the game and play.
+- **CTA:** Open the patch notes, update the game, and tell me what changed.
+- **Short link:** https://play-signal.org/dota  (play-signal.org/dota)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/dota; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/dota; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/dota; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/news/app/570/view/1851729137112094
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)

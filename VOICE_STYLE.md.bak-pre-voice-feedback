@@ -1,0 +1,46 @@
+# PlaySignal Voice Guide (TikTok / Shorts VO and spoken copy)
+
+The spoken scripts should sound like the owner talking to his chat at 2am — not like an ad read.
+`default_script()` in `make_video.py` follows these rules; use the same guide when writing
+`script` / `hook` overrides in a queue JSON or CLI flag.
+
+## Rules
+
+1. **Straight to the point.** Short form = hook, deal, why, deadline, CTA. No intro, no "welcome back", no "in today's video".
+2. **Hook first sentence: the deal, like a headline.** Title + discount/free + where. This is the line that gets the exclamation mark and the volume boost.
+3. **One reason it matters — one line max.** A sharp, human half-sentence beats a pasted store description. Cut blurbs to the first useful sentence (~160 chars).
+4. **Deadline, plainly.** "Ends January 4." / "Claim it before Sunday, December 20 at 11 a.m. Eastern." No "hurry!", no "act fast".
+5. **CTA is always the same:** "Link in bio." Never "click the link in the bio below" or "check the PlaySignal website".
+6. **Sound like a person.** Contractions, fragments, "right now", "nobody knows what it is yet", "add it to the watchlist" are all fine.
+7. **One punch per script.** A joke or a swear at the peak (usually right after the price), not every sentence. Keep swearing as seasoning, not filler.
+8. **Opinion when true.** "That's actually insane." / "Cheap as hell." / "That's a no-brainer." If the deal is mid, just state the facts.
+9. **Length:** roughly 12–25 seconds out loud. One idea per breath.
+
+## Rotate phrasing
+
+The same category runs 3x a day, so `default_script()` rotates 2–3 variants per category by day.
+When writing override scripts, don't reuse yesterday's punchline verbatim.
+
+## Signature cadence (Steam deals — the owner's own example)
+
+> "Yo Chat, Cyberpunk 2077 is 70 percent off on Steam right now! — just 18 dollars down from 60 dollars. Are you fucking kidding me? An open-world, action-adventure RPG set in the dark future of Night City is 70% off?! just like that?! after the edgerunners 2 update too?! the FUCK?! *whisper* Ends January 4. Link in bio."
+
+Beats: "Yo Chat," → hook → price drop → disbelief question → short game line → re-hook "…is [X]% off?! Just like that?!" → optional card-specific beat (`hype`) → "The fuck?!" → whispered deadline + "Link in bio."
+
+- Card-specific beats (like "after the Edgerunners 2 update too?!") go in the queue JSON as `"hype": "..."` or the CLI flag `--hype "..."`; `default_script()` drops them in before "The fuck?!".
+- The whisper is applied automatically at render time: the closing "Ends <deadline>. Link in bio." is whispered (no `*whisper*` markup needed in the script text).
+
+## Say this
+
+- "Yo Chat," · "right now" · "Are you fucking kidding me?" · "Just like that?!" · "The fuck?!" · "cheap as hell" · "hell yeah" · "on the house" · "yours to keep forever" · "add it to the watchlist" · "that's a no-brainer" · "nobody knows what it is yet"
+
+## Not this
+
+- "Get ready, gamers!" · "Don't miss out!" · "Hurry, limited time!" · "Act fast" · "Unleash" · "Elevate" · "game-changer" · "Welcome back" · "Let's dive in" · full store marketing paragraphs · flat listless delivery.
+
+## Examples (good)
+
+- Steam: "Yo Chat, Cyberpunk 2077 is 70 percent off on Steam right now! Just 18 dollars down from 60 dollars. Are you fucking kidding me? An open-world, action-adventure RPG set in the dark future of Night City. Cyberpunk 2077 is 70 percent off?! Just like that?! The fuck?! Ends January 4. Link in bio."
+- Free (Epic): "1000xRESIST is free right now on Epic Games Store! Claim it before Sunday, December 20 at 11 a.m. Eastern and it's yours forever. Hell yeah. Link in bio."
+- Mystery drop: "Ugh, the waiting is bullshit. Epic's next mystery game unlocks Sunday, December 20 at 11 a.m. Eastern and stays free for 24 hours only. Nobody knows what it is yet. Link in bio."
+- Streaming: "Anne Rice's Mayfair Witches hits AMC+ December 21! [one short line] Yeah, add it to the watchlist. Link in bio."

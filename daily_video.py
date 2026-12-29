@@ -68,11 +68,49 @@ def main() -> int:
             print(f"[daily] {script} failed; continuing with existing pages")
     # 4) build the slot video (respects queue overrides + tracker; extra flags forwarded e.g. --force)
     r = run([sys.executable, str(ROOT / "make_video.py"), "--auto", "--slot", slot, *passthrough], timeout=600)
-    if r is not None:
-        sys.stdout.write(r.stdout or "")
-        sys.stderr.write(r.stderr or "")
-        return r.returncode
-    return 1
+    if r is None:
+        return 1
+    sys.stdout.write(r.stdout or "")
+    sys.stderr.write(r.stderr or "")
+    rc = r.returncode
+    # 5) publish anything freshly built to TikTok through the terminal poster (best effort).
+    #    The uploader lives in the PlaySignal assets folder and never blocks a failed upload:
+    #    if the browser/profile/sound step fails it logs the error and the next slot retries.
+    if rc == 0:
+        uploader = Path.home() / "Videos" / "playsignal" / "tiktok_auto.py"
+        if uploader.is_file():
+            up = run([sys.executable, str(uploader), "upload", "--max-age-hours", "12"], timeout=420)
+            if up is not None:
+                sys.stdout.write(up.stdout or "")
+                sys.stderr.write(up.stderr or "")
+            else:
+                print("[daily] tiktok upload skipped (uploader timed out or could not start)")
+        else:
+            print("[daily] tiktok uploader not found; skipping upload")
+    # 6) once a day after ANY successful slot build, refresh TikTok stats and format/layout scores
+    #    (best effort). Previously gated on the morning slot succeeding, so one failed/busy morning
+    #    left the score files blind (measuredPosts stayed 0). A failed pull never affects the build
+    #    or upload result; old metrics/scores are kept and the next slot retries.
+    if rc == 0:
+        stats_script = Path.home() / "Videos" / "playsignal" / "video_stats.py"
+        if stats_script.is_file():
+            today_utc = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+            pulled_today = False
+            try:
+                metrics = json.loads((stats_script.parent / "video-metrics.json").read_text(encoding="utf-8"))
+                pulled_today = str(metrics.get("updatedAt") or "")[:10] == today_utc
+            except Exception:
+                pulled_today = False
+            if pulled_today:
+                print("[daily] tiktok stats already pulled today; skipping")
+            else:
+                st = run([sys.executable, str(stats_script), "pull", "--limit", "12"], timeout=300)
+                if st is not None:
+                    sys.stdout.write(st.stdout or "")
+                    sys.stderr.write(st.stderr or "")
+                else:
+                    print("[daily] tiktok stats pull skipped (timed out or could not start)")
+    return rc
 
 
 if __name__ == "__main__":
