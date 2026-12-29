@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T01:09:32Z",
+ "updatedAt": "2026-12-29T07:07:26Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
@@ -260,19 +260,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
     "category": "steam",
     "source": "Steam",
     "eyebrow": "Steam deal · limited time",
-    "deadline": "Ends Jan 4",
+    "deadline": "Ends Mon · 1 PM ET",
     "badge": "−43%",
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
     "imageAlt": "Resident Evil Requiem Steam header art",
-    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Jan 4.",
+    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -284,13 +284,13 @@
      ],
      [
       "Ends",
-      "Jan 4"
+      "Mon · 1 PM ET"
      ]
     ],
     "link": "https://store.steampowered.com/app/3764200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T01:09:32Z",
+    "date": "2026-12-29T07:07:26Z",
     "score": 91
    }
   },
@@ -595,7 +595,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
@@ -607,7 +607,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
     "imageAlt": "Apex Legends Steam header art",
-    "why": "Apex Legends patched on Dec 16 with an anti-cheat enforcement update. It targets unauthorized controller hardware and software that give unfair advantages.",
+    "why": "Apex Legends patched its anti-cheat enforcement on December 16, targeting unauthorized controller hardware and software. A recent wave hit 366,504 high-ranking players.",
     "facts": [
      [
       "Released",
@@ -635,7 +635,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
@@ -647,7 +647,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
     "imageAlt": "Counter-Strike 2 Steam header art",
-    "why": "Counter-Strike 2 patched on Dec 16 with new Major Shop stickers, map fixes, and service medals starting Jan 1, 2027.",
+    "why": "Counter-Strike 2 patched on December 16 with Major Shop sticker sales, map fixes on Cache, Mirage, and Inferno, and new service medals starting January 1, 2027.",
     "facts": [
      [
       "Released",
@@ -1170,19 +1170,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
     "category": "steam",
     "source": "Steam",
     "eyebrow": "Big cut · limited time",
-    "deadline": "Ends Jan 4",
+    "deadline": "Ends Mon · 1 PM ET",
     "badge": "−70%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "imageAlt": "Cyberpunk 2077 Steam header art",
-    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The sale ends Jan 4.",
+    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -1194,13 +1194,13 @@
      ],
      [
       "Ends",
-      "Jan 4"
+      "Mon · 1 PM ET"
      ]
     ],
     "link": "https://store.steampowered.com/app/1091500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T01:09:32Z",
+    "date": "2026-12-29T07:07:26Z",
     "score": 97
    }
   },
@@ -1209,7 +1209,7 @@
    "slug": "elden-ring",
    "title": "ELDEN RING",
    "category": "steam",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-18T00:43:26Z",
    "lastSeen": "2026-12-29T01:09:53Z",
    "snapshot": {
@@ -1243,7 +1243,8 @@
     "expires": "2027-01-04T18:00:00Z",
     "date": "2026-12-29T01:09:32Z",
     "score": 88
-   }
+   },
+   "expiredRendered": true
   },
   "baldur-s": {
    "id": "steam-1086940",
@@ -1252,19 +1253,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
     "category": "steam",
     "source": "Steam",
     "eyebrow": "Steam deal · limited time",
-    "deadline": "Ends Jan 4",
+    "deadline": "Ends Mon · 1 PM ET",
     "badge": "−35%",
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
     "imageAlt": "Baldur's Gate 3 Steam header art",
-    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Jan 4.",
+    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -1276,13 +1277,13 @@
      ],
      [
       "Ends",
-      "Jan 4"
+      "Mon · 1 PM ET"
      ]
     ],
     "link": "https://store.steampowered.com/app/1086940/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T01:09:32Z",
+    "date": "2026-12-29T07:07:26Z",
     "score": 88
    }
   },
@@ -1418,19 +1419,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
     "category": "steam",
     "source": "Steam",
     "eyebrow": "Big cut · limited time",
-    "deadline": "Ends Jan 4",
+    "deadline": "Ends Mon · 1 PM ET",
     "badge": "−75%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
     "imageAlt": "Red Dead Redemption 2 Steam header art",
-    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Jan 4.",
+    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -1442,13 +1443,13 @@
      ],
      [
       "Ends",
-      "Jan 4"
+      "Mon · 1 PM ET"
      ]
     ],
     "link": "https://store.steampowered.com/app/1174180/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T01:09:32Z",
+    "date": "2026-12-29T07:07:26Z",
     "score": 97
    }
   },
@@ -2000,7 +2001,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-19T12:35:18Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "patch-news-33bcda35b4e1",
     "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
@@ -2012,7 +2013,7 @@
     "badgeTone": "amber",
     "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo.jpg?w=300",
     "imageAlt": "New Halo Movie And Warcraft TV Series Announced By Skydance announcement art",
-    "why": "Skydance and Xbox announced a deal on Dec 19 for a new Halo movie and a Warcraft TV series, expanding their existing partnership.",
+    "why": "Skydance and Xbox announced a deal to expand their partnership with a new Halo movie and a Warcraft TV series. The announcement came December 19.",
     "facts": [
      [
       "Released",
@@ -2123,7 +2124,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-19T18:29:30Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "patch-news-85038490b6cf",
     "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken c",
@@ -2135,7 +2136,7 @@
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/raft-the-deep.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfec announcement art",
-    "why": "Raft's first expansion, The Deep, was announced on Dec 19. Rock Paper Shotgun calls it a thalassophobic nightmare for fans of sunken places.",
+    "why": "Raft's first expansion, The Deep, was announced December 19. Rock Paper Shotgun describes it as a thalassophobic nightmare for fans of sunken places.",
     "facts": [
      [
       "Released",
@@ -2247,7 +2248,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-20T12:36:44Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "patch-news-e7bfa757a11d",
     "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game f",
@@ -2259,7 +2260,7 @@
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/vampire-party.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all announcement art",
-    "why": "Vampire Party is the latest Vampire Survivors spin-off, announced Dec 19. Rock Paper Shotgun calls it an homage to a PS1 party game.",
+    "why": "Vampire Party is the latest Vampire Survivors spin-off, announced December 19. Rock Paper Shotgun calls it an homage to PS1 party game Poy Poy.",
     "facts": [
      [
       "Released",
@@ -2575,7 +2576,7 @@
    "slug": "here-come-e5b3",
    "title": "Here Come the Irish · S3E3",
    "category": "streaming",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-22T06:52:25Z",
    "lastSeen": "2026-12-29T01:09:53Z",
    "snapshot": {
@@ -2609,7 +2610,8 @@
     "linkLabel": "View show details",
     "date": "2026-12-28T12:00:00Z",
     "score": 87
-   }
+   },
+   "expiredRendered": true
   },
   "spider-man-c8c9": {
    "id": "movie-apple-1-spider-man-brand-new-day",
@@ -2826,24 +2828,24 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-23T06:51:58Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "tv-48830-2026-12-29",
     "title": "Only Murders in the Building · S6E6",
     "category": "streaming",
     "source": "Hulu",
     "eyebrow": "Upcoming · Hulu",
-    "deadline": "Streams tomorrow",
-    "badge": "TOMORROW",
+    "deadline": "Streams today",
+    "badge": "TODAY",
     "badgeTone": "pink",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
     "imageLayout": "poster",
     "imageAlt": "Only Murders in the Building poster",
-    "why": "Only Murders in the Building S6E6 streams tomorrow on Hulu. The comedy-mystery follows three New Yorkers who solve murders in their building.",
+    "why": "Season 6, episode 6 of Only Murders in the Building streams today on Hulu. The show follows three New Yorkers solving true crime in their building.",
     "facts": [
      [
       "Date",
-      "Tomorrow"
+      "Today"
      ],
      [
       "Platform",
@@ -2867,24 +2869,24 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-23T06:51:58Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "tv-33234-2026-12-29",
     "title": "The Boulet Brothers' Dragula · S7E10",
     "category": "streaming",
     "source": "Shudder",
     "eyebrow": "Upcoming · Shudder",
-    "deadline": "Streams tomorrow",
-    "badge": "TOMORROW",
+    "deadline": "Streams today",
+    "badge": "TODAY",
     "badgeTone": "pink",
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Boulet Brothers' Dragula poster",
-    "why": "The Boulet Brothers' Dragula S7E10 streams tomorrow on Shudder. The competition pushes drag performers with extreme themes and challenges.",
+    "why": "Season 7, episode 10 of The Boulet Brothers' Dragula streams today on Shudder. The drag competition pushes performers past the envelope.",
     "facts": [
      [
       "Date",
-      "Tomorrow"
+      "Today"
      ],
      [
       "Platform",
@@ -2906,9 +2908,9 @@
    "slug": "odyssey",
    "title": "The Odyssey (2026)",
    "category": "streaming",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-23T06:51:58Z",
-   "lastSeen": "2026-12-25T00:43:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "movie-apple-2-the-odyssey-2026",
     "title": "The Odyssey (2026)",
@@ -2921,7 +2923,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Odyssey (2026) movie poster",
-    "why": "The Odyssey (2026) is the #2 movie on Apple TV's top movies chart. Christopher Nolan's mythic action epic is available to rent or buy digitally for $19.99.",
+    "why": "The Odyssey (2026) is the number two movie on Apple TV's top movies chart. Rent or buy it for $19.99.",
     "facts": [
      [
       "Chart",
@@ -2940,8 +2942,7 @@
     "linkLabel": "Open on Apple TV",
     "date": "2026-07-17T07:00:00Z",
     "score": 90
-   },
-   "expiredRendered": true
+   }
   },
   "hollow-knight": {
    "id": "patch-news-e04f7a0dce1b",
@@ -3157,7 +3158,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-24T00:43:39Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "patch-440-1852363463756878",
     "title": "Team Fortress 2",
@@ -3169,7 +3170,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 patched on Dec 23 with map script fixes, updated item sounds, and fixes for several Unusual effects and hats.",
+    "why": "Team Fortress 2 patched on December 23 with map script fixes, item sound updates, and fixes for several Unusual effects and cosmetics.",
     "facts": [
      [
       "Released",
@@ -3321,7 +3322,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-25T00:43:53Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "patch-230410-1852363463760547",
     "title": "Warframe",
@@ -3333,7 +3334,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
     "imageAlt": "Warframe Steam header art",
-    "why": "Warframe patched on Dec 24 with a holiday message and suggestions for things to do in the Origin and Tau Systems over the break.",
+    "why": "Warframe patched on December 24 with a holiday message from Digital Extremes and suggestions for what to do over the break in the Origin and Tau Systems.",
     "facts": [
      [
       "Released",
@@ -3401,7 +3402,7 @@
    "slug": "odyssey-3339",
    "title": "The Odyssey (2026)",
    "category": "streaming",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-25T06:54:14Z",
    "lastSeen": "2026-12-29T01:09:53Z",
    "snapshot": {
@@ -3435,7 +3436,8 @@
     "linkLabel": "Open on Apple TV",
     "date": "2026-07-17T07:00:00Z",
     "score": 92
-   }
+   },
+   "expiredRendered": true
   },
   "mystery-game-fc47": {
    "id": "epic-a8e2ea044b3940f5ac72d4a6b287f3b4",
@@ -3568,21 +3570,21 @@
    "slug": "ready-not",
    "title": "Ready or Not",
    "category": "steam",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-27T06:42:50Z",
-   "lastSeen": "2026-12-28T07:09:28Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "steam-1144200",
     "title": "Ready or Not",
     "category": "steam",
     "source": "Steam",
     "eyebrow": "Big cut · limited time",
-    "deadline": "Ends Jan 4",
+    "deadline": "Ends Mon · 1 PM ET",
     "badge": "−60%",
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
     "imageAlt": "Ready or Not Steam header art",
-    "why": "Ready or Not is 60% off on Steam at $19.99, down from $49.99. The sale ends Jan 4, so the discount is live for about a week.",
+    "why": "Ready or Not is 60% off on Steam at $19.99, down from $49.99. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -3594,16 +3596,15 @@
      ],
      [
       "Ends",
-      "Jan 4"
+      "Mon · 1 PM ET"
      ]
     ],
     "link": "https://store.steampowered.com/app/1144200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-28T07:08:46Z",
+    "date": "2026-12-29T07:07:26Z",
     "score": 97
-   },
-   "expiredRendered": true
+   }
   },
   "schedule-i": {
    "id": "steam-3164500",
@@ -3612,19 +3613,19 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-27T06:42:50Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "steam-3164500",
     "title": "Schedule I",
     "category": "steam",
     "source": "Steam",
     "eyebrow": "Steam deal · limited time",
-    "deadline": "Ends Jan 4",
+    "deadline": "Ends Mon · 1 PM ET",
     "badge": "−40%",
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
     "imageAlt": "Schedule I Steam header art",
-    "why": "Schedule I is 40% off on Steam at $11.99, down from $19.99. The sale ends Jan 4.",
+    "why": "Schedule I is 40% off on Steam at $11.99, down from $19.99. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -3636,13 +3637,13 @@
      ],
      [
       "Ends",
-      "Jan 4"
+      "Mon · 1 PM ET"
      ]
     ],
     "link": "https://store.steampowered.com/app/3164500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T01:09:32Z",
+    "date": "2026-12-29T07:07:26Z",
     "score": 87
    }
   },
@@ -3653,7 +3654,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-27T06:42:50Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "tv-3850-2027-01-02",
     "title": "Cook's Country from America's Test Kitchen · S19E12",
@@ -3666,7 +3667,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603951.jpg",
     "imageLayout": "poster",
     "imageAlt": "Cook's Country from America's Test Kitchen poster",
-    "why": "Cook's Country from America's Test Kitchen S19E12 streams Sat, Jan 2 on PBS. The half-hour cooking show is distributed to public television stations.",
+    "why": "Season 19, episode 12 of Cook's Country from America's Test Kitchen streams Saturday, January 2 on PBS. It is a half-hour cooking show.",
     "facts": [
      [
       "Date",
@@ -3694,19 +3695,19 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-27T18:31:59Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "epic-a531d855e14041518358f2d1f743adde",
     "title": "Alien: Isolation",
     "category": "free",
     "source": "Epic Games Store",
     "eyebrow": "Free now · keep forever",
-    "deadline": "Ends tomorrow · 11 AM ET",
+    "deadline": "Ends today · 11 AM ET",
     "badge": "FREE NOW",
     "badgeTone": "lime",
     "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
     "imageAlt": "Key art for Alien: Isolation",
-    "why": "Alien: Isolation is free on Epic Games Store until Tue, Dec 29 at 11 AM ET. Claim it once and it stays in your library for good.",
+    "why": "Alien: Isolation is free on the Epic Games Store until 11 AM ET today. Claim it once and it stays in your library for good.",
     "facts": [
      [
       "Price",
@@ -3818,19 +3819,19 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-28T18:40:38Z",
-   "lastSeen": "2026-12-29T01:09:53Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
    "snapshot": {
     "id": "epic-6530149f2d574e2a923fe059027e1473",
     "title": "Mystery Game 14 — Holiday Sale 2026",
     "category": "free",
     "source": "Epic Games Store",
     "eyebrow": "Next up · mystery drop",
-    "deadline": "Starts tomorrow · 11 AM ET",
+    "deadline": "Starts today · 11 AM ET",
     "badge": "NEXT UP",
     "badgeTone": "amber",
     "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
     "imageAlt": "Epic Games Store mystery giveaway teaser art",
-    "why": "Epic's next free game is still a mystery. It unlocks Tue, Dec 29 at 11 AM ET and stays free for 24 hours only.",
+    "why": "Epic's next holiday giveaway unlocks today at 11 AM ET, and the title is still a mystery. It is free for 24 hours only.",
     "facts": [
      [
       "Price",
@@ -3857,7 +3858,7 @@
    "slug": "hunger-games",
    "title": "The Hunger Games: Sunrise on the Reaping",
    "category": "streaming",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-29T01:09:53Z",
    "lastSeen": "2026-12-29T01:09:53Z",
    "snapshot": {
@@ -3891,6 +3892,89 @@
     "linkLabel": "Open on Apple TV",
     "date": "2026-11-20T07:00:00Z",
     "score": 90
+   },
+   "expiredRendered": true
+  },
+  "here-come-a2f2": {
+   "id": "tv-78966-2027-01-04",
+   "slug": "here-come-a2f2",
+   "title": "Here Come the Irish · S3E4",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-29T07:08:05Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
+   "snapshot": {
+    "id": "tv-78966-2027-01-04",
+    "title": "Here Come the Irish · S3E4",
+    "category": "streaming",
+    "source": "Peacock",
+    "eyebrow": "Upcoming · Peacock",
+    "deadline": "Streams Mon, Jan 4",
+    "badge": "JAN 4",
+    "badgeTone": "pink",
+    "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626531.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "Here Come the Irish poster",
+    "why": "Season 3, episode 4 of Here Come the Irish streams Monday, January 4 on Peacock. The series documents Notre Dame Fighting Irish football.",
+    "facts": [
+     [
+      "Date",
+      "Mon, Jan 4"
+     ],
+     [
+      "Platform",
+      "Peacock"
+     ],
+     [
+      "Episode",
+      "S3E4"
+     ]
+    ],
+    "link": "https://www.tvmaze.com/shows/78966/here-come-the-irish",
+    "linkLabel": "View show details",
+    "date": "2027-01-04T12:00:00Z",
+    "score": 87
+   }
+  },
+  "hunger-games-f964": {
+   "id": "movie-apple-1-the-hunger-games-sunrise-on-the-",
+   "slug": "hunger-games-f964",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "category": "streaming",
+   "active": true,
+   "firstSeen": "2026-12-29T07:08:05Z",
+   "lastSeen": "2026-12-29T07:08:05Z",
+   "snapshot": {
+    "id": "movie-apple-1-the-hunger-games-sunrise-on-the-",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "category": "streaming",
+    "source": "Apple TV",
+    "eyebrow": "Trending movie · #1 on Apple TV",
+    "deadline": "Top chart · #1 movie",
+    "badge": "#1 MOVIE",
+    "badgeTone": "red",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/5e/31/6f5e31e6-cd9e-8bf6-2937-f0f2b201736c/THGSunriseOnTheReaping_iTunesStore_Movies_Cvr.png/600x900bb.jpg",
+    "imageLayout": "poster",
+    "imageAlt": "The Hunger Games: Sunrise on the Reaping movie poster",
+    "why": "The Hunger Games: Sunrise on the Reaping is the number one movie on Apple TV's top movies chart. Rent or buy it for $24.99.",
+    "facts": [
+     [
+      "Chart",
+      "#1 · Apple TV top movies"
+     ],
+     [
+      "Price",
+      "$24.99 · rent or buy"
+     ],
+     [
+      "Format",
+      "Movie · Digital"
+     ]
+    ],
+    "link": "https://itunes.apple.com/us/movie/the-hunger-games-sunrise-on-the-reaping/id6833116258?uo=2",
+    "linkLabel": "Open on Apple TV",
+    "date": "2026-11-20T07:00:00Z",
+    "score": 92
    }
   }
  }
