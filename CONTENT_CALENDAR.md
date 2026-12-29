@@ -1,23 +1,23 @@
 # PlaySignal — 7-Day Posting Calendar
 
-_Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
+_Generated from `data.json` (snapshot 2026-12-29T18:41:59Z). Refresh data every 6 hours; regenerate this file with `python make_calendar.py`._
 
 **How to use:** open a card on the site → Quick Pitch → Copy script → film/record with voiceover → post with the short link below (`play-signal.org/<deal>`). Displayed links stay clean; tracking runs on the short-link page and platform entry redirects.
 
 ## Day 1 — Tuesday, Dec 29
 
-### Free Games: Alien: Isolation
-- **Status:** FREE NOW — Ends today · 11 AM ET
-- **Why it matters:** Alien: Isolation is free on Epic Games Store right now. Claim it before 11 AM ET today and it stays in your library for good.
-- **Hook:** Alien: Isolation is free on Epic, but only until 11 AM ET today.
-- **Context:** Epic Games Store is giving away Alien: Isolation on PC right now. You claim it once and it is yours to keep forever.
-- **Payoff:** The price is $0, and the deadline is Tuesday, December 29 at 11 AM ET. Miss it and you pay later, so grab it now.
-- **CTA:** Claim Alien: Isolation on Epic before 11 AM ET today.
-- **Short link:** https://play-signal.org/mystery-game-1ca0  (play-signal.org/mystery-game-1ca0)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-1ca0; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/mystery-game-1ca0; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/mystery-game-1ca0; bio link = https://play-signal.org/instagram
-- **Source:** https://store.epicgames.com/en-US/p/alien-isolation
+### Free Games: The Survivalists
+- **Status:** FREE NOW — Ends tomorrow · 11 AM ET
+- **Why it matters:** The Survivalists is free on the Epic Games Store right now. Claim it once before Wednesday at 11 AM ET and it stays in your library for good.
+- **Hook:** Epic is giving away The Survivalists, and the clock is running out.
+- **Context:** The Survivalists is free on the Epic Games Store for PC right now. You claim it once and it is yours to keep forever.
+- **Payoff:** But the giveaway ends Wednesday, December 30 at 11 AM ET. After that the price goes back up, so claim it before the deadline.
+- **CTA:** Open Epic Games Store and claim The Survivalists before Wednesday morning.
+- **Short link:** https://play-signal.org/mystery-game-fefb  (play-signal.org/mystery-game-fefb)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-fefb; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/mystery-game-fefb; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/mystery-game-fefb; bio link = https://play-signal.org/instagram
+- **Source:** https://store.epicgames.com/en-US/p/the-survivalists-a43bfc
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -25,11 +25,11 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ### Steam Deals: Red Dead Redemption 2
 - **Status:** −75% — Ends Mon · 1 PM ET
-- **Why it matters:** Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Monday at 1 PM ET.
-- **Hook:** Red Dead Redemption 2 is 75% off on Steam right now.
-- **Context:** This is the outlaw adventure where Arthur Morgan and the Van der Linde Gang rob, steal, and fight across the heartland.
-- **Payoff:** The price is $14.99, down from $59.99. That is 75% off, and the deal ends Monday at 1 PM ET.
-- **CTA:** Open Steam and grab Red Dead Redemption 2 before Monday 1 PM ET.
+- **Why it matters:** Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Monday at 1 PM ET, so this is the moment to grab it.
+- **Hook:** Red Dead Redemption 2 is seventy-five percent off on Steam right now.
+- **Context:** Rockstar's outlaw epic follows Arthur Morgan and the Van der Linde Gang as federal agents and bounty hunters close in across the heartland.
+- **Payoff:** The price is $14.99, down from $59.99, and the sale ends Monday at 1 PM ET. That is the lowest cut we have seen on this one.
+- **CTA:** Open Steam and grab Red Dead Redemption 2 before Monday afternoon.
 - **Short link:** https://play-signal.org/red-dead-cc72  (play-signal.org/red-dead-cc72)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/red-dead-cc72; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/red-dead-cc72; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -44,11 +44,11 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ### Streaming Picks: The Hunger Games: Sunrise on the Reaping
 - **Status:** #1 MOVIE — Top chart · #1 movie
-- **Why it matters:** The Hunger Games: Sunrise on the Reaping is the #1 movie on Apple TV. You can rent or buy it digitally for $24.99.
-- **Hook:** The Hunger Games: Sunrise on the Reaping is the number one movie on Apple TV.
-- **Context:** Set 24 years before The Hunger Games, it follows Haymitch Abernathy entering the 50th Hunger Games, the Second Quarter Quell, and setting a rebellion in motion.
-- **Payoff:** It is the top movie on Apple TV, and you can rent or buy it digitally for $24.99. If you are catching up on the series, this is the new chapter.
-- **CTA:** Open Apple TV and rent or buy Sunrise on the Reaping for $24.99.
+- **Why it matters:** The Hunger Games: Sunrise on the Reaping is the number one movie on Apple TV. It rents or buys for $24.99 and is set 24 years before the original.
+- **Hook:** The number one movie on Apple TV is a Hunger Games prequel.
+- **Context:** The Hunger Games: Sunrise on the Reaping is set 24 years before the original. Haymitch Abernathy enters the 50th Hunger Games, the Second Quarter Quell.
+- **Payoff:** It is the top movie on Apple TV right now, and it rents or buys for $24.99. That is the price to watch the rebellion that changes Panem forever.
+- **CTA:** Open Apple TV and rent or buy the number one movie.
 - **Short link:** https://play-signal.org/hunger-games-f964  (play-signal.org/hunger-games-f964)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/hunger-games-f964; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/hunger-games-f964; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -61,11 +61,11 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ### Patch Notes & DLC: PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro
 - **Status:** NEW RELEASE — New Release · Dec 29
-- **Why it matters:** PC Gamer named the Razer Viper V4 Pro the best gaming mouse of 2026. The hardware award post went up December 29.
-- **Hook:** PC Gamer named the Razer Viper V4 Pro the best gaming mouse of 2026.
-- **Context:** The PC Gamer Hardware Awards picked a winner from the year's contenders. PC Gamer says this Razer mouse is almost flawless.
-- **Payoff:** The award post went up December 29, 2026. If you are shopping for a gaming mouse, this is the pick PC Gamer stands behind.
-- **CTA:** Read the PC Gamer Hardware Awards post for the full verdict.
+- **Why it matters:** PC Gamer named the Razer Viper V4 Pro the best gaming mouse of 2026. The award calls it almost flawless among this year's contenders.
+- **Hook:** PC Gamer picked the best gaming mouse of 2026.
+- **Context:** The PC Gamer Hardware Awards named the Razer Viper V4 Pro the best gaming mouse of the year, calling it almost flawless among a crowded field of contenders.
+- **Payoff:** The announcement landed December 29, 2026. If you are shopping for a mouse, this is the one PC Gamer says stands above the rest this year.
+- **CTA:** Read the PC Gamer Hardware Awards piece for the full verdict.
 - **Short link:** https://play-signal.org/pc-gamer  (play-signal.org/pc-gamer)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/pc-gamer; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/pc-gamer; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -78,17 +78,17 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ## Day 3 — Thursday, Dec 31
 
-### Free Games: Mystery Game 14 — Holiday Sale 2026
-- **Status:** NEXT UP — Starts today · 11 AM ET
-- **Why it matters:** Epic's next free game is still a mystery. It unlocks today at 11 AM ET and stays free for 24 hours only.
-- **Hook:** Epic's next free game is a mystery, and it unlocks today.
-- **Context:** Epic Games Store is teasing Mystery Game 14 for its Holiday Sale 2026. The title stays secret until the giveaway goes live.
-- **Payoff:** It unlocks Tuesday, December 29 at 11 AM ET and the window is 24 hours only. The price is $0, but the title is unknown.
-- **CTA:** Open Epic free games at 11 AM ET to see the reveal.
-- **Short link:** https://play-signal.org/mystery-game-fefb  (play-signal.org/mystery-game-fefb)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-fefb; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/mystery-game-fefb; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/mystery-game-fefb; bio link = https://play-signal.org/instagram
+### Free Games: Mystery Game 15 — Holiday Sale 2026
+- **Status:** NEXT UP — Starts tomorrow · 11 AM ET
+- **Why it matters:** Epic's next holiday giveaway unlocks Wednesday at 11 AM ET, and the title is still a mystery. The window is 24 hours only, so check back right away.
+- **Hook:** Epic's next free game is a mystery, and it unlocks tomorrow.
+- **Context:** The Epic Games Store holiday sale continues with a mystery giveaway. The title stays secret until the drop goes live on Wednesday, December 30 at 11 AM ET.
+- **Payoff:** The window is 24 hours only, so if you wait you miss it. Mystery drops have been worth grabbing, so set a reminder for 11 AM ET.
+- **CTA:** Open Epic's free games page Wednesday at 11 AM ET and claim it.
+- **Short link:** https://play-signal.org/mystery-game-4907  (play-signal.org/mystery-game-4907)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/mystery-game-4907; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/mystery-game-4907; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/mystery-game-4907; bio link = https://play-signal.org/instagram
 - **Source:** https://store.epicgames.com/en-US/free-games
 - [ ] Script copied
 - [ ] Clip filmed / edited
@@ -97,11 +97,11 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ### Steam Deals: Cyberpunk 2077
 - **Status:** −70% — Ends Mon · 1 PM ET
-- **Why it matters:** Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The deal ends Monday at 1 PM ET.
-- **Hook:** Cyberpunk 2077 is 70% off on Steam right now.
-- **Context:** It is an open-world action RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and body modification.
-- **Payoff:** The price is $17.99, down from $59.99. That is 70% off, and the sale ends Monday at 1 PM ET.
-- **CTA:** Open Steam and pick up Cyberpunk 2077 before Monday 1 PM ET.
+- **Why it matters:** Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Monday at 1 PM ET, so act before then.
+- **Hook:** Cyberpunk 2077 is seventy percent off on Steam this week.
+- **Context:** It is an open-world action-adventure RPG set in Night City, a megalopolis obsessed with power, glamor, and ceaseless body modification.
+- **Payoff:** The price drops to $17.99 from $59.99, and the sale ends Monday at 1 PM ET. That is a low price for a full open-world RPG.
+- **CTA:** Open Steam and add Cyberpunk 2077 to your library before Monday.
 - **Short link:** https://play-signal.org/cyberpunk  (play-signal.org/cyberpunk)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/cyberpunk; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/cyberpunk; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -116,11 +116,11 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ### Streaming Picks: Only Murders in the Building · S6E6
 - **Status:** TODAY — Streams today
-- **Why it matters:** Only Murders in the Building S6E6 streams today on Hulu. The show follows three New Yorkers who investigate true crime in their building.
-- **Hook:** Only Murders in the Building S6E6 streams today on Hulu.
-- **Context:** The comedy, crime, and mystery series follows three New Yorkers with a mutual interest in true crime who limit their sleuthing to their own building.
-- **Payoff:** Episode S6E6 is available to stream today on Hulu. If you are following the season, this is the next episode to watch.
-- **CTA:** Open Hulu today and stream Only Murders in the Building S6E6.
+- **Why it matters:** Only Murders in the Building returns with S6E6 on Hulu today. The show follows three New Yorkers who solve true crime in their own building.
+- **Hook:** Only Murders in the Building drops a new episode on Hulu today.
+- **Context:** The comedy-crime-mystery follows three New Yorkers who share an interest in solving true crime, but limit their amateur sleuthing to murders in their building.
+- **Payoff:** Season 6, episode 6 streams today on Hulu. If you are caught up, this is your evening sorted; if not, there is time to binge before spoilers spread.
+- **CTA:** Open Hulu tonight and stream the new Only Murders episode.
 - **Short link:** https://play-signal.org/only-murders-3d15  (play-signal.org/only-murders-3d15)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/only-murders-3d15; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/only-murders-3d15; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -131,18 +131,18 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Patch Notes & DLC: Apex Legends
-- **Status:** UPDATE — Patched Dec 16
-- **Why it matters:** Apex Legends posted an anti-cheat enforcement update on December 16. It targets unauthorized controller hardware and software, with a wave against 366,504 high-ranking players on Xbox and PlayStation.
-- **Hook:** Apex Legends is cracking down on controller cheating across Xbox and PlayStation.
-- **Context:** The December 16 anti-cheat enforcement update expands efforts across all platforms, focusing on unauthorized controller hardware and software that provide unfair gameplay advantages.
-- **Payoff:** New detection tools strengthened enforcement, and a recent wave targeted 366,504 high-ranking players on Xbox and PlayStation. If you play ranked, this affects the lobbies.
-- **CTA:** Read the full Apex Legends patch notes for the anti-cheat details.
-- **Short link:** https://play-signal.org/apex-legends  (play-signal.org/apex-legends)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/apex-legends; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/apex-legends; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/apex-legends; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/news/app/1172470/view/1852363463725892
+### Patch Notes & DLC: Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation
+- **Status:** NEW RELEASE — New Release · Dec 29
+- **Why it matters:** Warhammer: 40,000: Dark Heresy has a new release date after a month-long delay. The cRPG was hotly anticipated, so check the updated timing.
+- **Hook:** Warhammer: 40,000: Dark Heresy has a new release date.
+- **Context:** The hotly anticipated cRPG suffered a month-long delay, and IGN reports the new date has now been confirmed after that delay was locked in.
+- **Payoff:** The news landed December 29, 2026. If you were planning around the original date, the month-long slip is the thing to check before you commit.
+- **CTA:** Read the IGN report for the new Dark Heresy release date.
+- **Short link:** https://play-signal.org/warhammer  (play-signal.org/warhammer)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/warhammer; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/warhammer; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/warhammer; bio link = https://play-signal.org/instagram
+- **Source:** https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -150,18 +150,18 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ## Day 5 — Saturday, Jan 02
 
-### Steam Deals: Resident Evil Requiem
-- **Status:** −43% — Ends Mon · 1 PM ET
-- **Why it matters:** Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The deal ends Monday at 1 PM ET.
-- **Hook:** Resident Evil Requiem is 43% off on Steam right now.
-- **Context:** It is an action and adventure horror game with a tagline that promises to chill you to your core. Prepare to escape death.
-- **Payoff:** The price is $39.89, down from $69.99. That is 43% off, and the deal ends Monday at 1 PM ET.
-- **CTA:** Open Steam and grab Resident Evil Requiem before Monday 1 PM ET.
-- **Short link:** https://play-signal.org/resident-evil  (play-signal.org/resident-evil)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/resident-evil; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/resident-evil; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/resident-evil; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/3764200/
+### Steam Deals: 007 First Light
+- **Status:** −50% — Ends Mon · 1 PM ET
+- **Why it matters:** 007 First Light is 50% off on Steam at $34.99, down from $69.99. The sale ends Monday at 1 PM ET, so this is a short window.
+- **Hook:** 007 First Light is half off on Steam right now.
+- **Context:** IO Interactive's espionage action-adventure follows James Bond as a young, resourceful, and sometimes reckless recruit in MI6's training programme.
+- **Payoff:** The price is $34.99, down from $69.99, and the sale ends Monday at 1 PM ET. Half off is a solid entry point for a new Bond origin story.
+- **CTA:** Open Steam and pick up 007 First Light before Monday at 1 PM ET.
+- **Short link:** https://play-signal.org/first-light  (play-signal.org/first-light)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/first-light; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/first-light; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/first-light; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/3768760/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -169,11 +169,11 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ### Streaming Picks: Cook's Country from America's Test Kitchen · S19E12
 - **Status:** JAN 2 — Streams Sat, Jan 2
-- **Why it matters:** Cook's Country from America's Test Kitchen S19E12 streams Saturday, January 2 on PBS. It is the half-hour cooking show hosted by Julia Collin Davison and Bridget Lancaster.
-- **Hook:** Cook's Country from America's Test Kitchen S19E12 streams Saturday, January 2 on PBS.
-- **Context:** It is a half-hour cooking show distributed to public television stations, hosted by Julia Collin Davison and Bridget Lancaster, affiliated with the magazine.
-- **Payoff:** Episode S19E12 streams Saturday, January 2 on PBS. If you follow the show, this is the next episode to catch on the schedule.
-- **CTA:** Open PBS on Saturday, January 2 to stream S19E12.
+- **Why it matters:** Cook's Country from America's Test Kitchen returns with S19E12 on PBS Saturday, January 2. It is a half-hour cooking show from the test kitchen.
+- **Hook:** Cook's Country is back with a new episode on PBS this Saturday.
+- **Context:** The half-hour cooking show from America's Test Kitchen airs on public television, hosted by Julia Collin Davison and Bridget Lancaster, using the magazine's Brookline test kitchen as a set.
+- **Payoff:** Season 19, episode 12 streams Saturday, January 2 on PBS. It is a low-key weekend watch if you like practical recipes and test kitchen know-how.
+- **CTA:** Check your PBS station or app on Saturday, January 2.
 - **Short link:** https://play-signal.org/cook-s-f4cb  (play-signal.org/cook-s-f4cb)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/cook-s-f4cb; pinned comment = same link
 - **TikTok:** pinned comment = play-signal.org/cook-s-f4cb; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
@@ -186,35 +186,35 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ## Day 6 — Sunday, Jan 03
 
-### Patch Notes & DLC: Counter-Strike 2
+### Patch Notes & DLC: Apex Legends
 - **Status:** UPDATE — Patched Dec 16
-- **Why it matters:** Counter-Strike 2 patched on December 16 with Cache and Mirage fixes, Major Shop sticker sales, and new service medals starting January 1, 2027.
-- **Hook:** Counter-Strike 2 patched Cache, Mirage, and the Major Shop on December 16.
-- **Context:** The update fixes pixel gaps on Cache and Mirage, adjusts Inferno visibility, adds grenade clips under a manhole cover, and puts Major Shop stickers on sale.
-- **Payoff:** Champions Autograph Stickers are in the Major Shop after FURIA's win, and the next collection of service medals becomes available starting January 1, 2027.
-- **CTA:** Read the full Counter-Strike 2 patch notes on Steam News.
-- **Short link:** https://play-signal.org/counter-strike  (play-signal.org/counter-strike)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/counter-strike; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/counter-strike; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/counter-strike; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/news/app/730/view/1852363463726828
+- **Why it matters:** Apex Legends patched its anti-cheat enforcement on December 16. The update targets unauthorized controller hardware and software, with 366,504 high-ranking players hit.
+- **Hook:** Apex Legends just banned a huge wave of high-ranking cheaters.
+- **Context:** The December 16 anti-cheat update expands enforcement across all platforms, focusing on unauthorized controller hardware and software that give unfair gameplay advantages.
+- **Payoff:** The recent wave targeted 366,504 high-ranking players across Xbox and PlayStation. New detection tools are now live, so controller cheats are riskier than before.
+- **CTA:** Read the full Apex Legends patch notes for the enforcement details.
+- **Short link:** https://play-signal.org/apex-legends  (play-signal.org/apex-legends)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/apex-legends; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/apex-legends; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/apex-legends; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/news/app/1172470/view/1852363463725892
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Steam Deals: Baldur's Gate 3
-- **Status:** −35% — Ends Mon · 1 PM ET
-- **Why it matters:** Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The deal ends Monday at 1 PM ET.
-- **Hook:** Baldur's Gate 3 is 35% off on Steam right now.
-- **Context:** It is a story-rich, party-based RPG set in the Dungeons and Dragons universe, where your choices shape fellowship, betrayal, and survival.
-- **Payoff:** The price is $38.99, down from $59.99. That is 35% off, and the deal ends Monday at 1 PM ET.
-- **CTA:** Open Steam and grab Baldur's Gate 3 before Monday 1 PM ET.
-- **Short link:** https://play-signal.org/baldur-s  (play-signal.org/baldur-s)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/baldur-s; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/baldur-s; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/baldur-s; bio link = https://play-signal.org/instagram
-- **Source:** https://store.steampowered.com/app/1086940/
+### Steam Deals: Resident Evil Requiem
+- **Status:** −43% — Ends Mon · 1 PM ET
+- **Why it matters:** Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The deal ends Monday at 1 PM ET, so don't sit on it.
+- **Hook:** Resident Evil Requiem is forty-three percent off on Steam.
+- **Context:** The action-adventure horror entry promises a heart-stopping escape from death that will chill you to your core. It is a new chapter in the series.
+- **Payoff:** The price is $39.89, down from $69.99, and the sale ends Monday at 1 PM ET. That is the deepest cut on Requiem we have tracked.
+- **CTA:** Open Steam and grab Resident Evil Requiem before Monday afternoon.
+- **Short link:** https://play-signal.org/resident-evil  (play-signal.org/resident-evil)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/resident-evil; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/resident-evil; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/resident-evil; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/app/3764200/
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
@@ -224,10 +224,10 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 
 ### Streaming Picks: The Odyssey (2026)
 - **Status:** #2 MOVIE — Top chart · #2 movie
-- **Why it matters:** The Odyssey (2026) is the #2 movie on Apple TV. You can rent or buy it digitally for $19.99.
-- **Hook:** The Odyssey (2026) is the number two movie on Apple TV.
-- **Context:** Christopher Nolan brings Homer's saga of heroes, gods, and monsters to the screen as a mythic action epic shot around the globe, led by Matt Damon.
-- **Payoff:** It is the second movie on Apple TV, and you can rent or buy it digitally for $19.99. If you want the epic at home, this is the price.
+- **Why it matters:** The Odyssey (2026) is the number two movie on Apple TV. Christopher Nolan's mythic epic rents or buys for $19.99, led by Matt Damon and Tom Holland.
+- **Hook:** Christopher Nolan's The Odyssey is number two on Apple TV.
+- **Context:** Nolan brings Homer's saga of heroes, gods, and monsters to the screen as a mythic action epic shot around the globe, led by Matt Damon and Tom Holland.
+- **Payoff:** It sits at number two on Apple TV's movie chart and rents or buys for $19.99. The cast also includes Anne Hathaway, Zendaya, and Charlize Theron.
 - **CTA:** Open Apple TV and rent or buy The Odyssey for $19.99.
 - **Short link:** https://play-signal.org/odyssey  (play-signal.org/odyssey)
 - **YouTube Shorts:** description line 1 = https://play-signal.org/odyssey; pinned comment = same link
@@ -239,18 +239,18 @@ _Generated from `data.json` (snapshot 2026-12-29T12:46:59Z). Refresh data every 
 - [ ] Posted (TikTok / Shorts / Reels)
 - [ ] Pinned comment: short link + support link
 
-### Patch Notes & DLC: Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken c
-- **Status:** DLC — Dlc · Dec 19
-- **Why it matters:** Raft's first expansion, The Deep, was covered by Rock Paper Shotgun on December 19. The post describes it as a thalassophobic nightmare for fans of sunken content.
-- **Hook:** Raft's first expansion, The Deep, looks like a thalassophobic nightmare.
-- **Context:** Rock Paper Shotgun covered The Deep on December 19. It is Raft's first expansion, and the write-up calls it perfect for fans of sunken content.
-- **Payoff:** The expansion is Raft's first, and the coverage landed December 19, 2026. If you play Raft, this is the new content to watch.
-- **CTA:** Read the Rock Paper Shotgun post on Raft's The Deep.
-- **Short link:** https://play-signal.org/raft-s  (play-signal.org/raft-s)
-- **YouTube Shorts:** description line 1 = https://play-signal.org/raft-s; pinned comment = same link
-- **TikTok:** pinned comment = play-signal.org/raft-s; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
-- **Instagram:** Story link sticker = https://play-signal.org/raft-s; bio link = https://play-signal.org/instagram
-- **Source:** https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities
+### Patch Notes & DLC: Counter-Strike 2
+- **Status:** UPDATE — Patched Dec 16
+- **Why it matters:** Counter-Strike 2 patched on December 16 with map fixes and new service medals. Champions Autograph Stickers are also in the Major Shop, and all stickers are on sale.
+- **Hook:** Counter-Strike 2 has a new update with map fixes and medals.
+- **Context:** The December 16 patch fixes pixel gaps on Cache and Mirage, adjusts Inferno visibility, adds grenade clips, and brings the next collection of service medals starting January 1, 2027.
+- **Payoff:** Champions Autograph Stickers are now in the Major Shop, and all stickers there are on sale. If you play Cache, Mirage, or Inferno, the map fixes matter right away.
+- **CTA:** Read the full Counter-Strike 2 patch notes on Steam.
+- **Short link:** https://play-signal.org/counter-strike  (play-signal.org/counter-strike)
+- **YouTube Shorts:** description line 1 = https://play-signal.org/counter-strike; pinned comment = same link
+- **TikTok:** pinned comment = play-signal.org/counter-strike; end-card overlay shows it; don't promise a clickable bio/comment link unless the bio link is live
+- **Instagram:** Story link sticker = https://play-signal.org/counter-strike; bio link = https://play-signal.org/instagram
+- **Source:** https://store.steampowered.com/news/app/730/view/1852363463726828
 - [ ] Script copied
 - [ ] Clip filmed / edited
 - [ ] Posted (TikTok / Shorts / Reels)
