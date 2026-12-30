@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:41:59Z",
+ "updatedAt": "2026-12-30T00:42:06Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
@@ -260,7 +260,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
@@ -272,7 +272,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
     "imageAlt": "Resident Evil Requiem Steam header art",
-    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The deal ends Monday at 1 PM ET, so don't sit on it.",
+    "why": "Resident Evil Requiem is $39.89, 43% off its $69.99 price. The Steam sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -290,7 +290,7 @@
     "link": "https://store.steampowered.com/app/3764200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T18:41:59Z",
+    "date": "2026-12-30T00:42:06Z",
     "score": 91
    }
   },
@@ -595,19 +595,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "patch-1172470-1852363463725892",
     "title": "Apex Legends",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Anti-Cheat Enforcement Update - 12/16/2026",
+    "eyebrow": "Anti-cheat enforcement update",
     "deadline": "Patched Dec 16",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/header.jpg",
     "imageAlt": "Apex Legends Steam header art",
-    "why": "Apex Legends patched its anti-cheat enforcement on December 16. The update targets unauthorized controller hardware and software, with 366,504 high-ranking players hit.",
+    "why": "Apex Legends expanded anti-cheat enforcement on December 16, targeting unauthorized controller hardware and software. One wave hit 366,504 high-ranking Xbox and PlayStation players.",
     "facts": [
      [
       "Released",
@@ -635,19 +635,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "patch-730-1852363463726828",
     "title": "Counter-Strike 2",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Counter-Strike 2 Update",
+    "eyebrow": "Counter-Strike 2 update",
     "deadline": "Patched Dec 16",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/header.jpg",
     "imageAlt": "Counter-Strike 2 Steam header art",
-    "why": "Counter-Strike 2 patched on December 16 with map fixes and new service medals. Champions Autograph Stickers are also in the Major Shop, and all stickers are on sale.",
+    "why": "Counter-Strike 2's December 16 update adds Champions Autograph Stickers to the Major Shop and puts all stickers on sale. Cache and Mirage got fixes, and new service medals arrive January 1, 2027.",
     "facts": [
      [
       "Released",
@@ -1170,7 +1170,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
@@ -1182,7 +1182,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "imageAlt": "Cyberpunk 2077 Steam header art",
-    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Monday at 1 PM ET, so act before then.",
+    "why": "Cyberpunk 2077 is $17.99, 70% off its $59.99 list price. The discount runs until Monday at 1 PM ET on Steam.",
     "facts": [
      [
       "Price",
@@ -1200,7 +1200,7 @@
     "link": "https://store.steampowered.com/app/1091500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T18:41:59Z",
+    "date": "2026-12-30T00:42:06Z",
     "score": 97
    }
   },
@@ -1211,7 +1211,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "steam-1245620",
     "title": "ELDEN RING",
@@ -1223,7 +1223,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
     "imageAlt": "ELDEN RING Steam header art",
-    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The sale ends Monday at 1 PM ET, so act before then.",
+    "why": "ELDEN RING is $38.99, 35% off its $59.99 price. The Steam sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -1241,7 +1241,7 @@
     "link": "https://store.steampowered.com/app/1245620/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T18:41:59Z",
+    "date": "2026-12-30T00:42:06Z",
     "score": 88
    }
   },
@@ -1252,7 +1252,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
@@ -1264,7 +1264,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
     "imageAlt": "Baldur's Gate 3 Steam header art",
-    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Monday at 1 PM ET, so this is the window.",
+    "why": "Baldur's Gate 3 is $38.99, 35% off its $59.99 price. The Steam sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -1282,7 +1282,7 @@
     "link": "https://store.steampowered.com/app/1086940/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T18:41:59Z",
+    "date": "2026-12-30T00:42:06Z",
     "score": 88
    }
   },
@@ -1418,7 +1418,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
@@ -1430,7 +1430,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
     "imageAlt": "Red Dead Redemption 2 Steam header art",
-    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Monday at 1 PM ET, so this is the moment to grab it.",
+    "why": "Red Dead Redemption 2 is down to $14.99, 75% off its $59.99 price. The sale ends Monday at 1 PM ET, so this is the window to buy.",
     "facts": [
      [
       "Price",
@@ -1448,7 +1448,7 @@
     "link": "https://store.steampowered.com/app/1174180/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T18:41:59Z",
+    "date": "2026-12-30T00:42:06Z",
     "score": 97
    }
   },
@@ -1582,7 +1582,7 @@
    "slug": "first-light",
    "title": "007 First Light",
    "category": "steam",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-18T18:37:50Z",
    "lastSeen": "2026-12-29T18:42:17Z",
    "snapshot": {
@@ -1616,7 +1616,8 @@
     "expires": "2027-01-04T18:00:00Z",
     "date": "2026-12-29T18:41:59Z",
     "score": 94
-   }
+   },
+   "expiredRendered": true
   },
   "judas-director": {
    "id": "patch-news-6b360c0052c2",
@@ -2246,7 +2247,7 @@
    "slug": "vampire-party",
    "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game f",
    "category": "patches",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-20T12:36:44Z",
    "lastSeen": "2026-12-29T18:42:17Z",
    "snapshot": {
@@ -2279,7 +2280,8 @@
     "linkLabel": "Read announcement",
     "date": "2026-12-19T22:55:00Z",
     "score": 90
-   }
+   },
+   "expiredRendered": true
   },
   "mystery-game-c556": {
    "id": "epic-74af9838712c44f7a8c3fd70a42b8acb",
@@ -2828,7 +2830,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-23T06:51:58Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "tv-48830-2026-12-29",
     "title": "Only Murders in the Building · S6E6",
@@ -2841,7 +2843,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
     "imageLayout": "poster",
     "imageAlt": "Only Murders in the Building poster",
-    "why": "Only Murders in the Building returns with S6E6 on Hulu today. The show follows three New Yorkers who solve true crime in their own building.",
+    "why": "Only Murders in the Building S6E6 streams today on Hulu. Three New Yorkers with a true crime habit keep their sleuthing to their own building.",
     "facts": [
      [
       "Date",
@@ -2869,7 +2871,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-23T06:51:58Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "tv-33234-2026-12-29",
     "title": "The Boulet Brothers' Dragula · S7E10",
@@ -2882,7 +2884,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/483/1209526.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Boulet Brothers' Dragula poster",
-    "why": "The Boulet Brothers' Dragula S7E10 streams on Shudder today. It is a drag competition that pushes the envelope with challenges like being buried alive.",
+    "why": "The Boulet Brothers' Dragula S7E10 streams today on Shudder. The competition pushes drag performers through themes like Zombie and challenges like being buried alive.",
     "facts": [
      [
       "Date",
@@ -2910,7 +2912,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-23T06:51:58Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "movie-apple-2-the-odyssey-2026",
     "title": "The Odyssey (2026)",
@@ -2923,7 +2925,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Odyssey (2026) movie poster",
-    "why": "The Odyssey (2026) is the number two movie on Apple TV. Christopher Nolan's mythic epic rents or buys for $19.99, led by Matt Damon and Tom Holland.",
+    "why": "The Odyssey (2026) is the number two movie on Apple TV. Christopher Nolan's mythic action epic rents or buys for $19.99.",
     "facts": [
      [
       "Chart",
@@ -3158,19 +3160,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-24T00:43:39Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "patch-440-1852363463756878",
     "title": "Team Fortress 2",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Team Fortress 2 Update Released",
+    "eyebrow": "Team Fortress 2 update",
     "deadline": "Patched Dec 23",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 patched on December 23 with map script and item fixes. The update also corrects several Unusual effects and cosmetic rigging issues.",
+    "why": "Team Fortress 2's December 23 update fixes map scripts and item sounds and cleans up several Unusual effects. It also fixes paint regions and rigging on community items.",
     "facts": [
      [
       "Released",
@@ -3322,19 +3324,19 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-25T00:43:53Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "patch-230410-1852363463760547",
     "title": "Warframe",
     "category": "patches",
     "source": "Steam News",
-    "eyebrow": "Warframe Over the Holidays",
+    "eyebrow": "Warframe over the holidays",
     "deadline": "Patched Dec 24",
     "badge": "UPDATE",
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
     "imageAlt": "Warframe Steam header art",
-    "why": "Warframe posted a holiday update on December 24. Digital Extremes shared places to start in the Origin and Tau Systems over the break.",
+    "why": "Digital Extremes posted a holiday update on December 24 with suggestions for what to do in the Origin and Tau Systems over the break. It is a catch-up note, not a big patch.",
     "facts": [
      [
       "Released",
@@ -3612,9 +3614,9 @@
    "slug": "schedule-i",
    "title": "Schedule I",
    "category": "steam",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-27T06:42:50Z",
-   "lastSeen": "2026-12-29T12:47:35Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "steam-3164500",
     "title": "Schedule I",
@@ -3626,7 +3628,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
     "imageAlt": "Schedule I Steam header art",
-    "why": "Schedule I is 40% off on Steam at $11.99, down from $19.99. The deal ends Monday at 1 PM ET.",
+    "why": "Schedule I is $11.99, 40% off its $19.99 price. The Steam discount ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -3644,10 +3646,9 @@
     "link": "https://store.steampowered.com/app/3164500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-29T12:46:59Z",
+    "date": "2026-12-30T00:42:06Z",
     "score": 87
-   },
-   "expiredRendered": true
+   }
   },
   "cook-s-f4cb": {
    "id": "tv-3850-2027-01-02",
@@ -3656,7 +3657,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-27T06:42:50Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "tv-3850-2027-01-02",
     "title": "Cook's Country from America's Test Kitchen · S19E12",
@@ -3669,7 +3670,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603951.jpg",
     "imageLayout": "poster",
     "imageAlt": "Cook's Country from America's Test Kitchen poster",
-    "why": "Cook's Country from America's Test Kitchen returns with S19E12 on PBS Saturday, January 2. It is a half-hour cooking show from the test kitchen.",
+    "why": "Cook's Country from America's Test Kitchen S19E12 streams Saturday, January 2, on PBS. Hosts Julia Collin Davison and Bridget Lancaster lead the half-hour cooking show.",
     "facts": [
      [
       "Date",
@@ -3822,7 +3823,7 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-28T18:40:38Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "epic-6530149f2d574e2a923fe059027e1473",
     "title": "The Survivalists",
@@ -3834,7 +3835,7 @@
     "badgeTone": "lime",
     "image": "https://cdn1.epicgames.com/spt-assets/461d258b51204df48ff688cd5a1dcf76/the-survivalists-fldzj.png",
     "imageAlt": "Key art for The Survivalists",
-    "why": "The Survivalists is free on the Epic Games Store right now. Claim it once before Wednesday at 11 AM ET and it stays in your library for good.",
+    "why": "The Survivalists is free on Epic Games Store right now. Claim it once before tomorrow at 11 AM ET and it stays in your library for good.",
     "facts": [
      [
       "Price",
@@ -3905,7 +3906,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-29T07:08:05Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "tv-78966-2027-01-04",
     "title": "Here Come the Irish · S3E4",
@@ -3918,7 +3919,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626531.jpg",
     "imageLayout": "poster",
     "imageAlt": "Here Come the Irish poster",
-    "why": "Here Come the Irish S3E4 streams on Peacock Monday, January 4. The series documents Notre Dame Fighting Irish football on and off the field.",
+    "why": "Here Come the Irish S3E4 streams Monday, January 4, on Peacock. The series documents Notre Dame Fighting Irish football on and off the field.",
     "facts": [
      [
       "Date",
@@ -3946,7 +3947,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-29T07:08:05Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "movie-apple-1-the-hunger-games-sunrise-on-the-",
     "title": "The Hunger Games: Sunrise on the Reaping",
@@ -3959,7 +3960,7 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/5e/31/6f5e31e6-cd9e-8bf6-2937-f0f2b201736c/THGSunriseOnTheReaping_iTunesStore_Movies_Cvr.png/600x900bb.jpg",
     "imageLayout": "poster",
     "imageAlt": "The Hunger Games: Sunrise on the Reaping movie poster",
-    "why": "The Hunger Games: Sunrise on the Reaping is the number one movie on Apple TV. It rents or buys for $24.99 and is set 24 years before the original.",
+    "why": "The Hunger Games: Sunrise on the Reaping is the number one movie on Apple TV. It rents or buys for $24.99, set 24 years before the original story.",
     "facts": [
      [
       "Chart",
@@ -3987,7 +3988,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-29T12:47:35Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "patch-news-d05309e13056",
     "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro",
@@ -3999,7 +4000,7 @@
     "badgeTone": "lime",
     "image": "https://cdn.mos.cms.futurecdn.net/4qjbkPSeRAALzmWpRbFwB7-1920-80.png",
     "imageAlt": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 announcement art",
-    "why": "PC Gamer named the Razer Viper V4 Pro the best gaming mouse of 2026. The award calls it almost flawless among this year's contenders.",
+    "why": "PC Gamer's Hardware Awards named the Razer Viper V4 Pro the best gaming mouse of 2026. The pick is worth a look if you are shopping for a mouse.",
     "facts": [
      [
       "Released",
@@ -4027,7 +4028,7 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-29T18:42:17Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "epic-59e442a7230d4f5ea04d51c79d4eda1e",
     "title": "Mystery Game 15 — Holiday Sale 2026",
@@ -4039,7 +4040,7 @@
     "badgeTone": "amber",
     "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-b1e1c0417119453faf655c6040909c25",
     "imageAlt": "Epic Games Store mystery giveaway teaser art",
-    "why": "Epic's next holiday giveaway unlocks Wednesday at 11 AM ET, and the title is still a mystery. The window is 24 hours only, so check back right away.",
+    "why": "Epic's next giveaway is still a mystery title. It unlocks tomorrow at 11 AM ET and stays free for 24 hours only, so check back early.",
     "facts": [
      [
       "Price",
@@ -4068,7 +4069,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-29T18:42:17Z",
-   "lastSeen": "2026-12-29T18:42:17Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
    "snapshot": {
     "id": "patch-news-259b392b7bbc",
     "title": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Confirmation",
@@ -4080,7 +4081,7 @@
     "badgeTone": "lime",
     "image": "https://assets-prd.ignimgs.com/2026/12/29/screenshot-2026-12-29-153501-1798558511816.png",
     "imageAlt": "Warhammer: 40,000: Dark Heresy Gets New Release Date After Month-Long Delay Conf announcement art",
-    "why": "Warhammer: 40,000: Dark Heresy has a new release date after a month-long delay. The cRPG was hotly anticipated, so check the updated timing.",
+    "why": "Warhammer 40,000: Dark Heresy has a new release date after a month-long delay. IGN reports the cRPG slipped by a month, so check the new date before planning.",
     "facts": [
      [
       "Released",
@@ -4098,6 +4099,46 @@
     "link": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
     "linkLabel": "Read announcement",
     "date": "2026-12-29T15:38:59Z",
+    "score": 92
+   }
+  },
+  "steam-slop": {
+   "id": "patch-news-5eb273c1fd01",
+   "slug": "steam-slop",
+   "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+   "category": "patches",
+   "active": true,
+   "firstSeen": "2026-12-30T00:42:24Z",
+   "lastSeen": "2026-12-30T00:42:24Z",
+   "snapshot": {
+    "id": "patch-news-5eb273c1fd01",
+    "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+    "category": "patches",
+    "source": "PC Gamer",
+    "eyebrow": "DLC & announcements",
+    "deadline": "New Release · Dec 29",
+    "badge": "NEW RELEASE",
+    "badgeTone": "lime",
+    "image": "https://cdn.mos.cms.futurecdn.net/dwUezZmNHw6q3fGa9eTTVb-1920-80.jpg",
+    "imageAlt": "Steam slop is a problem, but stricter Valve curation is a fraught solution announcement art",
+    "why": "PC Gamer argues Steam slop is a real problem but stricter Valve curation is a fraught fix. Over 35,000 games released on Steam this year.",
+    "facts": [
+     [
+      "Released",
+      "Dec 29, 2026"
+     ],
+     [
+      "Source",
+      "PC Gamer"
+     ],
+     [
+      "Focus",
+      "Steam slop is a problem, but stricter Valve…"
+     ]
+    ],
+    "link": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+    "linkLabel": "Read announcement",
+    "date": "2026-12-29T20:00:00Z",
     "score": 92
    }
   }
