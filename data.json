@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2027-01-01T12:43:24Z",
+  "updatedAt": "2027-01-01T18:36:03Z",
   "ticker": [
     {
       "tag": "EPIC",
       "tone": "free",
-      "text": "PAYDAY 3 is free on Epic until Thu, Jan 7 at 11 AM ET. Claim it and keep it"
+      "text": "PAYDAY 3 is free on Epic until Thu, Jan 7 at 11 AM ET, and it is yours to keep"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "Red Dead Redemption 2 is 75% off at $14.99 on Steam. Ends Mon at 1 PM ET"
+      "text": "Red Dead Redemption 2 is 75% off at $14.99, down from $59.99, until Mon at 1 PM ET"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "Cyberpunk 2077 is 70% off at $17.99 on Steam. Ends Mon at 1 PM ET"
+      "text": "Cyberpunk 2077 is 70% off at $17.99, down from $59.99, until Mon at 1 PM ET"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "Resident Evil Requiem is 43% off at $39.89 on Steam. Ends Mon at 1 PM ET"
+      "text": "007 First Light is 50% off at $34.99, down from $69.99, until Mon at 1 PM ET"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "Baldur's Gate 3 is 35% off at $38.99 on Steam. Ends Mon at 1 PM ET"
+      "text": "Resident Evil Requiem is 43% off at $39.89, down from $69.99, until Mon at 1 PM ET"
     },
     {
       "tag": "STEAM",
       "tone": "steam",
-      "text": "ELDEN RING is 35% off at $38.99 on Steam. Ends Mon at 1 PM ET"
+      "text": "Baldur's Gate 3 and ELDEN RING are each 35% off at $38.99, down from $59.99, until Mon"
     },
     {
-      "tag": "STEAM",
-      "tone": "steam",
-      "text": "Marvel's Spider-Man 2 is 33% off at $40.19 on Steam. Ends Mon at 1 PM ET"
+      "tag": "STREAM",
+      "tone": "stream",
+      "text": "The Hunger Games: Sunrise on the Reaping is the #1 movie on Apple TV at $24.99 to rent or buy"
     },
     {
       "tag": "PBS",
@@ -57,7 +57,7 @@
       "badgeTone": "lime",
       "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
       "imageAlt": "Key art for PAYDAY 3",
-      "why": "PAYDAY 3 is free on the Epic Games Store until Thursday, January 7 at 11 AM ET. Claim it once and it stays in your library forever, so there is no reason to wait.",
+      "why": "PAYDAY 3 is free on the Epic Games Store through Thursday, Jan 7 at 11 AM ET. Claim it once and it stays in your library for good, so grab it before the window closes.",
       "facts": [
         [
           "Price",
@@ -79,17 +79,17 @@
       "expires": "2027-01-07T16:00:00Z",
       "tags": "payday 3 epic free giveaway keep forever ",
       "pitch": {
-        "hook": "Epic is giving away PAYDAY 3, and it is yours to keep.",
-        "context": "PAYDAY 3 is free on the Epic Games Store right now for PC players. You claim it once and it stays in your library forever.",
-        "payoff": "The offer ends Thursday, January 7 at 11 AM ET. After that, the price comes back, so grab it before the deadline and keep it for good.",
-        "cta": "Open the Epic Games Store and claim PAYDAY 3 before Thursday morning.",
+        "hook": "PAYDAY 3 is free on Epic Games Store right now.",
+        "context": "Epic is giving away PAYDAY 3 on PC. You claim it once through the Epic Games Store, and the game is yours to keep forever.",
+        "payoff": "The catch is the clock: the giveaway ends Thursday, Jan 7 at 11 AM ET. After that, you pay. Claim it now and it stays in your library.",
+        "cta": "Head to the Epic Games Store and claim PAYDAY 3 now.",
         "altHooks": [
-          "PAYDAY 3 is free on Epic, but only until Thursday morning.",
-          "Want a free game you actually keep? PAYDAY 3 is waiting on Epic."
+          "Epic is handing out PAYDAY 3, and you keep it for good.",
+          "Free game alert: PAYDAY 3 costs nothing on Epic this week."
         ],
         "altCtas": [
-          "Claim PAYDAY 3 on Epic now and keep it forever.",
-          "Head to Epic and add PAYDAY 3 to your library today."
+          "Open Epic Games Store and grab PAYDAY 3 before Thursday morning.",
+          "Claim PAYDAY 3 on Epic before the Thursday deadline."
         ]
       }
     },
@@ -104,7 +104,7 @@
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
       "imageAlt": "Red Dead Redemption 2 Steam header art",
-      "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Monday at 1 PM ET, so this is the moment if you have been holding out.",
+      "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The sale ends Monday at 1 PM ET, so this is the cheapest window to grab the outlaw adventure.",
       "facts": [
         [
           "Price",
@@ -122,21 +122,21 @@
       "link": "https://store.steampowered.com/app/1174180/",
       "linkLabel": "Open on Steam",
       "score": 97,
-      "date": "2027-01-01T12:43:24Z",
+      "date": "2027-01-01T18:36:03Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "red dead redemption 2 steam deal discount action adventure arthur morgan and the van der linde gang are outlaws on the run. with federal agents and bounty hunters massing on their heels, the gang must rob, steal, and fight their way across the rugged heartland in order to survive.",
       "pitch": {
-        "hook": "Red Dead Redemption 2 just dropped to $14.99 on Steam.",
-        "context": "Rockstar's outlaw epic follows Arthur Morgan and the Van der Linde Gang as they rob, steal, and fight to survive across the heartland.",
-        "payoff": "That is 75% off the usual $59.99, and the deal ends Monday at 1 PM ET. A huge open-world game for the price of a lunch.",
+        "hook": "Red Dead Redemption 2 is 75% off on Steam right now.",
+        "context": "It is Arthur Morgan and the Van der Linde Gang on the run, robbing, stealing, and fighting across the rugged heartland while federal agents and bounty hunters close in.",
+        "payoff": "The price is $14.99, down from $59.99. That is 75% off, but the sale ends Monday at 1 PM ET, so the discount does not wait around.",
         "cta": "Open Steam and grab Red Dead Redemption 2 before Monday afternoon.",
         "altHooks": [
-          "Seventy-five percent off Red Dead Redemption 2 ends Monday at 1 PM ET.",
-          "The best open-world deal on Steam right now is Red Dead Redemption 2."
+          "Seventy-five percent off Red Dead Redemption 2 on Steam.",
+          "Red Dead Redemption 2 just dropped to $14.99 on Steam."
         ],
         "altCtas": [
-          "Check the Steam page and pick it up for $14.99.",
-          "Add Red Dead Redemption 2 to your cart before the Monday cutoff."
+          "Check the Steam page and pick it up before the sale ends.",
+          "Buy Red Dead Redemption 2 on Steam before Monday at 1 PM ET."
         ]
       }
     },
@@ -151,7 +151,7 @@
       "badgeTone": "pink",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "imageAlt": "Cyberpunk 2077 Steam header art",
-      "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount ends Monday at 1 PM ET, so the window is short.",
+      "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The discount runs until Monday at 1 PM ET, so Night City is cheap for a short window.",
       "facts": [
         [
           "Price",
@@ -169,21 +169,68 @@
       "link": "https://store.steampowered.com/app/1091500/",
       "linkLabel": "Open on Steam",
       "score": 97,
-      "date": "2027-01-01T12:43:24Z",
+      "date": "2027-01-01T18:36:03Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "cyberpunk 2077 steam deal discount rpg cyberpunk 2077 is an open-world, action-adventure rpg set in the dark future of night city — a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
       "pitch": {
-        "hook": "Cyberpunk 2077 is $17.99 on Steam right now.",
-        "context": "It is an open-world, action-adventure RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and body modification.",
-        "payoff": "That is 70% off the $59.99 list price. The sale ends Monday at 1 PM ET, so if Night City has been on your list, move now.",
-        "cta": "Open Steam and buy Cyberpunk 2077 before Monday at 1 PM ET.",
+        "hook": "Cyberpunk 2077 is 70% off on Steam this weekend.",
+        "context": "It is an open-world action-adventure RPG set in Night City, a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
+        "payoff": "You pay $17.99 instead of $59.99. That is 70% off, and the sale ends Monday at 1 PM ET, so the price goes back up after that.",
+        "cta": "Open Steam and add Cyberpunk 2077 to your cart today.",
         "altHooks": [
-          "Night City for $17.99: Cyberpunk 2077 is 70% off on Steam.",
-          "Cyberpunk 2077 is cheaper than ever on Steam, but only until Monday."
+          "Night City is 70% cheaper on Steam right now.",
+          "Cyberpunk 2077 is down to $17.99 on Steam."
         ],
         "altCtas": [
-          "Grab Cyberpunk 2077 on Steam while the 70% discount lasts.",
-          "Head to Steam and add Cyberpunk 2077 to your library today."
+          "Grab Cyberpunk 2077 on Steam before Monday at 1 PM ET.",
+          "Head to Steam and buy it before the discount ends."
+        ]
+      }
+    },
+    {
+      "id": "steam-3768760",
+      "category": "steam",
+      "title": "007 First Light",
+      "source": "Steam",
+      "eyebrow": "Big cut · limited time",
+      "deadline": "Ends Mon · 1 PM ET",
+      "badge": "−50%",
+      "badgeTone": "pink",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/dbe86ebd2edb4c77d113e9e2feefeb90189fabc9/header.jpg?t=1796919836",
+      "imageAlt": "007 First Light Steam header art",
+      "why": "007 First Light is 50% off on Steam at $34.99, down from $69.99. IO Interactive's espionage action-adventure follows a young Bond in MI6 training, and the sale ends Monday at 1 PM ET.",
+      "facts": [
+        [
+          "Price",
+          "$34.99 · was $69.99"
+        ],
+        [
+          "Discount",
+          "50% off"
+        ],
+        [
+          "Ends",
+          "Mon · 1 PM ET"
+        ]
+      ],
+      "link": "https://store.steampowered.com/app/3768760/",
+      "linkLabel": "Open on Steam",
+      "score": 94,
+      "date": "2027-01-01T18:36:03Z",
+      "expires": "2027-01-04T18:00:00Z",
+      "tags": "007 first light steam deal discount action adventure earn the number. 007 first light is a thrilling espionage action-adventure game from io interactive. follow james bond as a young, resourceful and sometimes reckless recruit in mi6's training programme, and discover an origin story of the world’s most famous…",
+      "pitch": {
+        "hook": "007 First Light is half off on Steam right now.",
+        "context": "It is IO Interactive's espionage action-adventure. You follow James Bond as a young, resourceful, sometimes reckless recruit in MI6's training programme, and see how the famous agent began.",
+        "payoff": "The price is $34.99, down from $69.99. That is 50% off, and the sale ends Monday at 1 PM ET, so the half-price window is short.",
+        "cta": "Open Steam and pick up 007 First Light before Monday afternoon.",
+        "altHooks": [
+          "Half off 007 First Light on Steam this week.",
+          "007 First Light drops to $34.99 on Steam."
+        ],
+        "altCtas": [
+          "Check the Steam listing and buy before the sale ends.",
+          "Grab 007 First Light on Steam before Monday at 1 PM ET."
         ]
       }
     },
@@ -198,7 +245,7 @@
       "badgeTone": "amber",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
       "imageAlt": "Resident Evil Requiem Steam header art",
-      "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The sale ends Monday at 1 PM ET, so the cut is live for a short stretch.",
+      "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The survival horror deal ends Monday at 1 PM ET, so the discount is live for a short stretch.",
       "facts": [
         [
           "Price",
@@ -216,21 +263,21 @@
       "link": "https://store.steampowered.com/app/3764200/",
       "linkLabel": "Open on Steam",
       "score": 91,
-      "date": "2027-01-01T12:43:24Z",
+      "date": "2027-01-01T18:36:03Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "resident evil requiem steam deal discount action adventure requiem for the dead. nightmare for the living. prepare to escape death in a heart-stopping experience that will chill you to your core.",
       "pitch": {
         "hook": "Resident Evil Requiem is 43% off on Steam right now.",
-        "context": "Requiem for the dead, nightmare for the living. It is an action and adventure horror game built to chill you to your core.",
-        "payoff": "The price is $39.89, down from $69.99, and the deal ends Monday at 1 PM ET. If you have been waiting on a cut, this is it.",
-        "cta": "Open Steam and pick up Resident Evil Requiem before Monday afternoon.",
+        "context": "It is an action-adventure horror game with a simple promise: escape death in a heart-stopping experience built to chill you to your core.",
+        "payoff": "The price is $39.89, down from $69.99. That is 43% off, and the sale ends Monday at 1 PM ET, so the cut disappears after that.",
+        "cta": "Open Steam and grab Resident Evil Requiem before Monday afternoon.",
         "altHooks": [
-          "Resident Evil Requiem just fell to $39.89 on Steam.",
-          "A 43% cut on Resident Evil Requiem ends Monday at 1 PM ET."
+          "Resident Evil Requiem is under forty dollars on Steam.",
+          "Forty-three percent off Resident Evil Requiem on Steam."
         ],
         "altCtas": [
-          "Check the Steam listing and grab Requiem at $39.89.",
-          "Add Resident Evil Requiem to your cart before the Monday deadline."
+          "Check the Steam page and buy before the sale ends.",
+          "Pick up Resident Evil Requiem on Steam before Monday at 1 PM ET."
         ]
       }
     },
@@ -245,7 +292,7 @@
       "badgeTone": "amber",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
       "imageAlt": "Baldur's Gate 3 Steam header art",
-      "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The sale ends Monday at 1 PM ET, so the discount will not stick around.",
+      "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The story-rich, party-based RPG set in the Dungeons & Dragons universe is discounted until Monday at 1 PM ET.",
       "facts": [
         [
           "Price",
@@ -263,21 +310,21 @@
       "link": "https://store.steampowered.com/app/1086940/",
       "linkLabel": "Open on Steam",
       "score": 88,
-      "date": "2027-01-01T12:43:24Z",
+      "date": "2027-01-01T18:36:03Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "baldur's gate 3 steam deal discount adventure rpg strategy baldur’s gate 3 is a story-rich, party-based rpg set in the universe of dungeons & dragons, where your choices shape a tale of fellowship and betrayal, survival and sacrifice, and the lure of absolute power.",
       "pitch": {
         "hook": "Baldur's Gate 3 is 35% off on Steam right now.",
-        "context": "It is a story-rich, party-based RPG set in the Dungeons and Dragons universe, where your choices shape fellowship, betrayal, and survival.",
-        "payoff": "The price is $38.99, down from $59.99, and the sale ends Monday at 1 PM ET. A long RPG for less than forty bucks is a solid pickup.",
-        "cta": "Open Steam and buy Baldur's Gate 3 before Monday at 1 PM ET.",
+        "context": "It is a story-rich, party-based RPG set in the Dungeons & Dragons universe, where your choices shape a tale of fellowship, betrayal, survival, and sacrifice.",
+        "payoff": "You pay $38.99 instead of $59.99. That is 35% off, and the sale ends Monday at 1 PM ET, so the lower price only lasts through the weekend.",
+        "cta": "Open Steam and add Baldur's Gate 3 to your library.",
         "altHooks": [
-          "Baldur's Gate 3 dropped to $38.99 on Steam.",
-          "Thirty-five percent off Baldur's Gate 3 ends Monday at 1 PM ET."
+          "Baldur's Gate 3 is down to $38.99 on Steam.",
+          "Thirty-five percent off Baldur's Gate 3 this weekend."
         ],
         "altCtas": [
-          "Grab Baldur's Gate 3 on Steam while the 35% cut lasts.",
-          "Head to Steam and start your party before the sale ends."
+          "Grab Baldur's Gate 3 on Steam before Monday at 1 PM ET.",
+          "Check the Steam page and buy before the sale ends."
         ]
       }
     },
@@ -292,7 +339,7 @@
       "badgeTone": "amber",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "imageAlt": "ELDEN RING Steam header art",
-      "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The sale ends Monday at 1 PM ET, so the discount is live for a short window.",
+      "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The fantasy action RPG is discounted until Monday at 1 PM ET, so the price holds through the weekend only.",
       "facts": [
         [
           "Price",
@@ -310,68 +357,21 @@
       "link": "https://store.steampowered.com/app/1245620/",
       "linkLabel": "Open on Steam",
       "score": 88,
-      "date": "2027-01-01T12:43:24Z",
+      "date": "2027-01-01T18:36:03Z",
       "expires": "2027-01-04T18:00:00Z",
       "tags": "elden ring steam deal discount action rpg the critically acclaimed fantasy action rpg. rise, tarnished, and be guided by grace to brandish the power of the elden ring and become an elden lord in the lands between.",
       "pitch": {
         "hook": "ELDEN RING is 35% off on Steam right now.",
-        "context": "It is the acclaimed fantasy action RPG where you rise as Tarnished, guided by grace, to become Elden Lord in the Lands Between.",
-        "payoff": "The price is $38.99, down from $59.99, and the sale ends Monday at 1 PM ET. If you have been waiting to enter the Lands Between, this is the window.",
+        "context": "It is the fantasy action RPG where you rise as a Tarnished, guided by grace, to brandish the power of the Elden Ring and become Elden Lord in the Lands Between.",
+        "payoff": "The price is $38.99, down from $59.99. That is 35% off, and the sale ends Monday at 1 PM ET, so the discount is gone after that.",
         "cta": "Open Steam and pick up ELDEN RING before Monday afternoon.",
         "altHooks": [
-          "ELDEN RING just dropped to $38.99 on Steam.",
-          "A 35% cut on ELDEN RING ends Monday at 1 PM ET."
+          "ELDEN RING drops to $38.99 on Steam this weekend.",
+          "Thirty-five percent off ELDEN RING on Steam right now."
         ],
         "altCtas": [
-          "Check the Steam page and grab ELDEN RING at $38.99.",
-          "Add ELDEN RING to your cart before the Monday deadline."
-        ]
-      }
-    },
-    {
-      "id": "steam-2651280",
-      "category": "steam",
-      "title": "Marvel's Spider-Man 2",
-      "source": "Steam",
-      "eyebrow": "Steam deal · limited time",
-      "deadline": "Ends Mon · 1 PM ET",
-      "badge": "−33%",
-      "badgeTone": "amber",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
-      "imageAlt": "Marvel's Spider-Man 2 Steam header art",
-      "why": "Marvel's Spider-Man 2 is 33% off on Steam at $40.19, down from $59.99. The deal ends Monday at 1 PM ET, so the cut is live for a short stretch.",
-      "facts": [
-        [
-          "Price",
-          "$40.19 · was $59.99"
-        ],
-        [
-          "Discount",
-          "33% off"
-        ],
-        [
-          "Ends",
-          "Mon · 1 PM ET"
-        ]
-      ],
-      "link": "https://store.steampowered.com/app/2651280/",
-      "linkLabel": "Open on Steam",
-      "score": 87,
-      "date": "2027-01-01T12:43:24Z",
-      "expires": "2027-01-04T18:00:00Z",
-      "tags": "marvel's spider-man 2 steam deal discount action adventure be greater. together. the incredible power of the symbiote forces peter parker and miles morales into a desperate fight as they balance their lives, friendships, and their duty to protect in an exciting chapter of the critically acclaimed spider-man franchise…",
-      "pitch": {
-        "hook": "Marvel's Spider-Man 2 is 33% off on Steam right now.",
-        "context": "Peter Parker and Miles Morales face the symbiote's power while balancing their lives, friendships, and their duty to protect the city.",
-        "payoff": "The price is $40.19, down from $59.99, and the sale ends Monday at 1 PM ET. A big action game for about forty bucks is a fair pickup.",
-        "cta": "Open Steam and buy Marvel's Spider-Man 2 before Monday afternoon.",
-        "altHooks": [
-          "Spider-Man 2 dropped to $40.19 on Steam.",
-          "A 33% cut on Marvel's Spider-Man 2 ends Monday at 1 PM ET."
-        ],
-        "altCtas": [
-          "Check the Steam listing and grab Spider-Man 2 at $40.19.",
-          "Add Marvel's Spider-Man 2 to your cart before the Monday deadline."
+          "Check the Steam page and buy before the sale ends.",
+          "Grab ELDEN RING on Steam before Monday at 1 PM ET."
         ]
       }
     },
@@ -387,7 +387,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603951.jpg",
       "imageLayout": "poster",
       "imageAlt": "Cook's Country from America's Test Kitchen poster",
-      "why": "Cook's Country from America's Test Kitchen season 19 episode 12 streams tomorrow on PBS. It is a half-hour cooking show from the America's Test Kitchen team, so set a reminder if you follow the series.",
+      "why": "Cook's Country from America's Test Kitchen returns with S19E12 tomorrow on PBS. The half-hour cooking show is hosted by Julia Collin Davison and Bridget Lancaster, so set a reminder if you watch.",
       "facts": [
         [
           "Date",
@@ -410,16 +410,16 @@
       "tags": "cook's country from america's test kitchen pbs streaming upcoming new episode food \"cook's country from america's test kitchen\" is a half-hour cooking show distributed to public television stations (reruns airing on create) in the united states, which are also available in most canadian markets. the show's hosts are julia collin davison & bridget lancaster; the show and the magazi",
       "pitch": {
         "hook": "Cook's Country from America's Test Kitchen has a new episode tomorrow.",
-        "context": "Season 19, episode 12 of the half-hour cooking show streams tomorrow on PBS. It is affiliated with America's Test Kitchen and its Brookline test kitchen.",
-        "payoff": "The episode lands tomorrow on PBS. If you follow the show, this is a simple reminder to tune in and catch the new half hour.",
-        "cta": "Check PBS tomorrow and watch the new Cook's Country episode.",
+        "context": "It is the half-hour cooking show on PBS, hosted by Julia Collin Davison and Bridget Lancaster. The magazine's test kitchen in Brookline, Massachusetts, serves as the set.",
+        "payoff": "Season 19, episode 12 streams tomorrow on PBS. If you follow the show, this is the next one on the schedule, so it is worth a reminder tonight.",
+        "cta": "Check PBS tomorrow for Cook's Country S19E12.",
         "altHooks": [
-          "New Cook's Country from America's Test Kitchen lands tomorrow on PBS.",
-          "PBS has a fresh Cook's Country episode tomorrow. Here is the reminder."
+          "New Cook's Country episode lands tomorrow on PBS.",
+          "Cook's Country S19E12 streams tomorrow on PBS."
         ],
         "altCtas": [
-          "Set a reminder to stream Cook's Country on PBS tomorrow.",
-          "Open PBS tomorrow and catch season 19, episode 12."
+          "Open the PBS listing and set a reminder for tomorrow.",
+          "Look up Cook's Country on PBS and catch S19E12 tomorrow."
         ]
       }
     },
@@ -435,7 +435,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626531.jpg",
       "imageLayout": "poster",
       "imageAlt": "Here Come the Irish poster",
-      "why": "Here Come the Irish season 3 episode 4 streams Monday, January 4 on Peacock. The series documents life on and off the field for the Notre Dame Fighting Irish football team, so fans have a date to mark.",
+      "why": "Here Come the Irish returns with S3E4 on Monday, Jan 4 on Peacock. The series documents life on and off the field for the Notre Dame Fighting Irish football team with behind-the-scenes footage and interviews.",
       "facts": [
         [
           "Date",
@@ -457,17 +457,17 @@
       "expires": null,
       "tags": "here come the irish peacock streaming upcoming new episode sports here come the irish documents life on and off the field of the legendary university of notre dame fighting irish football team through exclusive behind-the-scenes footage and interviews with those closest to the program.",
       "pitch": {
-        "hook": "Here Come the Irish returns Monday, January 4 on Peacock.",
-        "context": "Season 3, episode 4 documents life on and off the field for the Notre Dame Fighting Irish football team through behind-the-scenes footage and interviews.",
-        "payoff": "The episode streams Monday, January 4 on Peacock. If you follow Notre Dame football, this is the next look inside the program.",
-        "cta": "Open Peacock on Monday, January 4 and stream the new episode.",
+        "hook": "Here Come the Irish is back Monday on Peacock.",
+        "context": "The series documents life on and off the field for the University of Notre Dame Fighting Irish football team, using exclusive behind-the-scenes footage and interviews with people closest to the program.",
+        "payoff": "Season 3, episode 4 streams Monday, Jan 4 on Peacock. If you follow the team, this is the next episode on the calendar, so it is worth a spot on your watchlist.",
+        "cta": "Open Peacock on Monday, Jan 4 for Here Come the Irish.",
         "altHooks": [
-          "Notre Dame football fans: Here Come the Irish streams Monday on Peacock.",
-          "Season 3, episode 4 of Here Come the Irish lands Monday, January 4."
+          "Notre Dame football's behind-the-scenes show returns Monday.",
+          "Here Come the Irish S3E4 lands Monday, Jan 4 on Peacock."
         ],
         "altCtas": [
-          "Set a reminder for Here Come the Irish on Peacock this Monday.",
-          "Head to Peacock on January 4 for the new episode."
+          "Check Peacock and add Here Come the Irish to your list.",
+          "Set a reminder for Here Come the Irish on Peacock Monday."
         ]
       }
     },
@@ -483,7 +483,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
       "imageLayout": "poster",
       "imageAlt": "Only Murders in the Building poster",
-      "why": "Only Murders in the Building season 6 episode 7 streams Tuesday, January 5 on Hulu. The comedy mystery follows three New Yorkers who solve true crime in their own building, so fans have a date.",
+      "why": "Only Murders in the Building continues with S6E7 on Tuesday, Jan 5 on Hulu. The comedy-crime-mystery follows three New Yorkers who solve true crime only inside their own building, so the next episode is close.",
       "facts": [
         [
           "Date",
@@ -505,17 +505,17 @@
       "expires": null,
       "tags": "only murders in the building hulu streaming upcoming new episode comedy crime mystery only murders in the building follows three new yorkers who find they have a mutual interest in solving true crime – but limit their amateur sleuthing to only murders in their building.",
       "pitch": {
-        "hook": "Only Murders in the Building has a new episode Tuesday on Hulu.",
-        "context": "Season 6, episode 7 streams Tuesday, January 5 on Hulu. The comedy mystery follows three New Yorkers who limit their amateur sleuthing to their own building.",
-        "payoff": "The episode lands Tuesday, January 5 on Hulu. If you are following season 6, this is the next installment to queue up.",
-        "cta": "Open Hulu on Tuesday, January 5 and stream the new episode.",
+        "hook": "Only Murders in the Building has a new episode Tuesday.",
+        "context": "The comedy, crime, and mystery series follows three New Yorkers with a shared interest in solving true crime, though they limit their amateur sleuthing to murders in their own building.",
+        "payoff": "Season 6, episode 7 streams Tuesday, Jan 5 on Hulu. If you are following the season, this is the next episode, so it is worth a reminder before Tuesday night.",
+        "cta": "Open Hulu on Tuesday, Jan 5 for Only Murders in the Building.",
         "altHooks": [
-          "Only Murders in the Building returns Tuesday, January 5 on Hulu.",
-          "Season 6, episode 7 of Only Murders in the Building streams Tuesday."
+          "Only Murders in the Building S6E7 streams Tuesday on Hulu.",
+          "New Only Murders in the Building episode lands Tuesday, Jan 5."
         ],
         "altCtas": [
-          "Set a reminder for Only Murders in the Building on Hulu this Tuesday.",
-          "Head to Hulu on January 5 for the new episode."
+          "Check Hulu and set a reminder for Tuesday, Jan 5.",
+          "Add Only Murders in the Building to your Hulu watchlist today."
         ]
       }
     },
@@ -531,7 +531,7 @@
       "image": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644586.jpg",
       "imageLayout": "poster",
       "imageAlt": "Anne Rice's Mayfair Witches poster",
-      "why": "Anne Rice's Mayfair Witches season 3 episode 2 streams Wednesday, January 6 on AMC+. The supernatural drama follows a neurosurgeon who discovers she is heir to a family of witches, so fans have a date.",
+      "why": "Anne Rice's Mayfair Witches continues with S3E2 on Wednesday, Jan 6 on AMC+. The drama follows a young neurosurgeon who learns she is heir to a family of witches and faces a sinister presence.",
       "facts": [
         [
           "Date",
@@ -553,17 +553,17 @@
       "expires": null,
       "tags": "anne rice's mayfair witches amc+ streaming upcoming new episode drama fantasy supernatural anne rice's mayfair witches centers on an intuitive young neurosurgeon who discovers that she is the unlikely heir to a family of witches. as she grapples with her newfound powers, she must contend with a sinister presence that has haunted her family for generations.",
       "pitch": {
-        "hook": "Anne Rice's Mayfair Witches returns Wednesday, January 6 on AMC+.",
-        "context": "Season 3, episode 2 streams Wednesday, January 6 on AMC+. The drama follows a young neurosurgeon who learns she is heir to a family of witches.",
-        "payoff": "The episode lands Wednesday, January 6 on AMC+. If you are following the supernatural drama, this is the next installment to queue up.",
-        "cta": "Open AMC+ on Wednesday, January 6 and stream the new episode.",
+        "hook": "Anne Rice's Mayfair Witches returns Wednesday on AMC+.",
+        "context": "The drama centers on an intuitive young neurosurgeon who discovers she is the unlikely heir to a family of witches, then must contend with a sinister presence haunting her family for generations.",
+        "payoff": "Season 3, episode 2 streams Wednesday, Jan 6 on AMC+. If you are following the season, this is the next episode, so it is worth a reminder midweek.",
+        "cta": "Open AMC+ on Wednesday, Jan 6 for Mayfair Witches.",
         "altHooks": [
-          "Mayfair Witches has a new episode Wednesday, January 6 on AMC+.",
-          "Season 3, episode 2 of Anne Rice's Mayfair Witches streams Wednesday."
+          "Mayfair Witches S3E2 streams Wednesday, Jan 6 on AMC+.",
+          "New Mayfair Witches episode lands Wednesday on AMC+."
         ],
         "altCtas": [
-          "Set a reminder for Mayfair Witches on AMC+ this Wednesday.",
-          "Head to AMC+ on January 6 for the new episode."
+          "Check AMC+ and add Mayfair Witches to your list.",
+          "Set a reminder for Mayfair Witches on AMC+ this Wednesday."
         ]
       }
     },
@@ -579,7 +579,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/6f/5e/31/6f5e31e6-cd9e-8bf6-2937-f0f2b201736c/THGSunriseOnTheReaping_iTunesStore_Movies_Cvr.png/600x900bb.jpg",
       "imageLayout": "poster",
       "imageAlt": "The Hunger Games: Sunrise on the Reaping movie poster",
-      "why": "The Hunger Games: Sunrise on the Reaping is the number one movie on Apple TV's top chart. It rents or buys for $24.99, and it is set 24 years before The Hunger Games.",
+      "why": "The Hunger Games: Sunrise on the Reaping is the #1 movie on Apple TV at $24.99 to rent or buy. It is set 24 years before The Hunger Games, following Haymitch Abernathy into the 50th Games.",
       "facts": [
         [
           "Chart",
@@ -601,17 +601,17 @@
       "expires": null,
       "tags": "the hunger games: sunrise on the reaping apple tv movie streaming trending top chart set 24 years before the hunger games, haymitch abernathy enters the 50th hunger games—the second quarter quell—setting in motion a rebellion that…",
       "pitch": {
-        "hook": "The number one movie on Apple TV is Sunrise on the Reaping.",
-        "context": "Set 24 years before The Hunger Games, it follows Haymitch Abernathy as he enters the 50th Hunger Games, the Second Quarter Quell.",
-        "payoff": "It is the top movie on Apple TV's chart and costs $24.99 to rent or buy. If you want the backstory, this is the one everyone is watching.",
-        "cta": "Open Apple TV and rent or buy Sunrise on the Reaping for $24.99.",
+        "hook": "The Hunger Games: Sunrise on the Reaping is number one on Apple TV.",
+        "context": "It is set 24 years before The Hunger Games. Haymitch Abernathy enters the 50th Hunger Games, the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+        "payoff": "It is the #1 movie on Apple TV at $24.99 to rent or buy. If you want the prequel story, it is the top chart pick right now.",
+        "cta": "Open Apple TV and rent or buy Sunrise on the Reaping.",
         "altHooks": [
-          "Sunrise on the Reaping is the top movie on Apple TV right now.",
-          "Haymitch's Hunger Games story is number one on Apple TV."
+          "The new Hunger Games prequel is the #1 movie on Apple TV.",
+          "Sunrise on the Reaping tops the Apple TV movie chart."
         ],
         "altCtas": [
-          "Check Apple TV and grab Sunrise on the Reaping for $24.99.",
-          "Head to Apple TV to rent or buy the number one movie."
+          "Check Apple TV and rent or buy it for $24.99.",
+          "Head to Apple TV to watch the top movie tonight."
         ]
       }
     },
@@ -627,7 +627,7 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Video211/v4/d8/84/43/d88443cf-b9c1-ca18-9ffb-4283bd423f3d/UNI_ODYSSEY_THE_TH_ITUNES_EPO_ARTWORK_WW_ARTWORK_EN_2000x3000_5LMHTJ00000933.jpg/600x900bb.jpg",
       "imageLayout": "poster",
       "imageAlt": "The Odyssey (2026) movie poster",
-      "why": "The Odyssey (2026) is the number two movie on Apple TV's top chart. Christopher Nolan directs, and it rents or buys for $19.99.",
+      "why": "The Odyssey (2026) is the #2 movie on Apple TV at $19.99 to rent or buy. Christopher Nolan's mythic action epic adapts Homer's saga and stars Matt Damon, Tom Holland, Anne Hathaway, and more.",
       "facts": [
         [
           "Chart",
@@ -650,16 +650,16 @@
       "tags": "the odyssey (2026) apple tv movie streaming trending top chart christopher nolan brings homer's foundational saga of heroes, gods and monsters to the screen as a mythic action epic shot around the globe. an…",
       "pitch": {
         "hook": "Christopher Nolan's The Odyssey is number two on Apple TV.",
-        "context": "Nolan brings Homer's saga of heroes, gods, and monsters to the screen as a mythic action epic shot around the globe, led by Matt Damon.",
-        "payoff": "It is the number two movie on Apple TV's chart and costs $19.99 to rent or buy. If you want the big-screen epic at home, this is the price.",
-        "cta": "Open Apple TV and rent or buy The Odyssey for $19.99.",
+        "context": "Nolan brings Homer's foundational saga of heroes, gods, and monsters to the screen as a mythic action epic shot around the globe, with a cast led by Matt Damon and Tom Holland.",
+        "payoff": "It is the #2 movie on Apple TV at $19.99 to rent or buy. If you want the big-screen epic at home, it is the second chart pick right now.",
+        "cta": "Open Apple TV and rent or buy The Odyssey.",
         "altHooks": [
-          "The Odyssey is the number two movie on Apple TV right now.",
-          "Nolan's The Odyssey is on Apple TV for $19.99 to rent or buy."
+          "The Odyssey is the #2 movie on Apple TV right now.",
+          "Nolan's The Odyssey is $19.99 to rent or buy on Apple TV."
         ],
         "altCtas": [
-          "Check Apple TV and grab The Odyssey for $19.99.",
-          "Head to Apple TV to rent or buy Nolan's epic today."
+          "Check Apple TV and rent or buy it for $19.99.",
+          "Head to Apple TV to watch The Odyssey tonight."
         ]
       }
     },
@@ -674,7 +674,7 @@
       "badgeTone": "amber",
       "image": "https://assets-prd.ignimgs.com/2026/12/29/crimson-desert-charting-the-unknown-ign-map-guide-1798575030519.jpg",
       "imageAlt": "Discover Everything New in Crimson Desert With Our Updated Interactive Map and G announcement art",
-      "why": "IGN updated its Crimson Desert guide and interactive map on December 30 with the Charting the Unknown DLC. The expansion adds uncharted islands, underwater areas, naval combat, and new storylines.",
+      "why": "IGN updated its Crimson Desert guide and interactive map on Dec 30 with everything from the latest DLC, Charting the Unknown. The expansion adds uncharted islands, underwater areas, naval combat, and new storylines.",
       "facts": [
         [
           "Released",
@@ -696,17 +696,17 @@
       "expires": null,
       "tags": "discover everything new in crimson desert with our updated interactive map and guide crimson desert is the gift that keeps on giving, with a constant stream of content updates to keep players busy. if you're playing it over the holidays, our guide and interactive map are here to help  ign dlc dlc expansion announcement release news",
       "pitch": {
-        "hook": "Crimson Desert's new DLC has an updated map and guide.",
-        "context": "IGN updated its interactive map and guide on December 30 with the Charting the Unknown expansion, which opens a new side of Pywel.",
-        "payoff": "The DLC adds uncharted islands, underwater areas, naval combat, and new storylines. If you are playing over the holidays, the updated map helps you find it all.",
-        "cta": "Read the IGN guide and check the updated map before you play.",
+        "hook": "Crimson Desert's latest DLC has an updated map and guide.",
+        "context": "IGN updated its interactive map and guide on Dec 30 with everything from Charting the Unknown, the expansion that opens a new side of Pywel with uncharted islands and underwater areas.",
+        "payoff": "The expansion adds naval combat and new storylines too. If you are playing over the holidays, the updated guide and map are there to help you find the new locations.",
+        "cta": "Read the IGN guide and open the updated Crimson Desert map.",
         "altHooks": [
-          "Playing Crimson Desert over the holidays? The map just got updated.",
-          "Charting the Unknown adds islands and naval combat to Crimson Desert."
+          "Crimson Desert's Charting the Unknown DLC has a new map.",
+          "Playing Crimson Desert over the holidays? The guide just got updated."
         ],
         "altCtas": [
-          "Open the IGN guide and explore the updated Crimson Desert map.",
-          "Read the announcement and see what Charting the Unknown adds."
+          "Check the IGN announcement for the updated map and guide.",
+          "Open IGN and read the updated Crimson Desert guide now."
         ]
       }
     },
@@ -721,7 +721,7 @@
       "badgeTone": "amber",
       "image": "https://assets-prd.ignimgs.com/2026/12/23/ultimate-edition-stock-305-04-1798059943088.jpg",
       "imageAlt": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Sing announcement art",
-      "why": "IGN reported on December 30 that GTA 6 players are making maps and studying cut content to predict possible single-player DLC. It is speculation, not an announcement, so treat it as fan theory.",
+      "why": "GTA 6 fans are making maps and studying cut content to predict possible single-player DLC, per IGN on Dec 30. It is speculation, not an announcement, so treat the theories as fan reading for now.",
       "facts": [
         [
           "Released",
@@ -744,16 +744,16 @@
       "tags": "gta 6 players are making maps and studying cut content to predict potential single-player dlc gta 6 fans believe cut content indicates potential single-player dlc expansions. here's the latest speculation. ign dlc dlc expansion announcement release news",
       "pitch": {
         "hook": "GTA 6 fans think cut content points to single-player DLC.",
-        "context": "IGN reported on December 30 that players are making maps and studying cut content to predict potential single-player expansions for GTA 6.",
-        "payoff": "This is speculation, not a confirmed announcement. Still, the fan maps and cut-content theories are worth a look if you are following GTA 6 closely.",
-        "cta": "Read the IGN report and see what players found in the files.",
+        "context": "Players are making maps and studying cut content to predict potential single-player DLC expansions for GTA 6, according to an IGN report published on Dec 30.",
+        "payoff": "That is the latest speculation, not a confirmed announcement. If you follow GTA 6, the fan theories are worth a read, but nothing is official yet.",
+        "cta": "Read the IGN report on the GTA 6 DLC theories.",
         "altHooks": [
-          "GTA 6 players are mapping cut content to predict single-player DLC.",
-          "Could GTA 6 get single-player DLC? Fans are studying cut content."
+          "GTA 6 players are mapping cut content for DLC clues.",
+          "The latest GTA 6 DLC talk is fan speculation, not news."
         ],
         "altCtas": [
-          "Open the IGN story and check the GTA 6 fan theories.",
-          "Read the report and decide if the cut-content theory holds up."
+          "Check the IGN report and see what fans found.",
+          "Open IGN to read the latest GTA 6 speculation."
         ]
       }
     },
@@ -768,7 +768,7 @@
       "badgeTone": "amber",
       "image": "https://assetsio.gnwcdn.com/most-aniticipated-mark.jpg?width=690&quality=85&format=jpg&auto=webp",
       "imageAlt": "Mark's most anticipated PC games for 2027 announcement art",
-      "why": "Rock Paper Shotgun published Mark's most anticipated PC games for 2027 on December 30. The list covers four games and one chunky expansion slated for 2027 or claimed to be coming.",
+      "why": "Rock Paper Shotgun published Mark's most anticipated PC games for 2027 on Dec 30. The list covers four games and one chunky expansion, either slated for 2027 or claimed to be coming.",
       "facts": [
         [
           "Released",
@@ -791,16 +791,16 @@
       "tags": "mark's most anticipated pc games for 2027 2026 had video games. 2027 will have video games. possibly not as many video games which are up my alley as this year did, at least judging by the currently announced releases, but there’ll no doubt b rock paper shotgun dlc dlc expansion announcement release news",
       "pitch": {
         "hook": "Rock Paper Shotgun picked its most anticipated PC games for 2027.",
-        "context": "Published December 30, the list covers four games and one chunky expansion that are slated for 2027 or claimed to be coming.",
-        "payoff": "If you are planning your 2027 PC lineup, this is a short list to scan. It is one writer's picks, not a full release calendar.",
-        "cta": "Read the Rock Paper Shotgun list and pick your 2027 watchlist.",
+        "context": "Mark's list, published Dec 30, covers four games and one chunky expansion. The picks are either slated for 2027 or claimed to be coming, based on currently announced releases.",
+        "payoff": "It is a short list, not a giant rundown, so it is easy to scan. If you are planning your 2027 PC backlog, this is a quick place to start.",
+        "cta": "Read Mark's 2027 PC picks on Rock Paper Shotgun.",
         "altHooks": [
-          "Four games and one expansion: RPS picks its 2027 PC watchlist.",
-          "Looking ahead to 2027 on PC? Rock Paper Shotgun has a short list."
+          "Four games and one expansion: RPS picks for 2027.",
+          "Rock Paper Shotgun's 2027 PC watchlist is out."
         ],
         "altCtas": [
-          "Open the RPS story and see which 2027 games made the cut.",
-          "Read the list and add a few 2027 PC games to your radar."
+          "Open Rock Paper Shotgun and read the full 2027 list.",
+          "Check the RPS announcement for the four games and expansion."
         ]
       }
     },
@@ -815,7 +815,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
       "imageAlt": "Team Fortress 2 Steam header art",
-      "why": "Team Fortress 2 got an update on December 23 with map script fixes, item sound and effect fixes, and paint and rigging fixes. If you play TF2, the patch notes cover the details.",
+      "why": "Team Fortress 2 got an update on Dec 23 with map script fixes, item sound and paint fixes, and adjustments to several Unusual effects and hats. Check the full patch notes if you play.",
       "facts": [
         [
           "Released",
@@ -837,17 +837,17 @@
       "expires": null,
       "tags": "team fortress 2 patch notes update update team fortress 2 update released fixed some map scripts not being able to read certain player information updated item_type_name and pickup/drop sounds for many items (community fix from chickenman) updated boreal",
       "pitch": {
-        "hook": "Team Fortress 2 got a patch on December 23.",
-        "context": "The update fixes map scripts that could not read certain player information, plus item sounds, Unusual effects, paint regions, and rigging issues.",
-        "payoff": "It landed December 23 on Steam. If you play TF2, the patch notes list every fix, including community fixes and item updates.",
-        "cta": "Open the Steam patch notes and see what changed in Team Fortress 2.",
+        "hook": "Team Fortress 2 got a patch on Dec 23.",
+        "context": "The update fixes some map scripts that could not read certain player information, updates item sounds and paint regions, and adjusts several Unusual effects and hats.",
+        "payoff": "It is a maintenance patch, not a big content drop. If you play Team Fortress 2, the full patch notes list every fix, so it is worth a quick read.",
+        "cta": "Read the full Team Fortress 2 patch notes on Steam.",
         "altHooks": [
-          "TF2 patch notes are out from December 23. Here is what changed.",
-          "Team Fortress 2 fixed map scripts, item sounds, and Unusual effects."
+          "Team Fortress 2 update fixes map scripts and Unusual effects.",
+          "A new Team Fortress 2 patch landed on Dec 23."
         ],
         "altCtas": [
-          "Read the full Team Fortress 2 patch notes on Steam.",
-          "Check the Steam news post for every TF2 fix."
+          "Open Steam and check the full Team Fortress 2 patch notes.",
+          "Read the patch notes to see what changed in Team Fortress 2."
         ]
       }
     },
@@ -862,7 +862,7 @@
       "badgeTone": "cyan",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
       "imageAlt": "Warframe Steam header art",
-      "why": "Digital Extremes posted a holiday message for Warframe on December 24 with suggestions for things to do in the Origin and Tau Systems over the break. If you are playing Warframe this week, it points to places to start.",
+      "why": "Digital Extremes posted a holiday note for Warframe on Dec 24, with suggestions for things to do in the Origin and Tau Systems over the break. It is a seasonal message, not a big patch.",
       "facts": [
         [
           "Released",
@@ -884,17 +884,17 @@
       "expires": null,
       "tags": "warframe patch notes update update warframe over the holidays the whole team at digital extremes wishes you and your loved ones a safe, relaxing and very happy holiday season! whether your schedule is jam-packed with visits to family and frie",
       "pitch": {
-        "hook": "Warframe's holiday post points to things to do over the break.",
-        "context": "Digital Extremes posted on December 24 with holiday wishes and suggestions for players looking for stuff to do in the Origin and Tau Systems.",
-        "payoff": "It landed December 24 on Steam. If you are playing Warframe over the holidays, the post offers a few places to start and catch up.",
-        "cta": "Open the Steam post and pick a spot in Warframe for the break.",
+        "hook": "Warframe's holiday note points to things to do over the break.",
+        "context": "Digital Extremes posted the message on Dec 24, wishing players a safe and happy holiday season and suggesting places to start if you are playing in the Origin and Tau Systems.",
+        "payoff": "It is a holiday note, not a major update. If you are catching up in Warframe over the break, the post offers a few places to begin.",
+        "cta": "Read the Warframe holiday post on Steam.",
         "altHooks": [
-          "Playing Warframe over the holidays? Digital Extremes has suggestions.",
-          "Warframe's holiday post lists places to start in the Origin and Tau Systems."
+          "Warframe's holiday post suggests where to start over the break.",
+          "Digital Extremes shared a holiday note for Warframe players."
         ],
         "altCtas": [
-          "Read the Warframe holiday post on Steam for ideas.",
-          "Check the Steam news and plan your Warframe break."
+          "Open Steam and read the Warframe holiday post.",
+          "Check the Steam news page for the Warframe holiday note."
         ]
       }
     }
