@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:38:03Z",
+ "updatedAt": "2027-01-01T00:45:12Z",
  "links": {
   "skull-and-bones": {
    "id": "epic-641526672f1141f68b0c0d2ae293e523",
@@ -260,7 +260,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-17T14:58:50Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "steam-3764200",
     "title": "Resident Evil Requiem",
@@ -272,7 +272,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
     "imageAlt": "Resident Evil Requiem Steam header art",
-    "why": "Resident Evil Requiem is 43% off on Steam at $39.89, down from $69.99. The discount ends Mon at 1 PM ET.",
+    "why": "Resident Evil Requiem is $39.89 on Steam, 43% off the $69.99 list price. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -290,7 +290,7 @@
     "link": "https://store.steampowered.com/app/3764200/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-31T18:38:03Z",
+    "date": "2027-01-01T00:45:12Z",
     "score": 91
    }
   },
@@ -1172,7 +1172,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "steam-1091500",
     "title": "Cyberpunk 2077",
@@ -1184,7 +1184,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
     "imageAlt": "Cyberpunk 2077 Steam header art",
-    "why": "Cyberpunk 2077 is 70% off on Steam at $17.99, down from $59.99. The sale ends Mon at 1 PM ET.",
+    "why": "Cyberpunk 2077 is $17.99 on Steam, 70% off the usual $59.99. The deal ends Monday at 1 PM ET, so decide soon.",
     "facts": [
      [
       "Price",
@@ -1202,7 +1202,7 @@
     "link": "https://store.steampowered.com/app/1091500/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-31T18:38:03Z",
+    "date": "2027-01-01T00:45:12Z",
     "score": 97
    }
   },
@@ -1213,7 +1213,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "steam-1245620",
     "title": "ELDEN RING",
@@ -1225,7 +1225,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
     "imageAlt": "ELDEN RING Steam header art",
-    "why": "ELDEN RING is 35% off on Steam at $38.99, down from $59.99. The discount ends Mon at 1 PM ET.",
+    "why": "ELDEN RING is $38.99 on Steam, 35% off the $59.99 price. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -1243,7 +1243,7 @@
     "link": "https://store.steampowered.com/app/1245620/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-31T18:38:03Z",
+    "date": "2027-01-01T00:45:12Z",
     "score": 88
    }
   },
@@ -1254,7 +1254,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "steam-1086940",
     "title": "Baldur's Gate 3",
@@ -1266,7 +1266,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
     "imageAlt": "Baldur's Gate 3 Steam header art",
-    "why": "Baldur's Gate 3 is 35% off on Steam at $38.99, down from $59.99. The discount ends Mon at 1 PM ET.",
+    "why": "Baldur's Gate 3 is $38.99 on Steam, 35% off the $59.99 price. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -1284,7 +1284,7 @@
     "link": "https://store.steampowered.com/app/1086940/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-31T18:38:03Z",
+    "date": "2027-01-01T00:45:12Z",
     "score": 88
    }
   },
@@ -1293,9 +1293,9 @@
    "slug": "ace-combat",
    "title": "ACE COMBAT 8: WINGS OF THEVE",
    "category": "steam",
-   "active": false,
+   "active": true,
    "firstSeen": "2026-12-18T00:43:26Z",
-   "lastSeen": "2026-12-31T12:44:39Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "steam-2288340",
     "title": "ACE COMBAT 8: WINGS OF THEVE",
@@ -1307,7 +1307,7 @@
     "badgeTone": "amber",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
     "imageAlt": "ACE COMBAT 8: WINGS OF THEVE Steam header art",
-    "why": "ACE COMBAT 8: WINGS OF THEVE is 30% off on Steam at $48.99, down from $69.99. The sale ends Monday at 1 PM ET.",
+    "why": "ACE COMBAT 8: WINGS OF THEVE is $48.99 on Steam, 30% off the $69.99 price. The sale ends Monday at 1 PM ET.",
     "facts": [
      [
       "Price",
@@ -1325,10 +1325,9 @@
     "link": "https://store.steampowered.com/app/2288340/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-31T12:44:23Z",
+    "date": "2027-01-01T00:45:12Z",
     "score": 86
-   },
-   "expiredRendered": true
+   }
   },
   "star-wars": {
    "id": "steam-4078430",
@@ -1420,7 +1419,7 @@
    "category": "steam",
    "active": true,
    "firstSeen": "2026-12-18T06:45:41Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "steam-1174180",
     "title": "Red Dead Redemption 2",
@@ -1432,7 +1431,7 @@
     "badgeTone": "pink",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
     "imageAlt": "Red Dead Redemption 2 Steam header art",
-    "why": "Red Dead Redemption 2 is 75% off on Steam at $14.99, down from $59.99. The discount ends Mon at 1 PM ET, so the window is short.",
+    "why": "Red Dead Redemption 2 is down to $14.99, a 75% cut from $59.99. The sale ends Monday at 1 PM ET, so the clock is short.",
     "facts": [
      [
       "Price",
@@ -1450,7 +1449,7 @@
     "link": "https://store.steampowered.com/app/1174180/",
     "linkLabel": "Open on Steam",
     "expires": "2027-01-04T18:00:00Z",
-    "date": "2026-12-31T18:38:03Z",
+    "date": "2027-01-01T00:45:12Z",
     "score": 97
    }
   },
@@ -3165,7 +3164,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-24T00:43:39Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "patch-440-1852363463756878",
     "title": "Team Fortress 2",
@@ -3177,7 +3176,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/header.jpg",
     "imageAlt": "Team Fortress 2 Steam header art",
-    "why": "Team Fortress 2 got an update on Dec 23 with map script fixes, item and sound tweaks, and visual fixes for several Unusual effects and hats.",
+    "why": "Team Fortress 2 got an update on Dec 23 with map script fixes, item sound changes, and Unusual effect fixes. It is a maintenance patch, not a content drop.",
     "facts": [
      [
       "Released",
@@ -3329,7 +3328,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-25T00:43:53Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "patch-230410-1852363463760547",
     "title": "Warframe",
@@ -3341,7 +3340,7 @@
     "badgeTone": "cyan",
     "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/header.jpg",
     "imageAlt": "Warframe Steam header art",
-    "why": "Digital Extremes posted a Warframe holiday note on Dec 24 with suggestions for what to do in the Origin and Tau Systems over the break.",
+    "why": "Digital Extremes posted a Warframe holiday note on Dec 24, pointing players to things to do in the Origin and Tau Systems over the break. It is a suggestion list, not a patch.",
     "facts": [
      [
       "Released",
@@ -3663,7 +3662,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-27T06:42:50Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "tv-3850-2027-01-02",
     "title": "Cook's Country from America's Test Kitchen · S19E12",
@@ -3676,7 +3675,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1603951.jpg",
     "imageLayout": "poster",
     "imageAlt": "Cook's Country from America's Test Kitchen poster",
-    "why": "Cook's Country from America's Test Kitchen returns with S19E12 on PBS this Sat, Jan 2. Hosts Julia Collin Davison and Bridget Lancaster are back in the kitchen.",
+    "why": "Cook's Country from America's Test Kitchen returns with S19E12 on Saturday, Jan 2 on PBS. Hosts Julia Collin Davison and Bridget Lancaster lead the half-hour cooking show.",
     "facts": [
      [
       "Date",
@@ -3913,7 +3912,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-29T07:08:05Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "tv-78966-2027-01-04",
     "title": "Here Come the Irish · S3E4",
@@ -3926,7 +3925,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/650/1626531.jpg",
     "imageLayout": "poster",
     "imageAlt": "Here Come the Irish poster",
-    "why": "Here Come the Irish returns with S3E4 on Peacock this Mon, Jan 4. It goes behind the scenes with the Notre Dame Fighting Irish football team.",
+    "why": "Here Come the Irish returns with S3E4 on Monday, Jan 4 on Peacock. The series documents life on and off the field for Notre Dame football.",
     "facts": [
      [
       "Date",
@@ -3954,7 +3953,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-29T07:08:05Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "movie-apple-1-the-hunger-games-sunrise-on-the-",
     "title": "The Hunger Games: Sunrise on the Reaping",
@@ -4160,7 +4159,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-30T06:54:22Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "tv-48830-2027-01-05",
     "title": "Only Murders in the Building · S6E7",
@@ -4173,7 +4172,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/652/1630933.jpg",
     "imageLayout": "poster",
     "imageAlt": "Only Murders in the Building poster",
-    "why": "Only Murders in the Building returns with S6E7 on Hulu this Tue, Jan 5. Three New Yorkers keep their amateur sleuthing to murders in their own building.",
+    "why": "Only Murders in the Building continues with S6E7 on Tuesday, Jan 5 on Hulu. The comedy follows three New Yorkers who solve true crime in their own building.",
     "facts": [
      [
       "Date",
@@ -4201,7 +4200,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-30T12:44:28Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "patch-news-adb583870c83",
     "title": "Discover Everything New in Crimson Desert With Our Updated Interactive Map and Guide",
@@ -4213,7 +4212,7 @@
     "badgeTone": "amber",
     "image": "https://assets-prd.ignimgs.com/2026/12/29/crimson-desert-charting-the-unknown-ign-map-guide-1798575030519.jpg",
     "imageAlt": "Discover Everything New in Crimson Desert With Our Updated Interactive Map and G announcement art",
-    "why": "IGN updated its Crimson Desert guide and interactive map on Dec 30 with the latest DLC, Charting the Unknown. It adds uncharted islands, underwater areas, and naval combat.",
+    "why": "IGN updated its Crimson Desert guide and interactive map with the Charting the Unknown DLC, released Dec 30. The expansion adds uncharted islands, underwater areas, and naval combat.",
     "facts": [
      [
       "Released",
@@ -4241,7 +4240,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-30T12:44:28Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "patch-news-335a475d8eb5",
     "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
@@ -4253,7 +4252,7 @@
     "badgeTone": "amber",
     "image": "https://assets-prd.ignimgs.com/2026/12/23/ultimate-edition-stock-305-04-1798059943088.jpg",
     "imageAlt": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Sing announcement art",
-    "why": "GTA 6 fans are mapping the game and studying cut content to predict possible single-player DLC, per an IGN report from Dec 30. It is speculation, not an announcement.",
+    "why": "GTA 6 fans are making maps and studying cut content to predict possible single-player DLC, per an IGN report from Dec 30. It is speculation, not an announcement.",
     "facts": [
      [
       "Released",
@@ -4281,7 +4280,7 @@
    "category": "free",
    "active": true,
    "firstSeen": "2026-12-30T23:07:16Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "epic-bc46e442de0b4d2aaf317a947e1c0ce1",
     "title": "PAYDAY 3",
@@ -4293,7 +4292,7 @@
     "badgeTone": "lime",
     "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
     "imageAlt": "Key art for PAYDAY 3",
-    "why": "PAYDAY 3 is free on the Epic Games Store until Thu, Jan 7 at 11 AM ET. Claim it once and it stays in your library for good.",
+    "why": "PAYDAY 3 is free on the Epic Games Store until Thursday, Jan 7 at 11 AM ET. Claim it once and it stays in your library for good.",
     "facts": [
      [
       "Price",
@@ -4322,7 +4321,7 @@
    "category": "patches",
    "active": true,
    "firstSeen": "2026-12-30T23:07:16Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "patch-news-31f1e43c1b35",
     "title": "Mark's most anticipated PC games for 2027",
@@ -4334,7 +4333,7 @@
     "badgeTone": "amber",
     "image": "https://assetsio.gnwcdn.com/most-aniticipated-mark.jpg?width=690&quality=85&format=jpg&auto=webp",
     "imageAlt": "Mark's most anticipated PC games for 2027 announcement art",
-    "why": "Rock Paper Shotgun published its most anticipated PC games for 2027 on Dec 30. The list covers four games and one expansion slated for 2027 or claimed to be coming.",
+    "why": "Rock Paper Shotgun published Mark's most anticipated PC games for 2027 on Dec 30. The list covers four games and one chunky expansion slated for 2027.",
     "facts": [
      [
       "Released",
@@ -4362,7 +4361,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-31T06:56:01Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "tv-59249-2027-01-06",
     "title": "Anne Rice's Mayfair Witches · S3E2",
@@ -4375,7 +4374,7 @@
     "image": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644586.jpg",
     "imageLayout": "poster",
     "imageAlt": "Anne Rice's Mayfair Witches poster",
-    "why": "Anne Rice's Mayfair Witches returns with S3E2 on AMC+ this Wed, Jan 6. A neurosurgeon learns she is heir to a family of witches and a sinister presence.",
+    "why": "Anne Rice's Mayfair Witches continues with S3E2 on Wednesday, Jan 6 on AMC+. The drama follows a neurosurgeon who learns she is heir to a family of witches.",
     "facts": [
      [
       "Date",
@@ -4403,7 +4402,7 @@
    "category": "streaming",
    "active": true,
    "firstSeen": "2026-12-31T06:56:01Z",
-   "lastSeen": "2026-12-31T18:38:20Z",
+   "lastSeen": "2027-01-01T00:45:28Z",
    "snapshot": {
     "id": "movie-apple-2-focker-in-law",
     "title": "Focker In-Law",
@@ -4442,7 +4441,7 @@
    "slug": "marvel-s",
    "title": "Marvel's Spider-Man 2",
    "category": "steam",
-   "active": true,
+   "active": false,
    "firstSeen": "2026-12-31T18:38:20Z",
    "lastSeen": "2026-12-31T18:38:20Z",
    "snapshot": {
@@ -4476,7 +4475,8 @@
     "expires": "2027-01-04T18:00:00Z",
     "date": "2026-12-31T18:38:03Z",
     "score": 87
-   }
+   },
+   "expiredRendered": true
   }
  }
 }
